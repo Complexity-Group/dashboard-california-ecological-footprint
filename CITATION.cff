@@ -5,8 +5,11 @@ title: "California's Ecological Footprint, 2008 and 2022"
 abstract: >-
   Dashboard and data comparing California's Ecological Footprint in the
   original 2008 State Footprint Account with an independent update to data
-  year 2022. Not reviewed by Global Footprint Network.
-version: 1.0.0
+  year 2022, and with the United States average. Not reviewed by Global Footprint Network.
+version: 1.1.0
+license: GPL-3.0-only
+url: "https://complexity-group.github.io/dashboard-california-ecological-footprint/"
+repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"
 date-released: 2026-12-26
 authors:
   - name: "California Ecological Footprint dashboard contributors"
@@ -48,3 +51,11 @@ references:
     authors:
       - name: "California Department of Food and Agriculture"
     url: "https://www.cdfa.ca.gov/Statistics/PDFs/2022-2023_california_agricultural_statistics_review.pdf"
+  - type: data
+    title: "National Footprint and Biocapacity Accounts, 2026 Edition (United States, 2022)"
+    authors:
+      - name: "York University"
+      - name: "Footprint Data Foundation (FoDaFo)"
+      - name: "Global Footprint Network"
+    year: 2026
+    url: "https://data.footprintnetwork.org/#/analyzeTrends?type=EFCpc&cn=231"

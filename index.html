@@ -1,10 +1,11 @@
 <!DOCTYPE html>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>California's Ecological Footprint, 2008 and 2022</title>
-<meta name="description" content="How California's Ecological Footprint changed between the 2008 account and the 2022 update.">
+<meta name="description" content="California's Ecological Footprint in 2008 and 2022, compared with each other and with the United States average.">
 <style>
 :root{color-scheme:light;--page:#f6f7f5;--card:#fff;--ink:#191919;--ink2:#5c5f5c;--line:#e0e3de;--old:#f47230;--new:#257de0;--third:#00b894;--mute:#a9aea8;--focus:#257de0}
 @media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#111211;--card:#191919;--ink:#efefef;--ink2:#a6a9a5;--line:#343634;--old:#e76624;--new:#338ced;--third:#00a888;--mute:#6d726c;--focus:#6aabf1}}
@@ -15,8 +16,12 @@ header{padding-top:40px}
 h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:0 0 12px;letter-spacing:-.02em;max-width:24ch;text-wrap:balance}
 h2{font-size:1.2rem;line-height:1.3;margin:0 0 4px;text-wrap:balance}
 p{margin:0 0 12px;max-width:70ch}.sub{color:var(--ink2);font-size:.94rem;margin-bottom:18px}
-.controls{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--line);margin:20px 0 24px}
-.controls>div{max-width:1120px;margin:0 auto;padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.tabs{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--line);margin-top:24px}
+.tabs>div{max-width:1120px;margin:0 auto;padding:0 24px;display:flex;gap:4px;overflow-x:auto}
+.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--ink2);padding:13px 14px 10px;font-size:.98rem;white-space:nowrap}
+.tabs button:hover{color:var(--ink)}.tabs button[aria-selected=true]{color:var(--ink);font-weight:600;border-bottom-color:var(--tab)}.tabs button:focus-visible{outline-offset:-3px}
+.panel{padding-top:28px}.panel[hidden]{display:none}.panel>h2.big{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.2;letter-spacing:-.015em;max-width:30ch;margin-bottom:8px}
+.controls{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin:16px 0 22px}
 fieldset{border:0;margin:0;padding:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
 legend{float:left;padding:0;font-size:.88rem;color:var(--ink2)}
 .seg{display:inline-flex;border:1px solid var(--mute);border-radius:8px;overflow:hidden}
@@ -37,6 +42,7 @@ section{background:var(--card);border:1px solid var(--line);border-radius:12px;p
 .b i{display:block;height:14px;border-radius:0 4px 4px 0;min-width:2px;transition:width .25s}
 .b em{font-style:normal;font-size:.8rem;color:var(--ink2);font-variant-numeric:tabular-nums;white-space:nowrap}
 .b:hover i,.b:focus-visible i{filter:brightness(1.12)}.b:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+.one{grid-template-columns:130px 1fr}
 .srow{grid-template-columns:290px 1fr}
 .head{font-size:.8rem;color:var(--ink2);padding:0 0 4px;border-bottom:1px solid var(--line);margin-bottom:4px}
 .head .chg{font-size:.8rem!important}
@@ -51,67 +57,67 @@ a{color:inherit;text-underline-offset:3px}
 .bar-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
 footer{padding-bottom:48px;font-size:.88rem;color:var(--ink2)}footer p{max-width:90ch}
 @media(max-width:820px){.two{grid-template-columns:1fr;gap:0}.kpis{grid-template-columns:1fr 1fr}.kpi:nth-child(3){border-left:0}.kpi:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:520px){main,header,footer{padding-left:16px;padding-right:16px}.controls{position:static}.controls>div{padding:12px 16px}section{padding:18px 16px}section.kpis{padding:0}.kpi{padding:14px 16px}.kpi .v{font-size:1.6rem}.row{grid-template-columns:104px 1fr 44px;gap:8px}.row .name{font-size:.88rem}.srow{grid-template-columns:1fr;gap:3px}.seg span{padding:7px 10px}}
+@media(max-width:520px){main,header,footer{padding-left:16px;padding-right:16px}.tabs>div{padding:0 8px}.tabs button{padding:12px 9px 9px;font-size:.9rem}section{padding:18px 16px}section.kpis{padding:0}.kpi{padding:14px 16px}.kpi .v{font-size:1.6rem}.row{grid-template-columns:104px 1fr 44px;gap:8px}.row .name{font-size:.88rem}.one{grid-template-columns:104px 1fr}.srow{grid-template-columns:1fr;gap:3px}.seg span{padding:7px 10px}}
 @media(prefers-reduced-motion:reduce){.b i{transition:none}}
-@media print{.controls,button,#tip{display:none}section{break-inside:avoid}}
+@media print{.tabs,.controls,button,#tip{display:none}section{break-inside:avoid}}
 </style>
 </head>
 <body>
 <header>
-  <h1 id="headline"></h1>
-  <p id="lede"></p>
+  <h1>California's Ecological Footprint</h1>
+  <p>How much productive land and water it takes to supply what Californians consume and to absorb their carbon emissions, in 2008 and 2022.</p>
 </header>
-<div class="controls"><div>
-  <fieldset><legend>Compare 2022 with</legend><div class="seg">
-    <label><input type="radio" name="base" value="same" checked><span>2008, same method</span></label>
-    <label><input type="radio" name="base" value="filed"><span>2008, as filed</span></label></div></fieldset>
-  <fieldset><legend>Show</legend><div class="seg">
-    <label><input type="radio" name="unit" value="pc" checked><span>Per person</span></label>
-    <label><input type="radio" name="unit" value="tot"><span>Whole state</span></label></div></fieldset>
-</div></div>
+<div class="tabs"><div role="tablist" aria-label="Dashboard views"><button role="tab" type="button" id="t-y2008" data-p="y2008" aria-controls="p-y2008" style="--tab:var(--old)">2008</button><button role="tab" type="button" id="t-y2022" data-p="y2022" aria-controls="p-y2022" style="--tab:var(--new)">2022</button><button role="tab" type="button" id="t-compare" data-p="compare" aria-controls="p-compare" style="--tab:var(--new)">2022 vs 2008</button><button role="tab" type="button" id="t-us" data-p="us" aria-controls="p-us" style="--tab:var(--third)">California vs US</button></div></div>
 <main>
-  <section class="kpis" id="kpis" aria-live="polite" aria-label="Key figures"></section>
-
-  <section>
-    <h2>Why the old and new totals look so close</h2>
-    <p class="sub" id="bridgeSub"></p>
-    <div id="bridge"></div>
-  </section>
-
-  <section>
-    <h2 id="landTitle"></h2>
-    <p class="sub">Consumption Footprint by land type, <span class="u"></span>.</p>
-    <div class="key keyOld"></div><div id="land"></div>
-  </section>
-
-  <div class="two">
-    <section>
-      <h2 id="bioTitle"></h2>
-      <p class="sub">Footprint against the biocapacity available inside California, <span class="u"></span>.</p>
-      <div class="key keyOld"></div><div id="bio"></div>
-    </section>
-    <section>
-      <h2>Production, imports and exports</h2>
-      <p class="sub">Consumption is production plus imports minus exports, <span class="u"></span>.</p>
-      <div class="key keyOld"></div><div id="flow"></div>
-    </section>
-  </div>
-
-  <section>
-    <h2>CO<sub>2</sub> fell by 27%, with electricity leading</h2>
-    <p class="sub">California CO<sub>2</sub> emissions by sector, million tonnes. Both years come from the state's 2024 Edition inventory, so the comparison switch above does not affect this chart.</p>
-    <div class="key"><span><i style="background:var(--old)"></i>2008</span><span><i style="background:var(--new)"></i>2022</span></div>
-    <div id="co2"></div>
-  </section>
-
+<div class="panel" id="p-y2008" role="tabpanel" aria-labelledby="t-y2008" tabindex="0">
+<h2 class="big" id="y2008-h"></h2><p id="y2008-lede"></p>
+<div class="controls"><fieldset><legend>Show</legend><div class="seg"><label><input type="radio" name="unit-y2008" data-k="unit" value="pc" checked><span>Per person</span></label><label><input type="radio" name="unit-y2008" data-k="unit" value="tot"><span>Whole state</span></label></div></fieldset></div>
+<section class="kpis" id="y2008-k" aria-label="Key figures"></section>
+<section>
+<h2 id="y2008-lt"></h2><p class="sub">Consumption Footprint by land type, <span class="u"></span>.</p><div id="y2008-land"></div>
+</section>
+<div class="two"><section>
+<h2>Biocapacity inside California</h2><p class="sub">What the state's own land and waters can supply, <span class="u"></span>. Carbon has no biocapacity of its own; it draws on forest.</p><div id="y2008-bio"></div>
+</section>
+<section>
+<h2>Production, imports and exports</h2><p class="sub">Consumption is production plus imports minus exports, <span class="u"></span>.</p><div id="y2008-flow"></div>
+</section>
+</div><section>
+<h2 id="y2008-ct"></h2><p class="sub">California CO<sub>2</sub> emissions by sector, million tonnes.</p><div id="y2008-co2"></div>
+</section>
+<section>
+<h2>What to know about these 2008 figures</h2>
+<p>They are not the numbers in the original 2013 report. The 2008 data were recalculated with the method used for 2022, so the two years can be compared. The original report's total was about 6 global hectares per person.</p>
+<p>Almonds, walnuts and pistachios are missing from the 2008 production data, so cropland and biocapacity are too low. Freight flows are from 2007.</p>
+</section>
+<section>
+<div class="bar-top"><div><h2>All figures</h2><p class="sub">Footprint and biocapacity, <span class="u"></span>.</p></div><button class="csv" type="button">Download all data (CSV)</button></div><div class="tblwrap"><table id="y2008-tbl"></table></div>
+</section>
+</div>
+<div class="panel" id="p-y2022" role="tabpanel" aria-labelledby="t-y2022" tabindex="0">
+<h2 class="big" id="y2022-h"></h2><p id="y2022-lede"></p>
+<div class="controls"><fieldset><legend>Show</legend><div class="seg"><label><input type="radio" name="unit-y2022" data-k="unit" value="pc" checked><span>Per person</span></label><label><input type="radio" name="unit-y2022" data-k="unit" value="tot"><span>Whole state</span></label></div></fieldset></div>
+<section class="kpis" id="y2022-k" aria-label="Key figures"></section>
+<section>
+<h2 id="y2022-lt"></h2><p class="sub">Consumption Footprint by land type, <span class="u"></span>.</p><div id="y2022-land"></div>
+</section>
+<div class="two"><section>
+<h2>Biocapacity inside California</h2><p class="sub">What the state's own land and waters can supply, <span class="u"></span>. Carbon has no biocapacity of its own; it draws on forest.</p><div id="y2022-bio"></div>
+</section>
+<section>
+<h2>Production, imports and exports</h2><p class="sub">Consumption is production plus imports minus exports, <span class="u"></span>.</p><div id="y2022-flow"></div>
+</section>
+</div><section>
+<h2 id="y2022-ct"></h2><p class="sub">California CO<sub>2</sub> emissions by sector, million tonnes.</p><div id="y2022-co2"></div>
+</section>
   <section>
     <h2>How much the 2022 result depends on key choices</h2>
     <p class="sub">Consumption Footprint in 2022, global hectares per person, recalculated with one choice changed at a time.</p>
     <div id="sens"></div>
-    <p style="margin-top:14px">The size of the Footprint depends on the carbon sequestration rate, but the fall since 2008 does not: it is 21% at the rate used here (0.73) and 20% at the original rate (0.97).</p>
+    <p style="margin-top:14px">The carbon sequestration rate matters most. At the original rate, the 2022 Footprint would be about one global hectare per person lower.</p>
   </section>
 
-  <section>
+    <section>
     <h2>Read this before quoting the numbers</h2>
     <p class="sub">The 2022 update mixes new data with some older inputs that could not be replaced.</p>
     <div class="tblwrap"><table class="src"><thead><tr><th>Input</th><th>Year used</th><th>Why it matters</th></tr></thead><tbody>
@@ -126,17 +132,59 @@ footer{padding-bottom:48px;font-size:.88rem;color:var(--ink2)}footer p{max-width
     </tbody></table></div>
   </section>
 
-  <section>
-    <div class="bar-top"><div><h2>All figures</h2><p class="sub">Consumption Footprint and biocapacity, <span class="u"></span>.</p></div><button id="csv" type="button">Download as CSV</button></div>
-    <div class="tblwrap"><table id="tbl"></table></div>
-  </section>
+<section>
+<div class="bar-top"><div><h2>All figures</h2><p class="sub">Footprint and biocapacity, <span class="u"></span>.</p></div><button class="csv" type="button">Download all data (CSV)</button></div><div class="tblwrap"><table id="y2022-tbl"></table></div>
+</section>
+</div>
+<div class="panel" id="p-compare" role="tabpanel" aria-labelledby="t-compare" tabindex="0">
+<h2 class="big" id="headline"></h2><p id="lede"></p>
+<div class="controls"><fieldset><legend>Compare 2022 with</legend><div class="seg"><label><input type="radio" name="base" data-k="base" value="same" checked><span>2008, same method</span></label><label><input type="radio" name="base" data-k="base" value="filed"><span>2008, as filed</span></label></div></fieldset><fieldset><legend>Show</legend><div class="seg"><label><input type="radio" name="unit-compare" data-k="unit" value="pc" checked><span>Per person</span></label><label><input type="radio" name="unit-compare" data-k="unit" value="tot"><span>Whole state</span></label></div></fieldset></div>
+<section class="kpis" id="kpis" aria-label="Key figures"></section>
+<section>
+<h2>Why the old and new totals look so close</h2><p class="sub" id="bridgeSub"></p><div id="bridge"></div><p style="margin-top:14px">The fall since 2008 does not depend on which carbon sequestration rate is used: it is 21% per person at the rate used here (0.73) and 20% at the original rate (0.97).</p>
+</section>
+<section>
+<h2>Change by land type</h2><p class="sub">Consumption Footprint, <span class="u"></span>.</p><div class="key keyOld"></div><div id="land"></div>
+</section>
+<div class="two"><section>
+<h2>Footprint and biocapacity</h2><p class="sub">Demand against what California can supply, <span class="u"></span>.</p><div class="key keyOld"></div><div id="bio"></div>
+</section>
+<section>
+<h2>Production, imports and exports</h2><p class="sub">Consumption is production plus imports minus exports, <span class="u"></span>.</p><div class="key keyOld"></div><div id="flow"></div>
+</section>
+</div><section>
+<h2>CO<sub>2</sub> fell by 27%, with electricity leading</h2><p class="sub">California CO<sub>2</sub> emissions by sector, million tonnes. Both years come from the state's 2024 Edition inventory, so the 2008 switch above does not affect this chart.</p><div class="key"><span><i style="background:var(--old)"></i>2008</span><span><i style="background:var(--new)"></i>2022</span></div><div id="co2"></div>
+</section>
+<section>
+<div class="bar-top"><div><h2>All figures</h2><p class="sub">Consumption Footprint and biocapacity, <span class="u"></span>.</p></div><button class="csv" type="button">Download all data (CSV)</button></div><div class="tblwrap"><table id="tbl"></table></div>
+</section>
+</div>
+<div class="panel" id="p-us" role="tabpanel" aria-labelledby="t-us" tabindex="0">
+<h2 class="big" id="us-h"></h2><p id="us-lede"></p>
+<section class="kpis" id="us-k" aria-label="Key figures" style="margin-top:20px"></section>
+<section>
+<h2>The gap by land type</h2><p class="sub">Consumption Footprint, global hectares per person, 2022.</p><div class="key keyUS"></div><div id="us-land"></div>
+</section>
+<section>
+<h2>California has far less biocapacity per person</h2><p class="sub">Biocapacity by land type, global hectares per person, 2022.</p><div class="key keyUS"></div><div id="us-bio"></div>
+</section>
+<section>
+<h2>How far to trust this comparison</h2>
+<p>The two sets of figures were not produced the same way. The US averages are official results from the 2026 Edition of the National Footprint and Biocapacity Accounts. The California figures are this independent update, built from state data and 2023 Edition factors.</p>
+<p>Treat the total and carbon as the firmer comparisons. The cropland, forest and grazing gaps are less certain, because California's trade is recorded in broad groups. In the 2013 study, a second method put California's 2008 cropland at 1.08 instead of 0.78, forest products at 0.84 instead of 0.59, and grazing at 0.19 instead of 0.07.</p>
+</section>
+<section>
+<div class="bar-top"><div><h2>All figures</h2><p class="sub">Global hectares per person, 2022.</p></div><button class="csv" type="button">Download all data (CSV)</button></div><div class="tblwrap"><table id="us-tbl"></table></div>
+</section>
+</div>
 </main>
 <footer>
   <p><strong>Three versions.</strong> “As filed” is the original 2008 State Footprint Account. “Same method” is 2008 data recalculated with the 2023 Edition factors, the 0.73 carbon sequestration rate, revised 2008 emissions and two formula corrections, so it can be compared fairly with 2022.</p>
   <p><strong>Units.</strong> A global hectare (gha) is a hectare of land or water with world-average productivity.</p>
-  <p id="cite"><strong>How to cite.</strong> <em>California's Ecological Footprint, 2008 and 2022</em> (Version 1.0.0) [Data dashboard]. 2026. Please also cite the original study: Moore, D., Larson, J., Iha, K., Gracey, K., &amp; Wackernagel, M. (2013). <em>Methodology for Calculating the Ecological Footprint of California</em>. Global Footprint Network.</p>
+  <p id="cite"><strong>How to cite.</strong> <em>California's Ecological Footprint, 2008 and 2022</em> (Version 1.1.0) [Data dashboard]. 2026. Please also cite the original study: Moore, D., Larson, J., Iha, K., Gracey, K., &amp; Wackernagel, M. (2013). <em>Methodology for Calculating the Ecological Footprint of California</em>. Global Footprint Network.</p>
   <p id="disclosure"><strong>Research methods disclosure.</strong> During the preparation of this dashboard, the author used Claude (Claude Opus 5.6, Anthropic) on December 26, 2026 to assist with locating and compiling 2022 source data, updating and correcting the Ecological Footprint workbook, estimating inputs for which no 2022 data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text. After using this tool, the author reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.</p>
-  <p><strong>Sources.</strong> Global Footprint Network, <em>Methodology for Calculating the Ecological Footprint of California</em> (2013) and the accompanying workbook; National Footprint and Biocapacity Accounts 2023 Edition calculation factors (CC BY-SA 4.0); <a href="https://ww2.arb.ca.gov/resources/documents/ab-32-ghg-emissions-inventory-2024-edition-documents">California Air Resources Board GHG inventory, 2024 Edition</a>; <a href="https://www.cdfa.ca.gov/Statistics/PDFs/2022-2023_california_agricultural_statistics_review.pdf">California Department of Food and Agriculture, 2022–2023</a>; <a href="https://census.gov/newsroom/press-releases/2022/2022-population-estimates.html">US Census Bureau population estimates</a>; <a href="https://www.energy.ca.gov/data-reports/energy-almanac/california-electricity-data/2022-total-system-electric-generation">California Energy Commission</a>; <a href="https://bber.umt.edu/fir/HarvestCA.aspx">University of Montana timber harvest data</a>. The 2022 results are an independent update and have not been reviewed by Global Footprint Network.</p>
+  <p><strong>Sources.</strong> Global Footprint Network, <em>Methodology for Calculating the Ecological Footprint of California</em> (2013) and the accompanying workbook; National Footprint and Biocapacity Accounts 2023 Edition calculation factors (CC BY-SA 4.0); US averages from York University, FoDaFo and Global Footprint Network, <a href="https://data.footprintnetwork.org/#/analyzeTrends?type=EFCpc&amp;cn=231">National Footprint and Biocapacity Accounts, 2026 Edition</a>; <a href="https://ww2.arb.ca.gov/resources/documents/ab-32-ghg-emissions-inventory-2024-edition-documents">California Air Resources Board GHG inventory, 2024 Edition</a>; <a href="https://www.cdfa.ca.gov/Statistics/PDFs/2022-2023_california_agricultural_statistics_review.pdf">California Department of Food and Agriculture, 2022–2023</a>; <a href="https://census.gov/newsroom/press-releases/2022/2022-population-estimates.html">US Census Bureau population estimates</a>; <a href="https://www.energy.ca.gov/data-reports/energy-almanac/california-electricity-data/2022-total-system-electric-generation">California Energy Commission</a>; <a href="https://bber.umt.edu/fir/HarvestCA.aspx">University of Montana timber harvest data</a>. The 2022 results are an independent update and have not been reviewed by Global Footprint Network.</p>
+  <p><strong>License.</strong> <a href="https://github.com/Complexity-Group/dashboard-california-ecological-footprint/blob/main/LICENSE">GNU General Public License v3.0</a>. Source data remain under their own terms. <a href="https://github.com/Complexity-Group/dashboard-california-ecological-footprint">Source code and data</a>.</p>
 </footer>
 <div id="tip" role="tooltip"></div>
 <script>
@@ -145,14 +193,38 @@ const D={"filed": {"pc": {"Carbon": [2.4363, 2.8151, 0.973, 4.2783, 0.0], "Cropl
 const CO2=[['Transportation',168.16,138.03],['Industry',78.67,63.99],['Imported electricity',65.51,17.45],['In-state electricity',53.99,41.95],['Homes',28.72,23.67],['Commercial',13.40,13.36],['Farm fuel use',4.19,2.29]];
 const SENS=[['As calculated',5.83,'Carbon sequestration rate of 0.73 t C per hectare; tree nuts included'],['With 2026 population and 2025 hydropower',5.81,'Population 39,190,157 and 27,542 GWh in place of the 2022 values'],['Without tree nuts',5.64,'Leaves out almonds, walnuts and pistachios, as the 2008 account did'],['Original carbon rate (0.97)',4.77,'Assumes each hectare of forest absorbs a third more carbon']];
 const LAND=['Carbon','Cropland','Forest products','Built-up land','Fishing grounds','Grazing land'];
+const US={Carbon:[4.78,0],Cropland:[1.26,1.58],'Forest products':[.90,1.45],'Built-up land':[.13,.13],'Fishing grounds':[.12,.30],'Grazing land':[.29,.25],Total:[7.49,3.71]}; // [Footprint, biocapacity], gha per person, 2022
 const st={base:'same',unit:'pc'},$=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
 const f=(x,d)=>x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
-const val=x=>st.unit==='pc'?f(x,2):f(x,1);
+const dp=()=>st.unit==='pc'?2:1,val=x=>f(x,dp());
 const unit=()=>st.unit==='pc'?'global hectares per person':'million global hectares';
 const pct=(a,b)=>{const p=Math.round((b/a-1)*100);return (p>0?'+':p<0?'−':'')+Math.abs(p)+'%'};
 const sg=x=>(x<0?'−':'+')+val(Math.abs(x));
 const oldName=()=>st.base==='same'?'2008, same method':'2008, as filed';
-function rows(el,data,max,dp,label){el.innerHTML=`<div class="row head"><span></span><span></span><span class="chg">Change</span></div>`+data.map(([n,a,b])=>`<div class="row"><span class="name">${n}</span><div class="bars">${[[a,'old',label?'2008':oldName()],[b,'new','2022']].map(([v,c,y])=>`<div class="b" tabindex="0" data-tip="${n}, ${y}\n${f(v,dp)} ${label||unit()}"><i style="width:calc((100% - 58px)*${v/max});background:var(--${c})"></i><em>${f(v,dp)}</em></div>`).join('')}</div><span class="chg">${pct(a,b)}</span></div>`).join('')}
+// series: [[name, colour variable], ...]; data: [[label, value, ...], ...]; two series also show the difference
+function rows(el,data,series,d,u,head){const two=series.length>1,max=Math.max(...data.flatMap(r=>r.slice(1)));
+ el.innerHTML=(two?`<div class="row head"><span></span><span></span><span class="chg">${head||'Change'}</span></div>`:'')+data.map(([n,...v])=>`<div class="row${two?'':' one'}"><span class="name">${n}</span><div class="bars">${v.map((x,i)=>`<div class="b" tabindex="0" data-tip="${n}, ${series[i][0]}\n${f(x,d)} ${u}"><i style="width:calc((100% - 58px)*${x/max});background:var(--${series[i][1]})"></i><em>${f(x,d)}</em></div>`).join('')}</div>${two?`<span class="chg">${pct(v[0],v[1])}</span>`:''}</div>`).join('')}
+const kpi=(l,v,t)=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="n">${t}</div></div>`;
+const table=(heads,body)=>`<thead><tr>${heads.map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${body.map(r=>`<tr class="${r[0]==='Total'?'t':''}"><th scope="row">${r[0]}</th>${r.slice(1).map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody>`;
+function single(id,key,year,col,ci){const S=D[key][st.unit],T=S.Total,s=[[year,col]],g=[...LAND,'Total'],tot=CO2.reduce((a,r)=>a+r[ci],0);
+ $(`#${id}-h`).textContent=`In ${year}, California used ${f(T[3]/T[4],1)} times what its land and waters could supply`;
+ $(`#${id}-lede`).textContent=id==='y2008'?'These are 2008 data, recalculated with the same method as the 2022 figures.':'These are the updated figures. Some inputs are still from 2007 or 2008; see the table further down.';
+ $(`#${id}-k`).innerHTML=kpi('Footprint',val(T[3]),unit())+kpi('Biocapacity',val(T[4]),unit())+kpi('Footprint ÷ biocapacity',f(T[3]/T[4],1)+'×','demand against local supply')+kpi('Carbon share',Math.round(S.Carbon[3]/T[3]*100)+'%','of the Footprint');
+ $(`#${id}-lt`).textContent=`Carbon is ${Math.round(S.Carbon[3]/T[3]*100)}% of the Footprint`;
+ rows($(`#${id}-land`),LAND.map(l=>[l,S[l][3]]),s,dp(),unit());
+ rows($(`#${id}-bio`),LAND.slice(1).map(l=>[l==='Forest products'?'Forest':l,S[l][4]]),s,dp(),unit());
+ rows($(`#${id}-flow`),[['Production',T[0]],['Imports',T[1]],['Exports',T[2]]],s,dp(),unit());
+ $(`#${id}-ct`).innerHTML=`Transportation is ${Math.round(CO2[0][ci]/tot*100)}% of the state's ${f(tot,1)} million tonnes of CO<sub>2</sub>`;
+ rows($(`#${id}-co2`),CO2.map(r=>[r[0],r[ci]]),s,1,'million tonnes');
+ $(`#${id}-tbl`).innerHTML=table(['Land type','Production','Imports','Exports','Consumption','Biocapacity'],g.map(l=>[l,...S[l].slice(0,4).map(val),l==='Carbon'?'–':val(S[l][4])]))}
+function usTab(){const C=D.new.pc,s=[['United States','third'],['California','new']],n=C.Total,p=pct(US.Total[0],n[3]).slice(1);
+ $('#us-h').textContent=`California's Footprint per person is ${p} below the US average`;
+ $('#us-lede').textContent=`In 2022 it was ${f(n[3],2)} global hectares per person, against ${f(US.Total[0],2)} for the United States. California also has much less biocapacity per person, so it depends more on outside supply.`;
+ all('.keyUS').forEach(e=>e.innerHTML='<span><i style="background:var(--third)"></i>United States</span><span><i style="background:var(--new)"></i>California</span>');
+ $('#us-k').innerHTML=kpi('California Footprint',f(n[3],2),'global hectares per person')+kpi('US average Footprint',f(US.Total[0],2),'global hectares per person')+kpi('Difference','−'+p,'−'+f(US.Total[0]-n[3],2)+' gha per person')+kpi('Footprint ÷ biocapacity',f(n[3]/n[4],1)+'×',f(US.Total[0]/US.Total[1],1)+'× for the United States');
+ rows($('#us-land'),LAND.map(l=>[l,US[l][0],C[l][3]]),s,2,'global hectares per person','vs US');
+ rows($('#us-bio'),LAND.slice(1).map(l=>[l==='Forest products'?'Forest':l,US[l][1],C[l][4]]),s,2,'global hectares per person','vs US');
+ $('#us-tbl').innerHTML=table(['Land type','Footprint, California','Footprint, US average','California vs US','Biocapacity, California','Biocapacity, US average'],[...LAND,'Total'].map(l=>[l,f(C[l][3],2),f(US[l][0],2),pct(US[l][0],C[l][3]),...(l==='Carbon'?['–','–']:[f(C[l][4],2),f(US[l][1],2)])]))}
 function bridge(){const u=st.unit,F=D.filed[u],S=D.same[u],N=D.new[u],c=N.Carbon[3]-S.Carbon[3],t=N.Total[3]-S.Total[3];
  const narrow=innerWidth<620,W=narrow?460:1000,H=narrow?330:340,top=30,bot=H-(narrow?62:52);
  const steps=[['2008','as filed',0,F.Total[3],'old'],['Method','and factors',F.Total[3],S.Total[3],'mute'],['2008','same method',0,S.Total[3],'old'],['Carbon','',S.Total[3],S.Total[3]+c,'third'],['All other','land types',S.Total[3]+c,N.Total[3],'third'],['2022','updated',0,N.Total[3],'new']];
@@ -165,29 +237,32 @@ function bridge(){const u=st.unit,F=D.filed[u],S=D.same[u],N=D.new[u],c=N.Carbon
   s+=`<g class="h" tabindex="0" data-tip="${a} ${b}\n${v} ${unit()}"><rect x="${i*sw}" y="${top}" width="${sw}" height="${bot-top}" fill="transparent"/>${shape}<text x="${x+bw/2}" y="${hi-9}" text-anchor="middle" font-weight="600">${v}</text><text x="${x+bw/2}" y="${bot+20}" text-anchor="middle" ${narrow?'style="font-size:13px"':''}>${a}</text><text class="s" x="${x+bw/2}" y="${bot+37}" text-anchor="middle" ${narrow?'style="font-size:11.5px"':''}>${b}</text></g>`});
  $('#bridge').innerHTML=s+'</svg>';
  $('#bridgeSub').textContent=`Updating the method alone lifts the 2008 total from ${val(F.Total[3])} to ${val(S.Total[3])}, mainly because forests are now assumed to absorb less carbon. Measured the same way, the change since 2008 is ${sg(t)}. Figures are ${unit()}.`}
-function draw(){const u=st.unit,O=D[st.base][u],N=D.new[u],o=O.Total,n=N.Total,p=pct(o[3],n[3]),same=st.base==='same';
- $('#headline').textContent=same?`California's Ecological Footprint${u==='pc'?' per person':''} fell ${p.slice(1)} from 2008 to 2022`:`Against the original report, the Footprint looks ${n[3]<o[3]?'only '+p.slice(1)+' smaller':p.slice(1)+' larger'}`;
- $('#lede').textContent=same?'This compares both years using the same method. Nearly all of the fall comes from carbon. The original 2008 report shows a much lower figure, but it used older assumptions.':'This comparison is misleading: the original 2008 figures used older assumptions about how much carbon forests absorb. Switch to “2008, same method” to see the real change.';
- all('.u').forEach(e=>e.textContent=unit());all('.keyOld').forEach(e=>e.innerHTML=`<span><i style="background:var(--old)"></i>${oldName()}</span><span><i style="background:var(--new)"></i>2022</span>`);
- const k=(l,v,t)=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="n">${t}</div></div>`;
- $('#kpis').innerHTML=k(oldName(),val(o[3]),unit())+k('2022',val(n[3]),unit())+k('Change',p,`${sg(n[3]-o[3])} ${u==='pc'?'gha per person':'million gha'}`)+k('Footprint ÷ biocapacity, 2022',f(n[3]/n[4],1)+'×',`${f(o[3]/o[4],1)}× in ${oldName()}`);
+function compare(){const u=st.unit,O=D[st.base][u],N=D.new[u],o=O.Total,n=N.Total,p=pct(o[3],n[3]),same=st.base==='same',s=[[oldName(),'old'],['2022','new']];
+ $('#headline').textContent=same?`The Footprint${u==='pc'?' per person':''} fell ${p.slice(1)} from 2008 to 2022`:`Against the original report, the Footprint looks ${n[3]<o[3]?'only '+p.slice(1)+' smaller':p.slice(1)+' larger'}`;
+ $('#lede').textContent=same?'This compares both years using the same method. Nearly all of the fall comes from carbon. The original 2008 report shows a much lower figure, but it used older assumptions.':'This comparison is misleading: the original 2008 figures used older assumptions about how much carbon forests absorb. Switch to “2008, same method” to see the change on a like-for-like basis.';
+ all('.keyOld').forEach(e=>e.innerHTML=`<span><i style="background:var(--old)"></i>${oldName()}</span><span><i style="background:var(--new)"></i>2022</span>`);
+ $('#kpis').innerHTML=kpi(oldName(),val(o[3]),unit())+kpi('2022',val(n[3]),unit())+kpi('Change',p,`${sg(n[3]-o[3])} ${u==='pc'?'gha per person':'million gha'}`)+kpi('Footprint ÷ biocapacity, 2022',f(n[3]/n[4],1)+'×',`${f(o[3]/o[4],1)}× in ${oldName()}`);
  bridge();
- rows($('#land'),LAND.map(l=>[l,O[l][3],N[l][3]]),Math.max(O.Carbon[3],N.Carbon[3]),u==='pc'?2:1);
- const share=Math.round(N.Carbon[3]/n[3]*100);$('#landTitle').textContent=`Carbon is ${share}% of the 2022 Footprint`;
- rows($('#bio'),[['Footprint',o[3],n[3]],['Biocapacity',o[4],n[4]]],Math.max(o[3],n[3]),u==='pc'?2:1);$('#bioTitle').textContent=`California uses ${f(n[3]/n[4],1)} times what its land and waters provide`;
- rows($('#flow'),[['Production',o[0],n[0]],['Imports',o[1],n[1]],['Exports',o[2],n[2]]],Math.max(o[1],n[1]),u==='pc'?2:1);
- $('#tbl').innerHTML=`<thead><tr><th scope="col">Land type</th><th scope="col">Footprint, 2008 as filed</th><th scope="col">Footprint, 2008 same method</th><th scope="col">Footprint, 2022</th><th scope="col">Change, same method</th><th scope="col">Biocapacity, 2008 same method</th><th scope="col">Biocapacity, 2022</th></tr></thead><tbody>`+[...LAND,'Total'].map(l=>{const a=D.filed[u][l],b=D.same[u][l],c=N[l],bc=x=>l==='Carbon'?'–':val(x);return `<tr class="${l==='Total'?'t':''}"><th scope="row">${l}</th><td>${val(a[3])}</td><td>${val(b[3])}</td><td>${val(c[3])}</td><td>${pct(b[3],c[3])}</td><td>${bc(b[4])}</td><td>${bc(c[4])}</td></tr>`}).join('')+'</tbody>'}
-rows($('#co2'),[...CO2,['<strong>Total</strong>',412.63,300.74]].slice(0,7),168.16,1,'million tonnes');
+ rows($('#land'),LAND.map(l=>[l,O[l][3],N[l][3]]),s,dp(),unit());
+ rows($('#bio'),[['Footprint',o[3],n[3]],['Biocapacity',o[4],n[4]]],s,dp(),unit());
+ rows($('#flow'),[['Production',o[0],n[0]],['Imports',o[1],n[1]],['Exports',o[2],n[2]]],s,dp(),unit());
+ $('#tbl').innerHTML=table(['Land type','Footprint, 2008 as filed','Footprint, 2008 same method','Footprint, 2022','Change, same method','Biocapacity, 2008 same method','Biocapacity, 2022'],[...LAND,'Total'].map(l=>{const a=D.filed[u][l],b=D.same[u][l],c=N[l],bc=x=>l==='Carbon'?'–':val(x);return [l,val(a[3]),val(b[3]),val(c[3]),pct(b[3],c[3]),bc(b[4]),bc(c[4])]}))}
+function draw(){all('.u').forEach(e=>e.textContent=unit());single('y2008','same','2008','old',1);single('y2022','new','2022','new',2);compare()}
+rows($('#co2'),CO2,[['2008','old'],['2022','new']],1,'million tonnes');
 $('#co2').insertAdjacentHTML('beforeend','<div class="row" style="border-top:1px solid var(--line);margin-top:6px;font-weight:600"><span class="name">Total</span><span>412.6 → 300.7</span><span class="chg">'+pct(412.63,300.74)+'</span></div>');
 $('#sens').innerHTML=SENS.map(([n,v,t],i)=>`<div class="row srow"><span class="name">${n}</span><div class="b" tabindex="0" data-tip="${n}\n${f(v,2)} global hectares per person\n${t}"><i style="width:calc((100% - 58px)*${v/5.83});background:var(--${i?'mute':'new'})"></i><em>${f(v,2)}</em></div></div>`).join('');
-all('.seg input').forEach(e=>e.addEventListener('change',()=>{st[e.name]=e.value;draw()}));
+all('.seg input').forEach(e=>e.addEventListener('change',()=>{const k=e.dataset.k;st[k]=e.value;all(`.seg input[data-k=${k}]`).forEach(i=>i.checked=i.value===e.value);draw()}));
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(bridge,120)});
 const tip=$('#tip'),show=(t,x,y)=>{tip.textContent=t.dataset.tip;tip.style.opacity=1;const r=tip.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(x+14,innerWidth-r.width-8))+'px';tip.style.top=(y-r.height-12<8?y+16:y-r.height-12)+'px'},hide=()=>tip.style.opacity=0;
 addEventListener('pointermove',e=>{const t=e.target.closest?.('[data-tip]');t?show(t,e.clientX,e.clientY):hide()});
 addEventListener('focusin',e=>{const t=e.target.closest?.('[data-tip]');if(t&&t.matches(':focus-visible')){const r=t.getBoundingClientRect();show(t,r.left+r.width/2,r.top)}});
 addEventListener('focusout',hide);addEventListener('scroll',hide,{passive:true});addEventListener('keydown',e=>e.key==='Escape'&&hide());
-$('#csv').addEventListener('click',()=>{const L=['version,unit,land_type,production,imports,exports,consumption,biocapacity'];for(const [v,nm] of [['filed','2008 as filed'],['same','2008 same method'],['new','2022']])for(const [u,un] of [['pc','gha per person'],['tot','million gha']])for(const l of [...LAND,'Total'])L.push([nm,un,l,...D[v][u][l]].join(','));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\n')],{type:'text/csv'}));a.download='california-ecological-footprint-2008-2022.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
-draw();
+all('.csv').forEach(b=>b.addEventListener('click',()=>{const L=['version,unit,land_type,production,imports,exports,consumption,biocapacity'];for(const [v,nm] of [['filed','2008 as filed'],['same','2008 same method'],['new','2022']])for(const [u,un] of [['pc','gha per person'],['tot','million gha']])for(const l of [...LAND,'Total'])L.push([nm,un,l,...D[v][u][l]].join(','));for(const l of [...LAND,'Total'])L.push(['2022 United States average','gha per person',l,'','','',...US[l]].join(','));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\n')],{type:'text/csv'}));a.download='california-ecological-footprint-2008-2022.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}));
+const tabs=[...all('[role=tab]')],ids=tabs.map(t=>t.dataset.p);
+function open_(id,focus){if(!ids.includes(id))id='compare';tabs.forEach(t=>{const on=t.dataset.p===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;$('#p-'+t.dataset.p).hidden=!on;if(on){if(focus)t.focus();const b=t.parentElement;b.scrollLeft=t.offsetLeft-b.offsetLeft-(b.clientWidth-t.offsetWidth)/2}})}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>{open_(t.dataset.p);history.replaceState(null,'','#'+t.dataset.p)});t.addEventListener('keydown',e=>{const j={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];if(j===undefined)return;e.preventDefault();const id=ids[(j+tabs.length)%tabs.length];open_(id,true);history.replaceState(null,'','#'+id)})});
+addEventListener('hashchange',()=>open_(location.hash.slice(1)));
+draw();usTab();open_(location.hash.slice(1));
 </script>
 </body>
 </html>

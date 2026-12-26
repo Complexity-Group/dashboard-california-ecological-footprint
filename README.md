@@ -1,21 +1,25 @@
 # California's Ecological Footprint, 2008 and 2022
 
-A one-page dashboard comparing California's original 2008 Ecological Footprint with an update to data year 2022.
+**Live dashboard:** https://complexity-group.github.io/dashboard-california-ecological-footprint/
 
-Measured the same way in both years, the Footprint per person fell from 7.40 to 5.83 global hectares, a drop of 21%. The original 2008 account reported 6.00, using older assumptions.
+A dashboard of California's Ecological Footprint in four tabs:
+
+- **2008**: 2008 data, recalculated with the same method as 2022
+- **2022**: the updated figures
+- **2022 vs 2008**: what changed, and why
+- **California vs US**: California against the United States average, 2022
+
+Measured the same way in both years, the Footprint per person fell from 7.40 to 5.83 global hectares, a drop of 21%. The original 2008 account reported 6.00, using older assumptions. In 2022, California was 22% below the US average of 7.49.
 
 ## Files
 
 | File | Contents |
 |---|---|
 | `index.html` | The dashboard. Data, styles and charts are all inside; nothing else is loaded. |
-| `data/footprint.csv` | Footprint and biocapacity by land type, for all three versions |
+| `data/footprint.csv` | Footprint and biocapacity by land type, for all three versions, plus the 2022 US average |
 | `data/co2_by_sector.csv` | California CO2 emissions by sector, 2008 and 2022 |
 | `CITATION.cff` | Citation details. GitHub shows these under "Cite this repository". |
-
-## Publish with GitHub Pages
-
-Settings > Pages > Deploy from a branch > `main`, `/ (root)` > Save.
+| `LICENSE` | GNU General Public License v3.0 |
 
 ## Limits of the data
 
@@ -23,6 +27,7 @@ Settings > Pages > Deploy from a branch > `main`, `/ (root)` > Save.
 - Freight in and out of California is from 2007. Rail crop imports, seafood trade, forest product imports and world crop yields are from 2008.
 - The carbon sequestration rate is 0.73 t C per hectare per year. At the original 0.97, the 2022 Footprint would be 4.77 and the fall since 2008 would be 20%.
 - Almonds, walnuts and pistachios are missing from the 2008 account, so 2008 cropland is too low.
+- The US averages are official results from the 2026 Edition of the national accounts. The California figures use 2023 Edition factors and a different method, so gaps by land type are approximate.
 
 ## Research methods disclosure
 
@@ -30,10 +35,14 @@ During the preparation of this dashboard, the author used Claude (Claude Opus 5.
 
 ## Citation
 
-> *California's Ecological Footprint, 2008 and 2022* (Version 1.0.0) [Data dashboard]. 2026.
+> *California's Ecological Footprint, 2008 and 2022* (Version 1.1.0) [Data dashboard]. 2026.
 
 Please also cite the original study:
 
 > Moore, D., Larson, J., Iha, K., Gracey, K., & Wackernagel, M. (2013). *Methodology for Calculating the Ecological Footprint of California*. Global Footprint Network.
 
 Calculation factors come from the National Ecological Footprint and Biocapacity Accounts, 2023 Edition, licensed CC BY-SA 4.0. Other sources are listed in `CITATION.cff` and at the foot of the dashboard.
+
+## License
+
+GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. Source data remain under their own terms.
