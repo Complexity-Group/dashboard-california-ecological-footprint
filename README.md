@@ -33,11 +33,11 @@ Measured the same way in both years, the Footprint per person fell from 7.40 to 
 
 ## Research methods disclosure
 
-During the preparation of this dashboard, the author used Claude (Claude Opus 5.6, Anthropic) on December 26, 2026 to assist with locating and compiling 2022 source data, updating and correcting the Ecological Footprint workbook, estimating inputs for which no 2022 data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text. After using this tool, the author reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
+During the preparation of this dashboard, the author, Complexity Group, used Claude (Claude Opus 5.6, Anthropic) on December 26, 2026 to assist with locating and compiling 2022 source data, updating and correcting the Ecological Footprint workbook, estimating inputs for which no 2022 data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text. After using this tool, the author reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
 
 ## Citation
 
-> *California's Ecological Footprint, 2008 and 2022* (Version 1.2.0) [Data dashboard]. 2026.
+> Complexity Group. (2026). *California's Ecological Footprint, 2008 and 2022* (Version 1.2.1) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
 
 Please also cite the original study:
 

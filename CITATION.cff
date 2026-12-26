@@ -6,13 +6,13 @@ abstract: >-
   Dashboard and data comparing California's Ecological Footprint in the
   original 2008 State Footprint Account with an independent update to data
   year 2022, and with the United States average. Not reviewed by Global Footprint Network.
-version: 1.2.0
+version: 1.2.1
 license: GPL-3.0-only
 url: "https://complexity-group.github.io/dashboard-california-ecological-footprint/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"
 date-released: 2026-12-26
 authors:
-  - name: "California Ecological Footprint dashboard contributors"
+  - name: "Complexity Group"
 keywords:
   - ecological footprint
   - biocapacity
