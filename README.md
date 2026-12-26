@@ -18,6 +18,7 @@ Measured the same way in both years, the Footprint per person fell from 7.40 to 
 | `index.html` | The dashboard. Data, styles and charts are all inside; nothing else is loaded. |
 | `data/footprint.csv` | Footprint and biocapacity by land type, for all three versions, plus the 2022 US average |
 | `data/co2_by_sector.csv` | California CO2 emissions by sector, 2008 and 2022 |
+| `workbook/` | The updated 2022 Excel workbook, with its change log and assumptions |
 | `source-files/` | The original input files, with their owners and terms |
 | `CITATION.cff` | Citation details. GitHub shows these under "Cite this repository". |
 | `LICENSE` | GNU General Public License v3.0 |
@@ -36,7 +37,7 @@ During the preparation of this dashboard, the author used Claude (Claude Opus 5.
 
 ## Citation
 
-> *California's Ecological Footprint, 2008 and 2022* (Version 1.1.0) [Data dashboard]. 2026.
+> *California's Ecological Footprint, 2008 and 2022* (Version 1.2.0) [Data dashboard]. 2026.
 
 Please also cite the original study:
 
@@ -46,4 +47,6 @@ Calculation factors come from the National Ecological Footprint and Biocapacity 
 
 ## License
 
-GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover `source-files/` or other source data, which remain under their owners' terms.
+GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover `source-files/`, `workbook/` or other source data, which remain under their owners' terms.
+
+The dashboard embeds the Newsreader and Manrope typefaces, licensed under the [SIL Open Font License 1.1](https://openfontlicense.org).

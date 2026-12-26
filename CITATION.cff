@@ -6,7 +6,7 @@ abstract: >-
   Dashboard and data comparing California's Ecological Footprint in the
   original 2008 State Footprint Account with an independent update to data
   year 2022, and with the United States average. Not reviewed by Global Footprint Network.
-version: 1.1.0
+version: 1.2.0
 license: GPL-3.0-only
 url: "https://complexity-group.github.io/dashboard-california-ecological-footprint/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"
