@@ -41,3 +41,10 @@ version,unit,land_type,production,imports,exports,consumption,biocapacity
 2022,million gha,Fishing grounds,0.833,3.065,0.798,3.099,6.679
 2022,million gha,Grazing land,2.843,0.602,1.606,1.84,2.843
 2022,million gha,Total,120.771,157.428,50.82,227.379,38.032
+2022 United States average,gha per person,Carbon,,,,4.78,0
+2022 United States average,gha per person,Cropland,,,,1.26,1.58
+2022 United States average,gha per person,Forest products,,,,0.9,1.45
+2022 United States average,gha per person,Built-up land,,,,0.13,0.13
+2022 United States average,gha per person,Fishing grounds,,,,0.12,0.3
+2022 United States average,gha per person,Grazing land,,,,0.29,0.25
+2022 United States average,gha per person,Total,,,,7.49,3.71
