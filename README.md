@@ -5,7 +5,7 @@
 A dashboard of California's Ecological Footprint in five tabs:
 
 - **2002**, **2008** and **2022**: one tab for each year, with only that year's results
-- **2002–2022**: the three years compared, measured the same way
+- **2002–2022**: the three years compared, measured the same way, with the US trend for context
 - **California vs US**: California against the United States average, 2022
 
 Measured the same way in all three years, the Footprint per person was 8.23 global hectares in 2002, 7.45 in 2008 and 5.91 in 2022. That is a drop of 28% since 2002 and 21% since 2008. The original study, published in 2013, reported 5.92 for 2008, using older assumptions. In 2022, California was 21% below the US average of 7.49.
@@ -16,6 +16,7 @@ Measured the same way in all three years, the Footprint per person was 8.23 glob
 |---|---|
 | `index.html` | The dashboard. Data, styles and charts are all inside; nothing else is loaded. |
 | `data/footprint.csv` | Footprint and biocapacity by land type, for 2002, both 2008 versions and 2022, plus the 2022 US average |
+| `data/us_footprint_2002_2022.csv` | US Footprint and biocapacity per person by year, 2002 to 2022. Extracted from York University and FoDaFo, [National Ecological Footprint and Biocapacity Accounts, 2026 Edition](https://footprint.info.yorku.ca/data/), CC BY-SA 4.0. |
 | `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008 and 2022 |
 | `workbook/` | The 2002 and 2022 Excel workbooks, with their input logs and assumptions |
 | `source-files/` | The original input files, with their owners and terms |
