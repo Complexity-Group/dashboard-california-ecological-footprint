@@ -32,29 +32,27 @@ Measured the same way in all three years, the Footprint per person was 8.23 glob
 - Almonds, walnuts and pistachios are missing from the 2008 account, so 2008 cropland is too low. Without them, the 2002 Footprint would be 8.14.
 - The US averages are official results from the 2026 Edition of the national accounts. The California figures use 2023 Edition factors and a different method, so gaps by land type are approximate.
 
-## Version history
+## How the 2008 figures differ from the original
 
-**Version 1.6.0, December 27, 2026.** Adds the published figures and citation of the original 2013 study. The study reported 5.92 for 2008. The 6.00 shown before comes from the accompanying workbook, which differs mainly in grazing land and built-up land; it stays in `data/footprint.csv` as "2008 as filed". No results changed.
+The original 2013 study reported 5.92 global hectares per person for 2008. The workbook that accompanies it gives 6.00; the two differ mainly in grazing land and built-up land. `data/footprint.csv` lists the workbook's figures as "2008 as filed" and the recalculated figures used here, 7.45, as "2008 same method".
 
-**Version 1.5.0, December 27, 2026.** Each year has its own tab, download and citation, and the comparison of years is in one tab. No results changed.
+The recalculation uses the 2023 Edition factors, a carbon sequestration rate of 0.73 t C per hectare per year, revised 2008 emissions, and five corrections to the original workbook:
 
-**Version 1.4.0, December 27, 2026.** Adds 2002, calculated with the same method. The 2008 and 2022 figures are unchanged.
-
-**Version 1.3.0, December 27, 2026.** Three errors in the original workbook are corrected in 2022 and in 2008 by the same method:
-
+- Some areas in acres had been used as hectares.
+- Grazing land had not been capped at the land available, as the published method requires.
 - Freight and rail weights in short tons had been used as metric tonnes, overstating them by about 10%.
 - Freight figures withheld by the Census had counted as zero, understating trade in both directions.
 - Cotton exports had been priced as cottonseed, overstating their weight.
 
-Together they moved the Footprint per person from 5.83 to 5.91 global hectares in 2022, and from 7.40 to 7.45 in 2008. The original 2008 account contains the same errors and is shown as filed.
+The 2002 and 2022 results use the same method.
 
 ## Research methods disclosure
 
-During the preparation of this dashboard, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with locating and compiling 2002 and 2022 source data, updating and correcting the Ecological Footprint workbook, estimating inputs for which no 2002 or 2022 data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text. After using this tool, Complexity Group reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
+During the preparation of this dashboard, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with locating and compiling 2002, 2008 and 2022 source data, updating and correcting the Ecological Footprint workbook, estimating inputs for which no 2002, 2008 or 2022 data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text. After using this tool, Complexity Group reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
 
 ## Citation
 
-> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008 and 2022* (Version 1.6.0) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
+> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008 and 2022* (Version 1.0.0) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
 
 To cite one year, or the comparison with the United States, use the citation at the foot of that tab.
 
