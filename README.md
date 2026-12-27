@@ -8,7 +8,7 @@ A dashboard of California's Ecological Footprint in five tabs:
 - **2002–2022**: the three years compared, measured the same way
 - **California vs US**: California against the United States average, 2022
 
-Measured the same way in all three years, the Footprint per person was 8.23 global hectares in 2002, 7.45 in 2008 and 5.91 in 2022. That is a drop of 28% since 2002 and 21% since 2008. The original 2008 account reported 6.00, using older assumptions. In 2022, California was 21% below the US average of 7.49.
+Measured the same way in all three years, the Footprint per person was 8.23 global hectares in 2002, 7.45 in 2008 and 5.91 in 2022. That is a drop of 28% since 2002 and 21% since 2008. The original study, published in 2013, reported 5.92 for 2008, using older assumptions. In 2022, California was 21% below the US average of 7.49.
 
 ## Files
 
@@ -34,6 +34,8 @@ Measured the same way in all three years, the Footprint per person was 8.23 glob
 
 ## Version history
 
+**Version 1.6.0, December 27, 2026.** Adds the published figures and citation of the original 2013 study. The study reported 5.92 for 2008. The 6.00 shown before comes from the accompanying workbook, which differs mainly in grazing land and built-up land; it stays in `data/footprint.csv` as "2008 as filed". No results changed.
+
 **Version 1.5.0, December 27, 2026.** Each year has its own tab, download and citation, and the comparison of years is in one tab. No results changed.
 
 **Version 1.4.0, December 27, 2026.** Adds 2002, calculated with the same method. The 2008 and 2022 figures are unchanged.
@@ -52,12 +54,14 @@ During the preparation of this dashboard, Complexity Group used Claude (Claude O
 
 ## Citation
 
-> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008 and 2022* (Version 1.5.0) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
+> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008 and 2022* (Version 1.6.0) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
 
 To cite one year, or the comparison with the United States, use the citation at the foot of that tab.
 
-Please also cite the original study:
+Please also cite the original study and its method:
 
+> Larson, J., Moore, D., & Gracey, K. (2013). [*The Ecological Footprint and Biocapacity of California*](https://www.footprintnetwork.org/content/uploads/2025/08/EcologicalFootprintBiocapacityOfCalifornia_Results_Global-Footprint-Network-2013-03-10.pdf). Global Footprint Network.
+>
 > Moore, D., Larson, J., Iha, K., Gracey, K., & Wackernagel, M. (2013). *Methodology for Calculating the Ecological Footprint of California*. Global Footprint Network.
 
 Calculation factors come from the National Ecological Footprint and Biocapacity Accounts, 2023 Edition, licensed CC BY-SA 4.0. Other sources are listed in `CITATION.cff` and at the foot of the dashboard.
