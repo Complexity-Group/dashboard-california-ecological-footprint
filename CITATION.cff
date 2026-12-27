@@ -3,10 +3,10 @@ message: "If you use this dashboard or its data, please cite it and the original
 type: dataset
 title: "California's Ecological Footprint, 2002, 2008 and 2022"
 abstract: >-
-  Dashboard and data comparing California's Ecological Footprint in the
-  original 2008 State Footprint Account with an independent update to data
-  years 2002 and 2022, and with the United States average. Not reviewed by Global Footprint Network.
-version: 1.4.0
+  Dashboard and data on California's Ecological Footprint in 2002, 2008 and
+  2022, with a comparison of the three years and of 2022 with the United States
+  average. An independent update, not reviewed by Global Footprint Network.
+version: 1.5.0
 license: GPL-3.0-only
 url: "https://complexity-group.github.io/dashboard-california-ecological-footprint/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"

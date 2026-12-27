@@ -4,10 +4,8 @@
 
 A dashboard of California's Ecological Footprint in five tabs:
 
-- **2002**: 2002 data, with the same method, and the three years side by side
-- **2008**: 2008 data, recalculated with the same method as 2022
-- **2022**: the updated figures
-- **2022 vs 2008**: what changed, and why
+- **2002**, **2008** and **2022**: one tab for each year, with only that year's results
+- **2002–2022**: the three years compared, measured the same way
 - **California vs US**: California against the United States average, 2022
 
 Measured the same way in all three years, the Footprint per person was 8.23 global hectares in 2002, 7.45 in 2008 and 5.91 in 2022. That is a drop of 28% since 2002 and 21% since 2008. The original 2008 account reported 6.00, using older assumptions. In 2022, California was 21% below the US average of 7.49.
@@ -36,6 +34,8 @@ Measured the same way in all three years, the Footprint per person was 8.23 glob
 
 ## Version history
 
+**Version 1.5.0, December 27, 2026.** Each year has its own tab, download and citation, and the comparison of years is in one tab. No results changed.
+
 **Version 1.4.0, December 27, 2026.** Adds 2002, calculated with the same method. The 2008 and 2022 figures are unchanged.
 
 **Version 1.3.0, December 27, 2026.** Three errors in the original workbook are corrected in 2022 and in 2008 by the same method:
@@ -52,7 +52,9 @@ During the preparation of this dashboard, Complexity Group used Claude (Claude O
 
 ## Citation
 
-> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008 and 2022* (Version 1.4.0) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
+> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008 and 2022* (Version 1.5.0) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
+
+To cite one year, or the comparison with the United States, use the citation at the foot of that tab.
 
 Please also cite the original study:
 
