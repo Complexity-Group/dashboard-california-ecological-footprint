@@ -1,4 +1,18 @@
 version,unit,land_type,production,imports,exports,consumption,biocapacity
+2002,gha per person,Carbon,3.5789,4.3765,1.4846,6.4708,0.0
+2002,gha per person,Cropland,0.4215,0.3431,0.1214,0.6432,0.4215
+2002,gha per person,Grazing land,0.081,0.0169,0.0325,0.0654,0.081
+2002,gha per person,Fishing grounds,0.0337,0.1002,0.0365,0.0975,0.1903
+2002,gha per person,Forest products,0.0869,0.746,0.0269,0.806,0.2962
+2002,gha per person,Built-up land,0.1291,0.0166,0.0,0.1457,0.1291
+2002,gha per person,Total,4.331,5.5994,1.7019,8.2286,1.1181
+2002,million gha,Carbon,124.801,152.618,51.77,225.649,0.0
+2002,million gha,Cropland,14.698,11.965,4.233,22.429,14.698
+2002,million gha,Grazing land,2.825,0.59,1.134,2.281,2.825
+2002,million gha,Fishing grounds,1.176,3.493,1.271,3.398,6.637
+2002,million gha,Forest products,3.029,26.016,0.939,28.105,10.328
+2002,million gha,Built-up land,4.502,0.58,0.0,5.082,4.502
+2002,million gha,Total,151.031,195.262,59.347,286.945,38.99
 2008 as filed,gha per person,Carbon,2.4363,2.8151,0.973,4.2783,0.0
 2008 as filed,gha per person,Cropland,0.3363,0.5929,0.1492,0.78,0.3363
 2008 as filed,gha per person,Forest products,0.061,0.5514,0.0189,0.5935,0.2702
