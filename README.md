@@ -9,7 +9,7 @@ A dashboard of California's Ecological Footprint in four tabs:
 - **2022 vs 2008**: what changed, and why
 - **California vs US**: California against the United States average, 2022
 
-Measured the same way in both years, the Footprint per person fell from 7.40 to 5.83 global hectares, a drop of 21%. The original 2008 account reported 6.00, using older assumptions. In 2022, California was 22% below the US average of 7.49.
+Measured the same way in both years, the Footprint per person fell from 7.45 to 5.91 global hectares, a drop of 21%. The original 2008 account reported 6.00, using older assumptions. In 2022, California was 21% below the US average of 7.49.
 
 ## Files
 
@@ -27,9 +27,20 @@ Measured the same way in both years, the Footprint per person fell from 7.40 to 
 
 - The 2022 results are an independent update. Global Footprint Network has not reviewed them.
 - Freight in and out of California is from 2007. Rail crop imports, seafood trade, forest product imports and world crop yields are from 2008.
-- The carbon sequestration rate is 0.73 t C per hectare per year. At the original 0.97, the 2022 Footprint would be 4.77 and the fall since 2008 would be 20%.
+- The carbon sequestration rate is 0.73 t C per hectare per year. At the original 0.97, the 2022 Footprint would be 4.82 and the fall since 2008 would be 19%.
+- Some freight figures were withheld by the Census and are estimated. Other reasonable settings put the 2022 Footprint between about 5.89 and 5.94.
 - Almonds, walnuts and pistachios are missing from the 2008 account, so 2008 cropland is too low.
 - The US averages are official results from the 2026 Edition of the national accounts. The California figures use 2023 Edition factors and a different method, so gaps by land type are approximate.
+
+## Corrections
+
+**Version 1.3.0, December 27, 2026.** Three errors in the original workbook are corrected in 2022 and in 2008 by the same method:
+
+- Freight and rail weights in short tons had been used as metric tonnes, overstating them by about 10%.
+- Freight figures withheld by the Census had counted as zero, understating trade in both directions.
+- Cotton exports had been priced as cottonseed, overstating their weight.
+
+Together they moved the Footprint per person from 5.83 to 5.91 global hectares in 2022, and from 7.40 to 7.45 in 2008. The original 2008 account contains the same errors and is shown as filed.
 
 ## Research methods disclosure
 
@@ -37,7 +48,7 @@ During the preparation of this dashboard, Complexity Group used Claude (Claude O
 
 ## Citation
 
-> Complexity Group. (2026). *California's Ecological Footprint, 2008 and 2022* (Version 1.2.1) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
+> Complexity Group. (2026). *California's Ecological Footprint, 2008 and 2022* (Version 1.3.0) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
 
 Please also cite the original study:
 
