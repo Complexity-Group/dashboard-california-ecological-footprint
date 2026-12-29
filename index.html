@@ -240,5 +240,7 @@ rows($('#act2008'),ACT,[['2008','old']],2,'global hectares per person');
 $('#study2008').innerHTML=table(['Land type','Footprint, 2013 study','Footprint, recalculated','Biocapacity, 2013 study','Biocapacity, recalculated'],[...LAND,'Total'].map(l=>[l,f(STUDY[l][0],2),f(D.same.pc[l][3],2),...(l==='Carbon'?['–','–']:[f(STUDY[l][1],2),f(D.same.pc[l][4],2)])]));
 draw();usTab();open_(location.hash.slice(1));
 </script>
+<!-- Counts visits. The file is in the main site's repository. -->
+<script src="/analytics.js" async></script>
 </body>
 </html>
