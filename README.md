@@ -1,6 +1,6 @@
 # California's Ecological Footprint, 2002, 2008, and 2022
 
-**Live dashboard:** https://complexity-group.github.io/dashboard-california-ecological-footprint/
+**Live dashboard:** https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 A dashboard of California's Ecological Footprint in five tabs:
 
@@ -52,7 +52,7 @@ During the preparation of this dashboard, Complexity Group used Claude (Claude O
 
 ## Citation
 
-> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008, and 2022* (Version 1.0.0) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
+> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008, and 2022* (Version 1.0.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one year, or the comparison with the United States, use the citation at the foot of that tab.
 

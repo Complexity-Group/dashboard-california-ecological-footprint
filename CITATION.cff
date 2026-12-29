@@ -8,7 +8,7 @@ abstract: >-
   average. An independent update, not reviewed by Global Footprint Network.
 version: 1.0.0
 license: GPL-3.0-only
-url: "https://complexity-group.github.io/dashboard-california-ecological-footprint/"
+url: "https://www.complexitygroup.org/dashboard-california-ecological-footprint/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"
 date-released: 2026-12-27
 authors:
