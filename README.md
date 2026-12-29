@@ -1,4 +1,4 @@
-# California's Ecological Footprint, 2002, 2008 and 2022
+# California's Ecological Footprint, 2002, 2008, and 2022
 
 **Live dashboard:** https://complexity-group.github.io/dashboard-california-ecological-footprint/
 
@@ -16,7 +16,7 @@ Measured the same way in all three years, the Footprint per person was 8.23 glob
 |---|---|
 | `index.html` | The dashboard. Data, styles and charts are all inside; nothing else is loaded. |
 | `data/footprint.csv` | Footprint and biocapacity by land type, for 2002, both 2008 versions and 2022, plus the 2022 US average |
-| `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008 and 2022 |
+| `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008, and 2022 |
 | `workbook/` | The 2002 and 2022 Excel workbooks, with their input logs and assumptions |
 | `source-files/` | The original input files, with their owners and terms |
 | `CITATION.cff` | Citation details. GitHub shows these under "Cite this repository". |
@@ -48,11 +48,11 @@ The 2002 and 2022 results use the same method.
 
 ## Research methods disclosure
 
-During the preparation of this dashboard, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with locating and compiling 2002, 2008 and 2022 source data, updating and correcting the Ecological Footprint workbook, estimating inputs for which no 2002, 2008 or 2022 data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text. After using this tool, Complexity Group reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
+During the preparation of this dashboard, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with locating and compiling 2002, 2008, and 2022 source data, updating and correcting the Ecological Footprint workbook, estimating inputs for which no 2002, 2008, or 2022 data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text. After using this tool, Complexity Group reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
 
 ## Citation
 
-> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008 and 2022* (Version 1.0.0) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
+> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008, and 2022* (Version 1.0.0) [Data dashboard]. https://complexity-group.github.io/dashboard-california-ecological-footprint/
 
 To cite one year, or the comparison with the United States, use the citation at the foot of that tab.
 

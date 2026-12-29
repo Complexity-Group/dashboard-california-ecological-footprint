@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this dashboard or its data, please cite it and the original 2013 study and its methodology listed under references."
 type: dataset
-title: "California's Ecological Footprint, 2002, 2008 and 2022"
+title: "California's Ecological Footprint, 2002, 2008, and 2022"
 abstract: >-
   Dashboard and data on California's Ecological Footprint in 2002, 2008 and
   2022, with a comparison of the three years and of 2022 with the United States
