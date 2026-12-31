@@ -44,7 +44,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 
 ## Limits of the data
 
-- These are independent estimates.
+- These are Complexity Group's estimates.
 - Each calculated year could be about 0.7 higher or lower. The range comes from the gaps between two estimates in four years, a small sample. The rise from 1997 to 2002 and the changes since 2022 are too small to be findings.
 - Trade with other states has only one source, the Freight Analysis Framework. For 2008 it is from 2007, and for 2022 it is the average of 2017 and 2022.
 - No figures were found for the food, wood and paper that Californians themselves consume.
