@@ -4,7 +4,9 @@
 |---|---|
 | `SFA_California_1997.xlsx`, `SFA_California_2002.xlsx`, `SFA_California_2008.xlsx`, `SFA_California_2022.xlsx` | One workbook per calculated year |
 | `Comparison_1997-2022.xlsx` | The four years side by side, with ranges and the effect of each change |
+| `California_Footprint_1993.xlsx` | 1993, with its inputs and limits |
 | `California_Footprint_1961-2002_estimate.xlsx` | The estimate for 1961 to 2001, with its inputs and checks |
+| `California_Footprint_2003-2021_estimate.xlsx` | The estimate for 2003 to 2007 and 2009 to 2021, and biocapacity after 2022 |
 | `California_Footprint_2022-2026.xlsx` | 2022 to 2026, with its inputs, sources and projections |
 
 In each year's workbook, start with these sheets:

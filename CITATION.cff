@@ -3,11 +3,11 @@ message: "If you use this dashboard or its data, please cite it and the original
 type: dataset
 title: "California's Ecological Footprint, 1961 to 2026"
 abstract: >-
-  Dashboard and data on California's Ecological Footprint, calculated for 1997,
-  2002, 2008 and 2022, estimated for 1961 to 2001, and carried forward to 2026,
+  Dashboard and data on California's Ecological Footprint, calculated for 1993,
+  1997, 2002, 2008 and 2022, estimated for the other years from 1961, and carried forward to 2026,
   with a comparison of 2022 with the United States average. Complexity Group's
   estimates.
-version: 2.0.0
+version: 2.1.0
 license: GPL-3.0-only
 url: "https://www.complexitygroup.org/dashboard-california-ecological-footprint/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"
