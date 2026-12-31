@@ -1,58 +1,65 @@
-# California's Ecological Footprint, 2002, 2008, and 2022
+# California's Ecological Footprint, 1961 to 2026
 
 **Live dashboard:** https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
-A dashboard of California's Ecological Footprint in five tabs:
+A dashboard of California's Ecological Footprint in six tabs:
 
-- **2002**, **2008** and **2022**: one tab for each year, with only that year's results
-- **2002–2022**: the three years compared, measured the same way
+- **1997**, **2002**, **2008** and **2022**: one tab for each year calculated in full
+- **1961–2026**: every year, with the four calculated years compared
 - **California vs US**: California against the United States average, 2022
 
-Measured the same way in all three years, the Footprint per person was 8.23 global hectares in 2002, 7.45 in 2008 and 5.91 in 2022. That is a drop of 28% since 2002 and 21% since 2008. The original study, published in 2013, reported 5.92 for 2008, using older assumptions. In 2022, California was 21% below the US average of 7.49.
+| Global hectares per person | 1997 | 2002 | 2008 | 2022 |
+|---|---|---|---|---|
+| Best estimate | 7.30 | 7.93 | 7.04 | 5.90 |
+| Likely range | 6.63 to 7.98 | 7.26 to 8.61 | 6.36 to 7.71 | 5.23 to 6.57 |
+| Separate estimate, from other data | 7.11 | 7.69 | 6.96 | 5.71 |
+
+The Footprint per person fell 19% from 1997 to 2022. It has been about level since, at 5.8 to 5.9 a year through 2026. An estimate for earlier years suggests a peak of about 9.1 (8.3 to 10.0) in 1977. In 2022, California was 21% below the US average of 7.49.
+
+## What changed in version 2.0.0
+
+Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures should not be compared with the ones here. The new version:
+
+- adds 1997, an estimate for 1961 to 2001, and figures for 2023 to 2026
+- calculates carbon from complete freight data, and no longer adds a US average for government and investment spending, which would count many goods twice
+- averages two sources for goods from abroad: freight tables and Census import weights
+- takes cropland, grazing land, fishing grounds and forest products from Global Footprint Network's spending-based 2008 estimate for California, moved to each year with the change in the US accounts
+- uses the share of CO2 absorbed by the ocean from the Global Carbon Budget 2025, as a five-year average for each year, in place of 27.9% in every year
+- uses the 2026 Edition of the state emissions inventory
+- adds almonds, walnuts and pistachios to 2008 biocapacity
 
 ## Files
 
 | File | Contents |
 |---|---|
-| `index.html` | The dashboard. Data, styles and charts are all inside; nothing else is loaded. |
-| `data/footprint.csv` | Footprint and biocapacity by land type, for 2002, both 2008 versions and 2022, plus the 2022 US average |
-| `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008, and 2022 |
-| `workbook/` | The 2002 and 2022 Excel workbooks, with their input logs and assumptions |
-| `source-files/` | The original input files, with their owners and terms |
+| `index.html` | The dashboard. Data, styles and charts are all inside. |
+| `data/footprint_by_year.csv` | Footprint, range, biocapacity and population for each year shown, 1961 to 2026, with the status of each figure |
+| `data/footprint.csv` | Footprint, separate estimate and biocapacity by land type, 1997, 2002, 2008 and 2022, plus the 2022 US average |
+| `data/carbon_components.csv` | What makes up the carbon Footprint: emissions, electricity, goods in and out, and international fuel |
+| `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008 and 2022, 2026 Edition |
+| `workbook/` | The Excel workbooks, with their sources and assumptions |
+| `source-files/` | Original input files, with their owners and terms |
 | `CITATION.cff` | Citation details. GitHub shows these under "Cite this repository". |
 | `LICENSE` | GNU General Public License v3.0 |
 
 ## Limits of the data
 
-- The 2002 and 2022 results are an independent update. Global Footprint Network has not reviewed them.
-- Some 2002 inputs are estimated, mainly US government and investment spending, forest product imports and ten freight groups withheld by the Census. Changing them one at a time puts the 2002 Footprint between 8.03 and 8.34.
-- For 2008 and 2022, freight in and out of California is from 2007. For 2022, rail crop imports, seafood trade, forest product imports and world crop yields are from 2008.
-- The carbon sequestration rate is 0.73 t C per hectare per year. At the original 0.97, the 2022 Footprint would be 4.82 and the fall since 2008 would be 19%.
-- Some freight figures were withheld by the Census and are estimated. Other reasonable settings put the 2022 Footprint between about 5.89 and 5.94.
-- Almonds, walnuts and pistachios are missing from the 2008 account, so 2008 cropland is too low. Without them, the 2002 Footprint would be 8.14.
-- The US averages are official results from the 2026 Edition of the national accounts. The California figures use 2023 Edition factors and a different method, so gaps by land type are approximate.
-
-## How the 2008 figures differ from the original
-
-The original 2013 study reported 5.92 global hectares per person for 2008. The workbook that accompanies it gives 6.00; the two differ mainly in grazing land and built-up land. `data/footprint.csv` lists the workbook's figures as "2008 as filed" and the recalculated figures used here, 7.45, as "2008 same method".
-
-The recalculation uses the 2023 Edition factors, a carbon sequestration rate of 0.73 t C per hectare per year, revised 2008 emissions, and five corrections to the original workbook:
-
-- Some areas in acres had been used as hectares.
-- Grazing land had not been capped at the land available, as the published method requires.
-- Freight and rail weights in short tons had been used as metric tonnes, overstating them by about 10%.
-- Freight figures withheld by the Census had counted as zero, understating trade in both directions.
-- Cotton exports had been priced as cottonseed, overstating their weight.
-
-The 2002 and 2022 results use the same method.
+- These are independent estimates. Global Footprint Network has not reviewed them.
+- Each calculated year could be about 0.7 higher or lower. The range comes from the gaps between two estimates in four years, a small sample. The rise from 1997 to 2002 and the changes since 2022 are too small to be findings.
+- Trade with other states has only one source, the Freight Analysis Framework. For 2008 it is from 2007, and for 2022 it is the average of 2017 and 2022.
+- No figures were found for the food, wood and paper that Californians themselves consume.
+- 1961 to 1996 are carried back from 1997 with state emissions and US accounts. California trade data were not used for those years, so the size and year of the peak are uncertain.
+- 2025 is partly projected and 2026 is a projection.
+- Forests are assumed to absorb 0.73 tonnes of carbon per hectare a year. The published range, 0.37 either way, would move the 2022 total anywhere from 4.7 to 9.7. It moves every year in the same direction.
+- The US averages are official results from the 2026 Edition of the national accounts. The California figures use a different method, so gaps by land type are approximate.
 
 ## Research methods disclosure
 
-During the preparation of this dashboard, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with locating and compiling 2002, 2008, and 2022 source data, updating and correcting the Ecological Footprint workbook, estimating inputs for which no 2002, 2008, or 2022 data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text. After using this tool, Complexity Group reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
+During the preparation of this dashboard, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with locating and compiling source data, updating and correcting the Ecological Footprint workbooks, developing the best-estimate method, estimating inputs for which no data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text. Complexity Group reviewed, edited, and validated the first version (1.0.0). The new figures in version 2.0.0 have not yet been through that review.
 
 ## Citation
 
-> Complexity Group. (2026). *California's Ecological Footprint, 2002, 2008, and 2022* (Version 1.0.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2026). *California's Ecological Footprint, 1961 to 2026* (Version 2.0.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one year, or the comparison with the United States, use the citation at the foot of that tab.
 
@@ -62,7 +69,7 @@ Please also cite the original study and its method:
 >
 > Moore, D., Larson, J., Iha, K., Gracey, K., & Wackernagel, M. (2013). *Methodology for Calculating the Ecological Footprint of California*. Global Footprint Network.
 
-Calculation factors come from the National Ecological Footprint and Biocapacity Accounts, 2023 Edition, licensed CC BY-SA 4.0. Other sources are listed in `CITATION.cff` and at the foot of the dashboard.
+Calculation factors come from the National Ecological Footprint and Biocapacity Accounts, 2023 Edition, and US figures from the 2026 Edition, both licensed CC BY-SA 4.0. Other sources are listed in `CITATION.cff` and at the foot of the dashboard.
 
 ## License
 
