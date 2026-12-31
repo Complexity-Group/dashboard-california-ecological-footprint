@@ -20,6 +20,6 @@ In each year's workbook, start with these sheets:
 
 "Published" in these workbooks means version 1.0.0 of the dashboard, which used the 2013 method. The columns by that method keep the older ocean uptake, so they are not on the same basis as the best estimate.
 
-**These are independent estimates.** Global Footprint Network has not reviewed them.
+**These are independent estimates.**
 
 **Terms.** The workbooks are adapted from Global Footprint Network's State Footprint Account, which states no license. The GPL v3 license of this repository does not apply to them; contact Global Footprint Network before reusing them.

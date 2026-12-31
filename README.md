@@ -44,7 +44,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 
 ## Limits of the data
 
-- These are independent estimates. Global Footprint Network has not reviewed them.
+- These are independent estimates.
 - Each calculated year could be about 0.7 higher or lower. The range comes from the gaps between two estimates in four years, a small sample. The rise from 1997 to 2002 and the changes since 2022 are too small to be findings.
 - Trade with other states has only one source, the Freight Analysis Framework. For 2008 it is from 2007, and for 2022 it is the average of 2017 and 2022.
 - No figures were found for the food, wood and paper that Californians themselves consume.
@@ -55,7 +55,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 
 ## Research methods disclosure
 
-During the preparation of this dashboard, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with locating and compiling source data, updating and correcting the Ecological Footprint workbooks, developing the best-estimate method, estimating inputs for which no data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text. Complexity Group reviewed, edited, and validated the first version (1.0.0). The new figures in version 2.0.0 have not yet been through that review.
+During the preparation of this dashboard, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with locating and compiling source data, updating and correcting the Ecological Footprint workbooks, developing the best-estimate method, estimating inputs for which no data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text.
 
 ## Citation
 
