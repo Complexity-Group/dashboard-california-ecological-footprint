@@ -55,7 +55,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 
 ## Research methods disclosure
 
-During the preparation of this dashboard, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with locating and compiling source data, updating and correcting the Ecological Footprint workbooks, developing the best-estimate method, estimating inputs for which no data were available, writing the Python and JavaScript code, designing the charts and page layout, and drafting the explanatory text.
+Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
