@@ -28,7 +28,7 @@ body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.5 var(--se
 .mark{flex:1;display:flex;align-items:center;padding:0 30px;font-size:1.12rem;line-height:1.15;color:inherit;text-decoration:none}
 [role=tablist]{display:flex}
 [role=tab]{font:500 .84rem/1 var(--sans);color:var(--ink);background:none;border:0;border-left:1px solid var(--rule);padding:0 24px;height:62px;cursor:pointer;white-space:nowrap}
-[role=tab]:hover{background:#e0dcd2}[role=tab][aria-selected=true]{background:var(--ink);color:#f3f0ea}
+[role=tab]:hover{background:#e0dcd2}[role=tab][aria-selected=true]{background:#e3dfd4;color:var(--ink)}
 [role=tab]:focus-visible{outline:3px solid var(--focus);outline-offset:-5px}[role=tab][aria-selected=true]:focus-visible{outline-color:var(--mint)}
 .hero{display:grid;grid-template-columns:1fr 340px;gap:40px;align-items:end;padding-top:72px;padding-bottom:64px}
 h1{font-weight:300;font-size:clamp(2.7rem,6.3vw,4.9rem);line-height:.98;letter-spacing:-.035em;margin:0}
@@ -92,15 +92,67 @@ footer dt{padding:22px 30px;font:700 .7rem/1.5 var(--sans);letter-spacing:.1em;t
 .sec .bd{padding-bottom:58px}footer dd:has(.up){padding-bottom:36px}
 @media(max-width:760px){.up{right:20px}}
 @media print{.up{display:none}}
+
+/* Site header, stacked above the page's own bar */
+.site{position:sticky;top:0;z-index:6;height:63px;background:linear-gradient(90deg,transparent,var(--rule) 12%,var(--rule) 88%,transparent) bottom/100% 1px no-repeat,var(--page)}
+.site-in{--edge:max(20px,(100vw - 1216px)/2);margin:0 var(--edge);position:relative;display:flex;justify-content:space-between;height:62px;border-left:1px solid var(--rule)}
+.site-logo{display:flex;align-items:center;gap:10px;padding-left:28px;font:500 1.344rem/1.02 var(--serif);letter-spacing:-.015em;color:var(--ink);text-decoration:none}
+.site-logo:hover{color:var(--ink)}.site-logo span{font-family:inherit}.site-logo img{display:block;width:50px;height:50px}
+.site nav{display:flex;flex:none}
+.site nav a{display:grid;place-items:center;flex:none;height:auto;min-width:122px;padding:0 16px;border-left:1px solid var(--rule);font:500 .84rem/1.2 var(--sans);color:var(--ink);text-decoration:none;white-space:nowrap}
+.site nav a:first-child{border-left:1px solid var(--rule)}.site nav a:last-child{border-right:1px solid var(--rule)}
+.site nav a:hover{background:none;color:var(--new)}.site nav a:focus-visible{outline-offset:-4px}
+.site nav .give{display:flex;align-items:center;justify-content:center;gap:9px;background:var(--new);color:#fff;border-color:var(--new)}
+.site nav .give:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.site .give svg{width:9px;height:9px;fill:none;stroke:currentColor;stroke-width:1.2}
+.site-skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--page);padding:10px 14px;font:600 .9rem var(--sans);color:var(--ink)}.site-skip:focus{top:10px}
+@media(min-width:861px) and (max-width:1100px){.site nav a{min-width:0;padding:0 14px}}
+@media(max-width:860px){.site{height:105px}.site-in{flex-direction:column;height:104px;border-right:1px solid var(--rule)}.site-logo{height:61px;flex:none}.site nav{border-top:1px solid var(--rule);height:42px}.site nav a{flex:auto;min-width:0;padding:0 6px;font-size:.78rem}.site nav a:first-child{border-left:0}.site nav a:nth-child(5){border-right:0}.site nav .give{position:absolute;right:0;top:0;height:61px;padding:0 20px;border:0}}
+@media(max-width:700px){.site-in{--edge:12px}.site-logo{padding-left:12px}}
+@media(max-width:400px){.site nav a:not(.give){padding:0 3px;font-size:min(.78rem,3.3vw)}}
+@media(max-height:480px){.site{position:relative}}
+@media print{.site,.site-skip{display:none}}
+/* The page bar scrolls away under the site header, as on complexitykids.org/books.html */
+.tabs{position:static}
+.tabs [role=tab]{height:54px}
+html{scroll-padding-top:63px}main [id][id]{scroll-margin-top:0!important}
+@media(max-width:860px){html{scroll-padding-top:105px}}
+@media(max-height:480px){html{scroll-padding-top:0}}
+
+/* The footer of the Complexity Group home page */
+.cgf{--page:#ebe8e1;--ink:#22211d;--ink2:#565249;--rule:#5c5950;--new:#006b45;--sans:Manrope,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--serif:Newsreader,Georgia,"Times New Roman",serif;margin-top:64px;background:#e3dfd4;color:var(--ink);font:400 1rem/1.5 var(--serif);text-align:left;overflow:clip}
+.cgf *{box-sizing:border-box;font-family:inherit}
+.cgf a{color:inherit;text-decoration:none}.cgf a:hover{color:var(--new)}.cgf a:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+.cgf-box{--edge:max(20px,(100vw - 1216px)/2);margin:0 var(--edge);position:relative;border:1px solid var(--rule)}
+.cgf-box::before,.cgf-box::after{content:"";position:absolute;left:calc(-1*var(--edge));right:calc(-1*var(--edge));height:1px;top:-1px;background:linear-gradient(90deg,transparent,var(--rule) var(--edge),var(--rule) calc(100% - var(--edge)),transparent)}
+.cgf-box::after{top:auto;bottom:-1px}
+.cgf-logo{padding:64px 30px 74px}.cgf .cgf-logo a{display:inline-flex;align-items:center;gap:16px;font:500 2.2rem/1.02 var(--serif);letter-spacing:-.015em;color:var(--ink)}.cgf-logo img{display:block;width:82px;height:82px;margin:0}
+.cgf-cols{display:grid;grid-template-columns:2fr 1fr 1fr;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}.cgf-cols>*{margin:0;padding:26px 30px 34px}.cgf-cols>*+*{border-left:1px solid var(--rule)}
+.cgf-cols>p{max-width:none;font-size:1.1rem;line-height:1.5;color:var(--ink2)}
+.cgf .cgf-cols h2{margin:0 0 10px;padding:0;font:500 .7rem/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.cgf-cols ul{list-style:none;margin:0;padding:0}.cgf-cols li{margin:0}.cgf .cgf-cols li a{display:inline-block;padding:4px 0;font:400 1.1rem/1.35 var(--serif);color:var(--ink);overflow-wrap:anywhere}.cgf .cgf-cols li a:hover{color:var(--new);text-decoration:underline;text-underline-offset:4px}
+.cgf-cols address{margin-top:12px;font-style:normal;font-size:1.02rem;line-height:1.45;color:var(--ink2)}
+.cgf-end{display:flex;justify-content:space-between;gap:16px;padding:14px 30px;font:400 .8rem/1.4 var(--sans);color:var(--ink2)}.cgf-end a{white-space:nowrap}.cgf-end svg{width:9px;height:9px;fill:none;stroke:currentColor;stroke-width:1.3}
+.cgf-ein{white-space:nowrap}.cgf .cgf-end a.cgf-ein{margin-left:12px;text-decoration:underline;text-underline-offset:3px}
+@media(min-width:1001px){.cgf-box{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr) minmax(256px,1fr);grid-template-rows:auto 1fr auto}.cgf-logo{grid-area:1/1;padding:34px 30px 0}.cgf-cols{display:contents}.cgf-cols>p{grid-area:2/1;padding:20px 30px 36px}.cgf-cols>div{grid-row:1/3;border-left:1px solid var(--rule)}.cgf-end{grid-area:3/1/4/-1;border-top:1px solid var(--rule)}}
+@media(max-width:1000px){.cgf-logo{padding-block:30px 0}.cgf-cols{grid-template-columns:1fr 1fr;border-top:0}.cgf-cols>p{grid-column:1/3;border-bottom:1px solid var(--rule);padding-block:18px 30px}.cgf-cols>p+*{border-left:0}}
+@media(max-width:700px){.cgf-box{--edge:12px}.cgf-logo{padding:30px 14px 0}.cgf-cols>*{padding-inline:14px}.cgf-end{padding-inline:14px}}
+@media(max-width:460px){.cgf-cols{grid-template-columns:minmax(0,1fr)}.cgf-cols>p{grid-column:1}.cgf-cols>*+*{border-left:0}.cgf-cols>div+div{border-top:1px solid var(--rule)}}
+@media print{.cgf{display:none}}
 </style>
 </head>
 <body>
+<a class="site-skip" href="#main">Skip to the page</a>
+<header class="site"><div class="site-in">
+<a class="site-logo" href="/"><img src="/logo.svg" width="50" height="50" alt=""><span>Complexity<br>Group</span></a>
+<nav aria-label="Main"><a href="/#about">About</a><a href="/#approach">Approach</a><a href="/#projects">Projects</a><a href="/newsletter/">Newsletter</a><a href="/contact/">Contact</a><a class="give" href="/donate/">Donate <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M4 2H10V8"/></svg></a></nav>
+</div></header>
 <div class="tabs"><div class="bar"><a class="mark" href="#compare">California's Ecological Footprint</a><div role="tablist" aria-label="Dashboard views"><button role="tab" type="button" id="t-y2002" data-p="y2002" aria-controls="p-y2002">2002</button><button role="tab" type="button" id="t-y2008" data-p="y2008" aria-controls="p-y2008">2008</button><button role="tab" type="button" id="t-y2022" data-p="y2022" aria-controls="p-y2022">2022</button><button role="tab" type="button" id="t-compare" data-p="compare" aria-controls="p-compare">2002–2022</button><button role="tab" type="button" id="t-us" data-p="us" aria-controls="p-us">California vs US</button></div></div></div>
 <header class="hero w">
   <h1><span>California's</span><span class="it">Ecological Footprint</span></h1>
   <p>How much productive land and water it takes to supply what Californians consume and to absorb their carbon emissions, <span id="when">in 2002, 2008, and 2022</span>.</p>
 </header>
-<main>
+<main id="main">
 <div class="line"></div><div aria-labelledby="t-y2002" class="panel" id="p-y2002" role="tabpanel" tabindex="0"><div class="intro w"><p class="eyebrow">California in 2002</p><h2 class="big" id="y2002-h"></h2><p id="y2002-lede"></p><div class="controls"><fieldset><legend>Show</legend><div class="seg"><label><input checked="" data-k="unit" name="unit-y2002" type="radio" value="pc"/><span>Per person</span></label><label><input data-k="unit" name="unit-y2002" type="radio" value="tot"/><span>Whole state</span></label></div></fieldset></div></div><div class="frame"><section aria-label="Key figures" class="kpis line" id="y2002-k"></section><section class="sec line"><div class="hd"><p class="eyebrow"><b>01</b>Land types</p><h2 id="y2002-lt"></h2><p class="sub">Consumption Footprint by land type, <span class="u"></span>.</p></div><div class="bd"><div id="y2002-land"></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section><div class="two"><section class="sec line"><div class="hd"><p class="eyebrow"><b>02</b>Biocapacity</p><h2>Biocapacity inside California</h2><p class="sub">What the state's own land and waters can supply, <span class="u"></span>. Carbon has no biocapacity of its own; it draws on forest.</p></div><div class="bd"><div id="y2002-bio"></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 <section class="sec line"><div class="hd"><p class="eyebrow"><b>03</b>Trade</p><h2>Production, imports and exports</h2><p class="sub">Consumption is production plus imports minus exports, <span class="u"></span>.</p></div><div class="bd"><div id="y2002-flow"></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 </div><section class="sec line"><div class="hd"><p class="eyebrow"><b>04</b>Emissions</p><h2 id="y2002-ct"></h2><p class="sub">California CO<sub>2</sub> emissions by sector, million tonnes.</p></div><div class="bd"><div id="y2002-co2"></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section><section class="sec line"><div class="hd"><p class="eyebrow"><b>05</b>Sensitivity</p><h2>How much the 2002 result depends on key choices</h2><p class="sub">Consumption Footprint in 2002, global hectares per person, recalculated with one choice changed at a time.</p></div><div class="bd"><div id="sens2002"></div><p class="note">Changing the estimated inputs one at a time puts the total between 8.03 and 8.34. The carbon sequestration rate matters far more: at the original rate, the total would be 6.63.</p></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section><section class="sec line"><div class="hd"><p class="eyebrow"><b>06</b>Data quality</p><h2>Read this before quoting the numbers</h2><p class="sub">Most 2002 inputs are published figures. A few had to be estimated or taken from 2008.</p></div><div class="bd"><div class="tblwrap"><table class="src"><thead><tr><th>Input</th><th>Year used</th><th>Why it matters</th></tr></thead><tbody>
@@ -148,6 +200,14 @@ footer dt{padding:22px 30px;font:700 .7rem/1.5 var(--sans);letter-spacing:.1em;t
 </dl>
 <div class="end line"></div>
 </footer>
+<footer class="cgf">
+<div class="cgf-box"><div class="cgf-logo"><a href="/"><img src="/logo.svg" width="82" height="82" alt=""><span>Complexity<br>Group</span></a></div>
+<div class="cgf-cols"><p>Complexity Group accelerates social and environmental sustainability through research, implementation, and education.</p>
+<div><h2>Explore</h2><ul><li><a href="/#about">About</a></li><li><a href="/#approach">Approach</a></li><li><a href="/#projects">Projects</a></li></ul></div>
+<div><h2>Contact</h2><ul><li><a href="mailto:info@complexitygroup.org">info@complexitygroup.org</a></li><li><a href="https://calendar.app.google/174FQKkpezqAiNYN7">Schedule a conversation</a></li><li><a href="/newsletter/">Newsletter</a></li><li><a href="https://www.linkedin.com/company/complexity-group-np/">LinkedIn</a></li></ul><address>201 Cuesta Drive<br>Los Altos, CA 94022</address></div></div>
+<div class="cgf-end"><span>© 2024–<span class="cgf-year">2026</span> Complexity Group. <span class="cgf-ein">EIN 41-3439836</span> <a class="cgf-ein" href="/privacy/">Privacy</a></span><a href="#top">Back to top <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></div></div>
+</footer>
+<script>document.querySelector(".cgf-year").textContent=Math.max(2026,new Date().getFullYear())</script>
 <div id="tip" role="tooltip"></div>
 <script>
 // Each list: [production, imports, exports, consumption, biocapacity]. pc = gha per person, tot = million gha.
