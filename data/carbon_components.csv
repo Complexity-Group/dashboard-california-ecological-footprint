@@ -1,29 +1,235 @@
 year,component,gha_per_person
+1961,"Emissions in California, with interstate flights",3.2966
+1961,Imported electricity,0.0132
+1961,"Traded goods, in less out, with international fuel",0.6024
+1962,"Emissions in California, with interstate flights",3.2081
+1962,Imported electricity,0.0
+1962,"Traded goods, in less out, with international fuel",0.5976
+1963,"Emissions in California, with interstate flights",3.197
+1963,Imported electricity,0.0
+1963,"Traded goods, in less out, with international fuel",0.602
+1964,"Emissions in California, with interstate flights",3.3402
+1964,Imported electricity,0.0
+1964,"Traded goods, in less out, with international fuel",0.6219
+1965,"Emissions in California, with interstate flights",3.3743
+1965,Imported electricity,0.0
+1965,"Traded goods, in less out, with international fuel",0.6354
+1966,"Emissions in California, with interstate flights",3.635
+1966,Imported electricity,0.0189
+1966,"Traded goods, in less out, with international fuel",0.6822
+1967,"Emissions in California, with interstate flights",3.7434
+1967,Imported electricity,0.0094
+1967,"Traded goods, in less out, with international fuel",0.7064
+1968,"Emissions in California, with interstate flights",4.1378
+1968,Imported electricity,0.0744
+1968,"Traded goods, in less out, with international fuel",0.7768
+1969,"Emissions in California, with interstate flights",4.2452
+1969,Imported electricity,0.1095
+1969,"Traded goods, in less out, with international fuel",0.8146
+1970,"Emissions in California, with interstate flights",4.2636
+1970,Imported electricity,0.1927
+1970,"Traded goods, in less out, with international fuel",0.8294
+1971,"Emissions in California, with interstate flights",4.4076
+1971,Imported electricity,0.2851
+1971,"Traded goods, in less out, with international fuel",0.8556
+1972,"Emissions in California, with interstate flights",4.538
+1972,Imported electricity,0.394
+1972,"Traded goods, in less out, with international fuel",0.9005
+1973,"Emissions in California, with interstate flights",4.7176
+1973,Imported electricity,0.272
+1973,"Traded goods, in less out, with international fuel",0.9201
+1974,"Emissions in California, with interstate flights",4.3027
+1974,Imported electricity,0.3559
+1974,"Traded goods, in less out, with international fuel",0.8685
+1975,"Emissions in California, with interstate flights",4.3664
+1975,Imported electricity,0.5671
+1975,"Traded goods, in less out, with international fuel",0.879
+1976,"Emissions in California, with interstate flights",4.518
+1976,Imported electricity,0.7362
+1976,"Traded goods, in less out, with international fuel",0.9357
+1977,"Emissions in California, with interstate flights",4.8365
+1977,Imported electricity,0.5099
+1977,"Traded goods, in less out, with international fuel",0.9548
+1978,"Emissions in California, with interstate flights",4.5401
+1978,Imported electricity,0.5657
+1978,"Traded goods, in less out, with international fuel",0.9335
+1979,"Emissions in California, with interstate flights",4.6189
+1979,Imported electricity,0.4572
+1979,"Traded goods, in less out, with international fuel",0.9226
+1980,"Emissions in California, with interstate flights",4.2209
+1980,Imported electricity,0.5473
+1980,"Traded goods, in less out, with international fuel",0.8655
+1981,"Emissions in California, with interstate flights",3.8878
+1981,Imported electricity,0.6278
+1981,"Traded goods, in less out, with international fuel",0.8105
+1982,"Emissions in California, with interstate flights",3.3119
+1982,Imported electricity,0.6698
+1982,"Traded goods, in less out, with international fuel",0.7264
+1983,"Emissions in California, with interstate flights",3.1954
+1983,Imported electricity,0.6419
+1983,"Traded goods, in less out, with international fuel",0.7123
+1984,"Emissions in California, with interstate flights",3.3816
+1984,Imported electricity,0.7203
+1984,"Traded goods, in less out, with international fuel",0.7475
+1985,"Emissions in California, with interstate flights",3.3921
+1985,Imported electricity,0.7193
+1985,"Traded goods, in less out, with international fuel",0.7497
+1986,"Emissions in California, with interstate flights",3.2508
+1986,Imported electricity,0.7561
+1986,"Traded goods, in less out, with international fuel",0.7449
+1987,"Emissions in California, with interstate flights",3.5206
+1987,Imported electricity,0.7512
+1987,"Traded goods, in less out, with international fuel",0.7888
+1988,"Emissions in California, with interstate flights",3.5401
+1988,Imported electricity,0.8707
+1988,"Traded goods, in less out, with international fuel",0.8164
+1989,"Emissions in California, with interstate flights",3.5912
+1989,Imported electricity,0.6317
+1989,"Traded goods, in less out, with international fuel",0.8001
+1990,"Emissions in California, with interstate flights",3.4679
+1990,Imported electricity,0.6849
+1990,"Traded goods, in less out, with international fuel",0.797
+1991,"Emissions in California, with interstate flights",3.2545
+1991,Imported electricity,0.6224
+1991,"Traded goods, in less out, with international fuel",0.7533
+1992,"Emissions in California, with interstate flights",3.2233
+1992,Imported electricity,0.5415
+1992,"Traded goods, in less out, with international fuel",0.7514
+1993,"Emissions in California, with interstate flights",3.0999
+1993,Imported electricity,0.5904
+1993,"Traded goods, in less out, with international fuel",1.7023
+1993,"Emissions in California, with interstate flights",0.4992
+1993,Imported electricity,-1.1706
+1993,"Traded goods, in less out, with international fuel",-0.3699
+1993,"Emissions in California, with interstate flights",0.0813
+1994,"Emissions in California, with interstate flights",3.2816
+1994,Imported electricity,0.5949
+1994,"Traded goods, in less out, with international fuel",0.7934
+1995,"Emissions in California, with interstate flights",3.2285
+1995,Imported electricity,0.5875
+1995,"Traded goods, in less out, with international fuel",0.8198
+1996,"Emissions in California, with interstate flights",3.2472
+1996,Imported electricity,0.5423
+1996,"Traded goods, in less out, with international fuel",0.8542
 1997,"Emissions in California, with interstate flights",3.2782
 1997,Imported electricity,0.6026
-1997,Goods from other states,1.9019
-1997,Goods from abroad,0.6399
-1997,Goods to other states,-1.2888
-1997,Goods sent abroad,-0.4634
-1997,Share of international aircraft and ship fuel,0.1099
+1997,"Traded goods, in less out, with international fuel",1.9019
+1997,"Emissions in California, with interstate flights",0.6399
+1997,Imported electricity,-1.2888
+1997,"Traded goods, in less out, with international fuel",-0.4634
+1997,"Emissions in California, with interstate flights",0.1099
+1998,"Emissions in California, with interstate flights",3.3679
+1998,Imported electricity,0.6278
+1998,"Traded goods, in less out, with international fuel",1.0289
+1999,"Emissions in California, with interstate flights",3.4
+1999,Imported electricity,0.6006
+1999,"Traded goods, in less out, with international fuel",1.1395
+2000,"Emissions in California, with interstate flights",3.4762
+2000,Imported electricity,0.4354
+2000,"Traded goods, in less out, with international fuel",1.2507
+2001,"Emissions in California, with interstate flights",3.4845
+2001,Imported electricity,0.5557
+2001,"Traded goods, in less out, with international fuel",1.3624
 2002,"Emissions in California, with interstate flights",3.4378
 2002,Imported electricity,0.5488
-2002,Goods from other states,2.0612
-2002,Goods from abroad,0.9472
-2002,Goods to other states,-1.1994
-2002,Goods sent abroad,-0.4697
-2002,Share of international aircraft and ship fuel,0.1219
+2002,"Traded goods, in less out, with international fuel",2.0612
+2002,"Emissions in California, with interstate flights",0.9472
+2002,Imported electricity,-1.1994
+2002,"Traded goods, in less out, with international fuel",-0.4697
+2002,"Emissions in California, with interstate flights",0.1219
+2003,"Emissions in California, with interstate flights",3.3285
+2003,Imported electricity,0.5915
+2003,"Traded goods, in less out, with international fuel",1.4042
+2004,"Emissions in California, with interstate flights",3.3516
+2004,Imported electricity,0.594
+2004,"Traded goods, in less out, with international fuel",1.3551
+2005,"Emissions in California, with interstate flights",3.281
+2005,Imported electricity,0.5654
+2005,"Traded goods, in less out, with international fuel",1.2945
+2006,"Emissions in California, with interstate flights",3.3419
+2006,Imported electricity,0.4936
+2006,"Traded goods, in less out, with international fuel",1.2347
+2007,"Emissions in California, with interstate flights",3.3171
+2007,Imported electricity,0.5355
+2007,"Traded goods, in less out, with international fuel",1.1683
 2008,"Emissions in California, with interstate flights",3.169
 2008,Imported electricity,0.5823
-2008,Goods from other states,1.9777
-2008,Goods from abroad,1.2019
-2008,Goods to other states,-1.5378
-2008,Goods sent abroad,-0.6866
-2008,Share of international aircraft and ship fuel,0.1151
+2008,"Traded goods, in less out, with international fuel",1.9777
+2008,"Emissions in California, with interstate flights",1.2019
+2008,Imported electricity,-1.5378
+2008,"Traded goods, in less out, with international fuel",-0.6866
+2008,"Emissions in California, with interstate flights",0.1151
+2009,"Emissions in California, with interstate flights",3.0577
+2009,Imported electricity,0.4253
+2009,"Traded goods, in less out, with international fuel",1.0184
+2010,"Emissions in California, with interstate flights",3.0003
+2010,Imported electricity,0.3824
+2010,"Traded goods, in less out, with international fuel",1.0441
+2011,"Emissions in California, with interstate flights",2.888
+2011,Imported electricity,0.405
+2011,"Traded goods, in less out, with international fuel",1.0413
+2012,"Emissions in California, with interstate flights",2.9163
+2012,Imported electricity,0.3836
+2012,"Traded goods, in less out, with international fuel",1.0511
+2013,"Emissions in California, with interstate flights",2.8728
+2013,Imported electricity,0.3394
+2013,"Traded goods, in less out, with international fuel",1.0655
+2014,"Emissions in California, with interstate flights",2.8014
+2014,Imported electricity,0.306
+2014,"Traded goods, in less out, with international fuel",1.0772
+2015,"Emissions in California, with interstate flights",2.7859
+2015,Imported electricity,0.2784
+2015,"Traded goods, in less out, with international fuel",1.0844
+2016,"Emissions in California, with interstate flights",2.7145
+2016,Imported electricity,0.2136
+2016,"Traded goods, in less out, with international fuel",1.0664
+2017,"Emissions in California, with interstate flights",2.6732
+2017,Imported electricity,0.1925
+2017,"Traded goods, in less out, with international fuel",1.0723
+2018,"Emissions in California, with interstate flights",2.6503
+2018,Imported electricity,0.1963
+2018,"Traded goods, in less out, with international fuel",1.1035
+2019,"Emissions in California, with interstate flights",2.6457
+2019,Imported electricity,0.1743
+2019,"Traded goods, in less out, with international fuel",1.1137
+2020,"Emissions in California, with interstate flights",2.3407
+2020,Imported electricity,0.1499
+2020,"Traded goods, in less out, with international fuel",1.0221
+2021,"Emissions in California, with interstate flights",2.4844
+2021,Imported electricity,0.1616
+2021,"Traded goods, in less out, with international fuel",1.116
 2022,"Emissions in California, with interstate flights",2.4417
 2022,Imported electricity,0.1429
-2022,Goods from other states,1.4215
-2022,Goods from abroad,1.4955
-2022,Goods to other states,-1.3127
-2022,Goods sent abroad,-0.5077
-2022,Share of international aircraft and ship fuel,0.0363
+2022,"Traded goods, in less out, with international fuel",1.4215
+2022,"Emissions in California, with interstate flights",1.4955
+2022,Imported electricity,-1.3127
+2022,"Traded goods, in less out, with international fuel",-0.5077
+2022,"Emissions in California, with interstate flights",0.0363
+2023,"Emissions in California, with interstate flights",2.3595
+2023,Imported electricity,0.1292
+2023,"Traded goods, in less out, with international fuel",1.4001
+2023,"Emissions in California, with interstate flights",1.416
+2023,Imported electricity,-1.2799
+2023,"Traded goods, in less out, with international fuel",-0.4786
+2023,"Emissions in California, with interstate flights",0.0393
+2024,"Emissions in California, with interstate flights",2.2239
+2024,Imported electricity,0.1414
+2024,"Traded goods, in less out, with international fuel",1.3906
+2024,"Emissions in California, with interstate flights",1.5444
+2024,Imported electricity,-1.2591
+2024,"Traded goods, in less out, with international fuel",-0.4516
+2024,"Emissions in California, with interstate flights",0.0436
+2025,"Emissions in California, with interstate flights",2.1495
+2025,Imported electricity,0.1361
+2025,"Traded goods, in less out, with international fuel",1.3688
+2025,"Emissions in California, with interstate flights",1.5034
+2025,Imported electricity,-1.2394
+2025,"Traded goods, in less out, with international fuel",-0.4345
+2025,"Emissions in California, with interstate flights",0.0459
+2026,"Emissions in California, with interstate flights",2.056
+2026,Imported electricity,0.1365
+2026,"Traded goods, in less out, with international fuel",1.3474
+2026,"Emissions in California, with interstate flights",1.5375
+2026,Imported electricity,-1.2201
+2026,"Traded goods, in less out, with international fuel",-0.4029
+2026,"Emissions in California, with interstate flights",0.0458
