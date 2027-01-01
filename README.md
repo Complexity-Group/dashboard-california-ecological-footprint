@@ -19,6 +19,10 @@ Every tab compares California with the United States average, 1961 to 2025.
 
 The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.7 to 9.7) as a five-year average, and has fallen by nearly a third since. The peak rests on a rough reconstruction of the years before 1997. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
 
+## What changed in version 2.10.1
+
+The estimates are the same. The lines for the US averages are thinner than the lines for California in every chart.
+
 ## What changed in version 2.10.0
 
 The estimates are the same. In the trend charts and the yearly chart of each decade, California and the US both have solid lines, told apart by color and labels. A broken line now always marks a different kind of figure: the Footprint with the ocean's share of CO2 held at its 1997 level, or a land type held at its 2022 level. The six land type charts also show the US average Footprint and biocapacity, which end in 2023. Their download has new columns at the end, for California's biocapacity and the US averages by land type.
@@ -176,7 +180,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.10.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.10.1) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one decade, use the citation at the foot of that tab.
 
