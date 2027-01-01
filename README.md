@@ -10,11 +10,22 @@ A dashboard of California's Ecological Footprint in six tabs:
 
 | Global hectares per person | 1997 | 2002 | 2008 | 2022 |
 |---|---|---|---|---|
-| Best estimate | 7.36 | 8.00 | 7.27 | 6.00 |
-| Indicative range | 6.75 to 7.97 | 7.39 to 8.61 | 6.66 to 7.88 | 5.39 to 6.61 |
-| Separate estimate, from other data | 7.11 | 7.69 | 6.97 | 5.73 |
+| Best estimate | 7.32 | 8.00 | 7.27 | 6.00 |
+| Indicative range | 6.70 to 7.95 | 7.38 to 8.63 | 6.64 to 7.89 | 5.38 to 6.63 |
+| Separate estimate, from other data | 7.10 | 7.69 | 6.97 | 5.73 |
 
-The Footprint per person fell 18% from 1997 to 2022. It shows no clear change since, at 5.9 a year through 2026. A rough reconstruction of earlier years suggests a peak of about 8.9 (7.9 to 9.9) in the late 1970s, as a five-year average. In 2022, California was 20% below the US average of 7.49.
+The Footprint per person fell 18% from 1997 to 2022. It shows no clear change since, at 5.9 a year through 2026. A rough reconstruction of earlier years suggests a peak of about 8.7 (7.7 to 9.7) in the late 1970s, as a five-year average. In 2022, California was 20% below the US average of 7.49.
+
+## What changed in version 2.2.0
+
+Version 2.1.0 gave 7.36 for 1997, and a peak of 8.9 in the late 1970s. The figures for 2002, 2008 and 2022 to 2026 are the same as before; only their ranges move slightly. The new version:
+
+- calculates 2007, 2012 and 2017 to 2021 from each year's emissions and freight, and fills in the other years from 2003 to 2016, so every year from 1961 to 2026 now has a figure
+- uses customs records for goods traded abroad from 1961 to 1996, in place of the assumption that they moved with CO2 per person. This lowers most of those years by 0.1 to 0.2
+- uses the Census population for 1990 to 1999 as revised after the 2000 census, which lowers those years by up to 1%, including 1997
+- uses recorded electricity imports for 1985 to 1989
+- uses official state CO2 for 1961 to 1969
+- lists on the page the figures that are still uncertain, and compares recent carbon with a model from the US Environmental Protection Agency
 
 ## What changed in version 2.1.0
 
@@ -51,14 +62,14 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 | File | Contents |
 |---|---|
 | `index.html` | The dashboard. Data, styles and charts are all inside. |
-| `data/footprint_by_year.csv` | Footprint, range, biocapacity and population for each year shown, 1961 to 2026, with the status of each figure, the five-year average for 1961 to 1996, and the Footprint with the ocean rate held at 1997 |
+| `data/footprint_by_year.csv` | Footprint, range, biocapacity and population for each year shown, 1961 to 2026, with the status of each figure (calculated, estimated or projected), the five-year average for 1961 to 1996, and the Footprint with the ocean rate held at 1997 |
 | `data/land_types_by_year.csv` | Footprint by land type for each year shown, 1961 to 2026 |
 | `data/footprint.csv` | Footprint, separate estimate and biocapacity by land type, 1997, 2002, 2008 and 2022, plus the 2022 US average |
-| `data/carbon_components.csv` | What makes up the carbon Footprint: emissions, electricity, goods in and out, and international fuel |
+| `data/carbon_components.csv` | What makes up the carbon Footprint in each year calculated from freight: emissions, electricity, goods in and out, and international fuel |
 | `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008 and 2022, 2026 Edition |
 | `workbook/` | The Excel workbooks, with their sources and assumptions |
 | `source-files/` | Original input files and extracts, with their owners and terms, and a list of what is missing |
-| `scripts/` | Cut the extracts from the publishers' files, check the workbooks against them, and write the land types by year into `data/` and the page |
+| `scripts/` | Cut the extracts from the publishers' files, check the workbooks against them, and write the yearly totals and land types into `data/` and the page (`build_years.py`, then `build_land_types.py`) |
 | `CITATION.cff` | Citation details. GitHub shows these under "Cite this repository". |
 | `LICENSE` | GNU General Public License v3.0 |
 
@@ -68,8 +79,11 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 - Each calculated year could be about 0.6 higher or lower. This is indicative: it comes from the gaps between two estimates in four years, a small sample, and the two share some factors and sources. The rise from 1997 to 2002 and the changes since 2022 are too small to be findings.
 - Trade with other states has only one source, the Freight Analysis Framework. For 2008 it is from 2007, and for 2022 it is the average of 2017 and 2022.
 - No figures were found for the food, wood and paper that Californians themselves consume.
-- 1961 to 1996 are a rough reconstruction, carried back from 1997 with state emissions and US accounts. California trade data were not used for those years, so the size and year of the peak are uncertain. Read them as five-year averages.
-- The late 1990s population figures were not revised after the 2000 census, so they are probably up to about 1% low.
+- 1961 to 1996 are a rough reconstruction, carried back from 1997 with state emissions, US accounts and customs records. Trade with other states has no yearly data before 1997, and the CO2 rate of imported electricity before 1990 is unknown, so the size and year of the peak are uncertain. Read them as five-year averages.
+- No freight tables exist for 2003 to 2006, 2009 to 2011 or 2013 to 2016. Trade in those years is filled in from nearby years. In tests, this missed by 0.1 on average.
+- The freight source changed how it counts foreign goods after 2017. 2018 to 2021 are linked to an average of 2017 and 2022.
+- **Carbon is probably too low, because services traded with other states are not counted.** A US Environmental Protection Agency model gives 19.0 tonnes of CO2 per person for 2022, against 11.9 here. About 5.5 tonnes of that looks like an overstatement in the model: electricity from other states (2.9), emissions inside California (1.4) and goods from abroad (1.2). The other 1.6 may be missing here, and the model's earlier version leaves 2.4 for 2019. Recent Footprints could be 0.3 to 0.8 too low, though the separate estimate, which covers services through household spending, does not show this. The parts are in `source-files/extracts/epa_state_model_breakdown.csv`.
+- **The fall since 1997 is firm in direction, but 18% is probably the high end.** Recorded emissions and imported electricity account for 1.27 of the 1.32 fall. With the missing services, the fall could be 16% to 17%, or 7% to 14% if they have grown since 1997.
 - US averages for government and investment are 48% of the 2008 forest products figure and 12% of cropland, the starting values for every year.
 - 2025 is partly projected and 2026 is a projection.
 - Forests are assumed to absorb 0.73 tonnes of carbon per hectare a year. The published range, 0.37 either way, would move the 2022 total anywhere from 4.7 to 9.9. It moves every year in the same direction.
@@ -81,7 +95,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.1.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.2.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one year, or the comparison with the United States, use the citation at the foot of that tab.
 
