@@ -19,6 +19,15 @@ Every tab compares California with the United States average, 1961 to 2025.
 
 The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.7 to 9.7) as a five-year average, and has fallen by nearly a third since. The peak rests on a rough reconstruction of the years before 1997. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
 
+## What changed in version 2.9.0
+
+The estimates are the same. Every download now lists its sources, with their links and licenses, and credits Complexity Group for compiling it. Each one comes in two forms:
+
+- an Excel file, with the sources on the first sheet and the data on the second
+- a ZIP file, with the table as a CSV and the sources in `SOURCES.txt`. The CSV holds only the table, so it opens as before
+
+The files in `data/` have their sources next to them, in `data/SOURCES.md`.
+
 ## What changed in version 2.8.0
 
 The estimates are the same. The trend chart and the yearly chart in each decade also show US biocapacity per person, and their descriptions name the US averages. The downloads of every year and of each decade have two new columns at the end, for the US average Footprint and biocapacity. Text now uses the full width of its box on every tab.
@@ -121,6 +130,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 | File | Contents |
 |---|---|
 | `index.html` | The dashboard. Data, styles and charts are all inside. |
+| `downloads.js` | Makes the Excel and ZIP downloads in the browser |
 | `data/footprint_by_year.csv` | Footprint, range, biocapacity and population for each year shown, 1961 to 2026, with the status of each figure (calculated, estimated or projected), the five-year average for 1961 to 1996, and the Footprint with the ocean rate held at 1997 |
 | `data/biocapacity_by_land_type.csv` | Biocapacity by land type for each year, 1961 to 2026, with a range, the status of each figure, and the total if measured forest growth counted |
 | `data/us_biocapacity_by_land_type.csv` | US biocapacity by land type, 1961 to 2023, and its total to 2025 |
@@ -129,9 +139,11 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 | `data/us_by_year.csv` | US average Footprint by land type and biocapacity, per person, 1961 to 2025, from the 2026 Edition of the national accounts |
 | `data/carbon_components.csv` | What makes up the carbon Footprint in 1997, 2002, 2007, 2008, 2012 and 2017 to 2022, the years up to 2022 with freight data: emissions, electricity, goods in and out, and international fuel |
 | `data/co2_by_sector.csv` | California CO2 emissions by sector for each year, 2000 to 2024, 2026 Edition |
+| `data/SOURCES.md` | The sources, links and licenses of each file in `data/`, and credit to Complexity Group |
+| `data/sources.json` | The list behind `data/SOURCES.md` and the sources in each download. Edit this one |
 | `workbook/` | The Excel workbooks, with their sources and assumptions |
 | `source-files/` | Original input files and extracts, with their owners and terms, and a list of what is missing |
-| `scripts/` | Cut the extracts from the publishers' files, check the workbooks against them, and write the yearly totals and land types into `data/` and the page (`build_years.py`, then `build_land_types.py`), the US averages (`build_us.py`), biocapacity by land type (`build_biocapacity_land.py`) and emissions by sector (`build_co2.py`) |
+| `scripts/` | Cut the extracts from the publishers' files, check the workbooks against them, and write the yearly totals and land types into `data/` and the page (`build_years.py`, then `build_land_types.py`), the US averages (`build_us.py`), biocapacity by land type (`build_biocapacity_land.py`), emissions by sector (`build_co2.py`), and the sources (`build_sources.py`) |
 | `CITATION.cff` | Citation details. GitHub shows these under "Cite this repository". |
 | `LICENSE` | GNU General Public License v3.0 |
 
@@ -160,7 +172,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.8.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.9.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one decade, use the citation at the foot of that tab.
 
