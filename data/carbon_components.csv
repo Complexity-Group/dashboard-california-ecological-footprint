@@ -1,10 +1,10 @@
 year,component,gha_per_person
-1997,"Emissions in California, with interstate flights",3.2782
-1997,Imported electricity,0.6026
-1997,Goods from other states,1.8799
-1997,Goods from abroad,0.6391
-1997,Goods to other states,-1.257
-1997,Goods sent abroad,-0.4117
+1997,"Emissions in California, with interstate flights",3.2511
+1997,Imported electricity,0.5976
+1997,Goods from other states,1.8644
+1997,Goods from abroad,0.6338
+1997,Goods to other states,-1.2466
+1997,Goods sent abroad,-0.4083
 1997,Share of international aircraft and ship fuel,0.1099
 2002,"Emissions in California, with interstate flights",3.4378
 2002,Imported electricity,0.5488
@@ -13,6 +13,13 @@ year,component,gha_per_person
 2002,Goods to other states,-1.187
 2002,Goods sent abroad,-0.3952
 2002,Share of international aircraft and ship fuel,0.1219
+2007,"Emissions in California, with interstate flights",3.3171
+2007,Imported electricity,0.5355
+2007,Goods from other states,2.0111
+2007,Goods from abroad,1.1996
+2007,Goods to other states,-1.5473
+2007,Goods sent abroad,-0.499
+2007,Share of international aircraft and ship fuel,0.1161
 2008,"Emissions in California, with interstate flights",3.1822
 2008,Imported electricity,0.5848
 2008,Goods from other states,1.9786
@@ -20,6 +27,48 @@ year,component,gha_per_person
 2008,Goods to other states,-1.5223
 2008,Goods sent abroad,-0.4909
 2008,Share of international aircraft and ship fuel,0.1151
+2012,"Emissions in California, with interstate flights",2.9183
+2012,Imported electricity,0.3838
+2012,Goods from other states,1.5112
+2012,Goods from abroad,1.1747
+2012,Goods to other states,-1.3671
+2012,Goods sent abroad,-0.3971
+2012,Share of international aircraft and ship fuel,0.0938
+2017,"Emissions in California, with interstate flights",2.6791
+2017,Imported electricity,0.193
+2017,Goods from other states,1.4957
+2017,Goods from abroad,1.2994
+2017,Goods to other states,-1.3677
+2017,Goods sent abroad,-0.4271
+2017,Share of international aircraft and ship fuel,0.0638
+2018,"Emissions in California, with interstate flights",2.6569
+2018,Imported electricity,0.1968
+2018,Goods from other states,1.5306
+2018,Goods from abroad,1.2975
+2018,Goods to other states,-1.3978
+2018,Goods sent abroad,-0.5127
+2018,Share of international aircraft and ship fuel,0.058
+2019,"Emissions in California, with interstate flights",2.6531
+2019,Imported electricity,0.1748
+2019,Goods from other states,1.4975
+2019,Goods from abroad,1.263
+2019,Goods to other states,-1.3629
+2019,Goods sent abroad,-0.499
+2019,Share of international aircraft and ship fuel,0.0529
+2020,"Emissions in California, with interstate flights",2.3408
+2020,Imported electricity,0.1499
+2020,Goods from other states,1.3928
+2020,Goods from abroad,1.2885
+2020,Goods to other states,-1.2664
+2020,Goods sent abroad,-0.417
+2020,Share of international aircraft and ship fuel,0.0475
+2021,"Emissions in California, with interstate flights",2.4844
+2021,Imported electricity,0.1616
+2021,Goods from other states,1.4088
+2021,Goods from abroad,1.5131
+2021,Goods to other states,-1.2925
+2021,Goods sent abroad,-0.4216
+2021,Share of international aircraft and ship fuel,0.0419
 2022,"Emissions in California, with interstate flights",2.4361
 2022,Imported electricity,0.1426
 2022,Goods from other states,1.405

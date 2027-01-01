@@ -16,13 +16,17 @@ The files below are too large to keep here, or hold far more than the workbooks 
 
 | Extract | Cut from | Owner and terms |
 |---|---|---|
-| `faf_california.csv` | Freight Analysis Framework 5.7.1, state files for 1997 to 2012 and 2017 to 2024. [Download page](https://faf.ornl.gov/faf5/). | Oak Ridge National Laboratory and US Department of Transportation |
+| `faf_california.csv` | Freight Analysis Framework 5.7.1, state files for 1997, 2002, 2007, 2012 and 2017 to 2024. [Download page](https://faf.ornl.gov/faf5/). | Oak Ridge National Laboratory and US Department of Transportation |
 | `ocean_uptake.csv` | Global Carbon Budget 2025, [historical budget](https://openclimatedata.net/emissions/global-carbon-budget/2025/global-budget/historical-budget) | Global Carbon Project |
 | `us_accounts_2026.csv` | National Ecological Footprint and Biocapacity Accounts, 2026 Edition. [Download page](https://footprint.info.yorku.ca/data/). | York University and FoDaFo. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). |
-| `eia_california.csv` | State Energy Data System, [all states, physical units](https://www.eia.gov/state/seds/sep_use/total/csv/use_all_phy.csv), and state CO2 ([FRED series EMISSCO2TOTVTTTOCAA](https://fred.stlouisfed.org/series/EMISSCO2TOTVTTTOCAA)) | US Energy Information Administration |
+| `eia_california.csv` | State Energy Data System, [all states, physical units](https://www.eia.gov/state/seds/sep_use/total/csv/use_all_phy.csv), and state CO2 ([FRED series EMISSCO2TOTVTTTOCAA](https://fred.stlouisfed.org/series/EMISSCO2TOTVTTTOCAA); 1960 to 1969 from series TETCE in the complete State Energy Data System file) | US Energy Information Administration |
 | `owid_co2.csv` | [CO2 and greenhouse gas data](https://github.com/owid/co2-data) | Our World in Data, CC BY 4.0 |
-| `california_population.csv` | [FRED series CAPOP](https://fred.stlouisfed.org/series/CAPOP) | US Census Bureau |
-| `IMPMANCA.csv`, `B187RA3A086NBEA.csv` | FRED series for manufactured imports into California and US real imports without petroleum, whole files | US Census Bureau, US Bureau of Economic Analysis |
+| `california_population.csv` | [FRED series CAPOP](https://fred.stlouisfed.org/series/CAPOP), with 1990 to 1999 from the file below | US Census Bureau |
+| `california_population_1990-1999_revised.csv` | [Estimates for 1 July, revised after the 2000 census](https://www2.census.gov/programs-surveys/popest/tables/1990-2000/intercensal/st-co/co-est2001-12-06.pdf), copied from the PDF | US Census Bureau |
+| `california_customs_trade.csv` | Imports and exports by customs district, billion dollars, copied from printed tables: [Statistical Abstract of the United States](https://www2.census.gov/library/publications/1997/compendia/statab/117ed/tables/), editions 1982 to 1998, and *Historical Statistics of the United States*, series U 264 to 273 | US Census Bureau |
+| `california_electricity_imports.csv` | [California Electrical Energy Generation, 1985 to 2018](https://www.energy.ca.gov/media/11877) | California Energy Commission |
+| `epa_state_model_california.csv` | CO2 from California's consumption, per person, worked out from the state input-output models, versions 1.1 and 1.3. Used only to compare. [Model page](https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models). | US Environmental Protection Agency |
+| `IMPMANCA.csv`, `B187RA3A086NBEA.csv`, `B255RG3A086NBEA.csv`, `B253RG3A086NBEA.csv` | FRED series for manufactured imports into California, US real imports without petroleum, and US price indexes for imports and exports of goods, whole files | US Census Bureau, US Bureau of Economic Analysis |
 
 ### How to cut them again
 
@@ -31,7 +35,8 @@ The files below are too large to keep here, or hold far more than the workbooks 
    - `faf_1997-2012_state.csv`, from the Access file in `FAF5.7.1_Reprocessed_1997-2012_State_access.zip`: `mdb-export FILE.accdb FAF_571 > faf_1997-2012_state.csv`
    - `gcb2025.html`, the Global Carbon Budget page, saved as HTML
    - `nefba2026.xlsx`, the workbook from York University
-   - `use_all_phy.csv`, `EMISSCO2TOTVTTTOCAA.csv`, `CAPOP.csv` and `owid-co2-data.csv`, as published
+   - `energy_commission.xlsx`, the Energy Commission workbook
+   - `Complete_SEDS.csv`, `use_all_phy.csv`, `EMISSCO2TOTVTTTOCAA.csv`, `CAPOP.csv` and `owid-co2-data.csv`, as published
 2. Run `python scripts/extract_sources.py FOLDER`.
 3. Run `python scripts/check_sources.py` to compare the workbooks with the extracts.
 
@@ -43,6 +48,7 @@ These inputs are typed into the workbooks without the original file here:
 
 - **Census import and export weights by state.** The [Census trade API](https://api.census.gov/data/timeseries/intltrade/imports/statehs) now needs a key. The workbook totals could not be downloaded again.
 - **Older state inventory, 1990 to 2004** (California Air Resources Board, 2007 edition, PDF), for imported electricity before 2000 and emissions in 1997.
-- **State fuel use for 1961 to 1969 and net interstate electricity before 1990** (US Energy Information Administration). The source is named in the workbook, but the steps that turned it into CO2 were not recorded.
+- **Net interstate electricity before 1985** (US Energy Information Administration). The source is named in the workbook, but the steps that turned it into CO2 were not recorded.
+- **Jet fuel for flights to other states** in the 2003 to 2021 workbook, from the state inventory's fuel tables.
 - **Container counts** (US Bureau of Transportation Statistics), for imports in 1997 and 2002.
 - **Reported emissions and diesel volumes** (California Air Resources Board), and **fuel sales and gas deliveries** (US Energy Information Administration), for 2023 to 2026.

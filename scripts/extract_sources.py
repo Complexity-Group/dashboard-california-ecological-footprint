@@ -29,8 +29,8 @@ def freight(src):
     """Thousand short tons by good, in the four directions of trade."""
     rows = []
     keys = ["dms_origst", "dms_destst", "sctg2", "trade_type"]
-    for file, years in (("faf_1997-2012_state.csv", (1997, 2002, 2007)),
-                        ("FAF5.7.1_State.csv", (2017, 2022, 2023, 2024))):
+    for file, years in (("faf_1997-2012_state.csv", (1997, 2002, 2007, 2012)),
+                        ("FAF5.7.1_State.csv", range(2017, 2025))):
         d = pd.read_csv(src / file, usecols=keys + [f"tons_{y}" for y in years])
         to_ca, from_ca = d.dms_destst == CA, d.dms_origst == CA
         flows = {
@@ -72,6 +72,9 @@ def energy(src):
     with open(src / "use_all_phy.csv") as f:
         got = {r["MSN"]: r for r in csv.DictReader(f) if r["State"] == "CA" and r["MSN"] in names}
     co2 = {r[0][:4]: r[1] for r in csv.reader(open(src / "EMISSCO2TOTVTTTOCAA.csv"))}
+    with open(src / "Complete_SEDS.csv") as f:  # the series above starts in 1970
+        co2.update({r["Year"]: float(r["Data"]) for r in csv.DictReader(f)
+                    if r["StateCode"] == "CA" and r["MSN"] == "TETCE" and int(r["Year"]) < 1970})
     years = [str(y) for y in range(1960, 2022)]
     write("eia_california.csv", ["year", "state_co2_mt"] + [names[m] for m in got],
           [[y, co2.get(y, "")] + [got[m][y] for m in got] for y in years])
@@ -85,14 +88,25 @@ def owid(src):
         OUT / "owid_co2.csv", index=False, lineterminator="\n")
 
 
+def imports_of_electricity(src):
+    """Electricity imported into California, 1985 to 1990, GWh."""
+    rows = openpyxl.load_workbook(src / "energy_commission.xlsx", read_only=True).worksheets[0].iter_rows(values_only=True)
+    got = {str(r[0]).strip(): r for r in rows if r[0]}
+    write("california_electricity_imports.csv", ["year", "direct_coal_imports_gwh", "other_imports_gwh"],
+          [(got["Category"][i], got["Direct Coal Imports"][i], got["Other Imports"][i]) for i in range(1, 7)])
+
+
 def population(src):
-    rows = [(r[0][:4], round(float(r[1]) * 1000)) for r in csv.reader(open(src / "CAPOP.csv")) if r[0][:2] in ("19", "20")]
+    """July estimates. 1990 to 1999 come from the series revised after the 2000 census."""
+    with open(OUT / "california_population_1990-1999_revised.csv") as f:
+        revised = {r["year"]: int(r["population"]) for r in csv.DictReader(f)}
+    rows = [(r[0][:4], revised.get(r[0][:4], round(float(r[1]) * 1000))) for r in csv.reader(open(src / "CAPOP.csv")) if r[0][:2] in ("19", "20")]
     write("california_population.csv", ["year", "population"], [r for r in rows if int(r[0]) >= 1960])
 
 
 if __name__ == "__main__":
     src = Path(sys.argv[1])
     OUT.mkdir(exist_ok=True)
-    for step in (freight, ocean, us_accounts, energy, owid, population):
+    for step in (freight, ocean, us_accounts, energy, owid, imports_of_electricity, population):
         step(src)
         print("done:", step.__name__)
