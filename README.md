@@ -31,6 +31,7 @@ It also changes how they are shown:
 - the ranges are called indicative, because the two estimates behind them share some factors and sources
 - the text says where US averages for government and investment remain in the land types
 - the checks in the 1961 to 2002 workbook are formulas that follow the estimates
+- extracts of the freight, ocean, energy and US account data are included, with the steps to make them
 
 ## What changed in version 2.0.0
 
@@ -54,7 +55,8 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 | `data/carbon_components.csv` | What makes up the carbon Footprint: emissions, electricity, goods in and out, and international fuel |
 | `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008 and 2022, 2026 Edition |
 | `workbook/` | The Excel workbooks, with their sources and assumptions |
-| `source-files/` | Original input files, with their owners and terms |
+| `source-files/` | Original input files and extracts, with their owners and terms, and a list of what is missing |
+| `scripts/` | Cut the extracts from the publishers' files, and check the workbooks against them |
 | `CITATION.cff` | Citation details. GitHub shows these under "Cite this repository". |
 | `LICENSE` | GNU General Public License v3.0 |
 
