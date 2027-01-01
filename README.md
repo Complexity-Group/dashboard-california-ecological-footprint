@@ -10,11 +10,27 @@ A dashboard of California's Ecological Footprint in six tabs:
 
 | Global hectares per person | 1997 | 2002 | 2008 | 2022 |
 |---|---|---|---|---|
-| Best estimate | 7.30 | 7.93 | 7.04 | 5.90 |
-| Likely range | 6.63 to 7.98 | 7.26 to 8.61 | 6.36 to 7.71 | 5.23 to 6.57 |
-| Separate estimate, from other data | 7.11 | 7.69 | 6.96 | 5.71 |
+| Best estimate | 7.36 | 8.00 | 7.27 | 6.00 |
+| Indicative range | 6.75 to 7.97 | 7.39 to 8.61 | 6.66 to 7.88 | 5.39 to 6.61 |
+| Separate estimate, from other data | 7.11 | 7.69 | 6.97 | 5.73 |
 
-The Footprint per person fell 19% from 1997 to 2022. It has been about level since, at 5.8 to 5.9 a year through 2026. An estimate for earlier years suggests a peak of about 9.1 (8.3 to 10.0) in 1977. In 2022, California was 21% below the US average of 7.49.
+The Footprint per person fell 18% from 1997 to 2022. It shows no clear change since, at 5.9 a year through 2026. A rough reconstruction of earlier years suggests a peak of about 8.9 (7.9 to 9.9) in the late 1970s, as a five-year average. In 2022, California was 20% below the US average of 7.49.
+
+## What changed in version 2.1.0
+
+Version 2.0.0 gave 7.30 for 1997, 7.93 for 2002, 7.04 for 2008 and 5.90 for 2022. The new version changes the estimates:
+
+- gives no carbon credit for waste and scrap sent away, because its energy was counted when the original goods were used
+- uses one Census population series for every year, which changes 2008 and 2022
+- counts cropland for diesel from soybean and canola oil in the 2022 separate estimate, as later years already did
+
+It also changes how they are shown:
+
+- 1961 to 1996 are labeled a rough reconstruction and drawn as five-year averages, with a wider range based on how far the method missed when tested
+- a line shows the Footprint with the ocean rate held at its 1997 level, to separate California's changes from the ocean's
+- the ranges are called indicative, because the two estimates behind them share some factors and sources
+- the text says where US averages for government and investment remain in the land types
+- the checks in the 1961 to 2002 workbook are formulas that follow the estimates
 
 ## What changed in version 2.0.0
 
@@ -23,7 +39,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 - adds 1997, an estimate for 1961 to 2001, and figures for 2023 to 2026
 - calculates carbon from complete freight data, and no longer adds a US average for government and investment spending, which would count many goods twice
 - averages two sources for goods from abroad: freight tables and Census import weights
-- takes cropland, grazing land, fishing grounds and forest products from Global Footprint Network's spending-based 2008 estimate for California, moved to each year with the change in the US accounts
+- takes cropland, grazing land, fishing grounds and forest products from Global Footprint Network's 2008 estimate for California, based on household spending plus US averages for government and investment, moved to each year with the change in the US accounts
 - uses the share of CO2 absorbed by the ocean from the Global Carbon Budget 2025, as a five-year average for each year, in place of 27.9% in every year
 - uses the 2026 Edition of the state emissions inventory
 - adds almonds, walnuts and pistachios to 2008 biocapacity
@@ -33,7 +49,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 | File | Contents |
 |---|---|
 | `index.html` | The dashboard. Data, styles and charts are all inside. |
-| `data/footprint_by_year.csv` | Footprint, range, biocapacity and population for each year shown, 1961 to 2026, with the status of each figure |
+| `data/footprint_by_year.csv` | Footprint, range, biocapacity and population for each year shown, 1961 to 2026, with the status of each figure, the five-year average for 1961 to 1996, and the Footprint with the ocean rate held at 1997 |
 | `data/footprint.csv` | Footprint, separate estimate and biocapacity by land type, 1997, 2002, 2008 and 2022, plus the 2022 US average |
 | `data/carbon_components.csv` | What makes up the carbon Footprint: emissions, electricity, goods in and out, and international fuel |
 | `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008 and 2022, 2026 Edition |
@@ -45,13 +61,15 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 ## Limits of the data
 
 - These are Complexity Group's estimates.
-- Each calculated year could be about 0.7 higher or lower. The range comes from the gaps between two estimates in four years, a small sample. The rise from 1997 to 2002 and the changes since 2022 are too small to be findings.
+- Each calculated year could be about 0.6 higher or lower. This is indicative: it comes from the gaps between two estimates in four years, a small sample, and the two share some factors and sources. The rise from 1997 to 2002 and the changes since 2022 are too small to be findings.
 - Trade with other states has only one source, the Freight Analysis Framework. For 2008 it is from 2007, and for 2022 it is the average of 2017 and 2022.
 - No figures were found for the food, wood and paper that Californians themselves consume.
-- 1961 to 1996 are carried back from 1997 with state emissions and US accounts. California trade data were not used for those years, so the size and year of the peak are uncertain.
+- 1961 to 1996 are a rough reconstruction, carried back from 1997 with state emissions and US accounts. California trade data were not used for those years, so the size and year of the peak are uncertain. Read them as five-year averages.
+- The late 1990s population figures were not revised after the 2000 census, so they are probably up to about 1% low.
+- US averages for government and investment are 48% of the 2008 forest products figure and 12% of cropland, the starting values for every year.
 - 2025 is partly projected and 2026 is a projection.
-- Forests are assumed to absorb 0.73 tonnes of carbon per hectare a year. The published range, 0.37 either way, would move the 2022 total anywhere from 4.7 to 9.7. It moves every year in the same direction.
-- The US averages are official results from the 2026 Edition of the national accounts. The California figures use a different method, so gaps by land type are approximate.
+- Forests are assumed to absorb 0.73 tonnes of carbon per hectare a year. The published range, 0.37 either way, would move the 2022 total anywhere from 4.7 to 9.9. It moves every year in the same direction.
+- The US averages are official results from the 2026 Edition of the national accounts. The California figures use a different method, so gaps by land type are approximate. The US accounts use each year's own ocean uptake; on that basis the 2022 gap would be 19%, not 20%.
 
 ## Research methods disclosure
 
@@ -59,7 +77,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2026). *California's Ecological Footprint, 1961 to 2026* (Version 2.0.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.1.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one year, or the comparison with the United States, use the citation at the foot of that tab.
 
