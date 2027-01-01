@@ -35,6 +35,7 @@ The range for 1993 is 1.35 to 1.56.
 - **grazing land** is the pasture and range that is not federal, from the National Resources Inventory, a US land survey taken every five years from 1982 to 2017. It is 21.7 million acres in 1993, 22.7 million in 1982 and 20.5 million in 2017. Before, a round figure of 20 million acres without a year was used for all years. The county reports give 21.9 million for 1993
 - **forest** is unchanged, because it follows the national accounts and holds growth the same in every year. The state inventory of 1991 to 1994 found about 1,300 million cubic feet a year, against the 1,086 used. It is now in the measured series, so biocapacity with measured growth is 1.50 in 1993
 - **inland water and built-up land** are unchanged. The land survey gives 1.8 million acres of inland water for 1992, 2% less than the figure used. It would raise built-up land in 1993 by less than 0.01
+- on the page, the 1990s tab shows 1993 beside 1997 for the total, land types and biocapacity, as it did for carbon. Notes, sources and table texts describe the new data
 - not found: a productivity for California's ocean, grazing land or cities in 1993, and harvests of some minor vegetables
 
 ## What changed in version 2.11.0
@@ -201,7 +202,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 - 2025 is partly projected and 2026 is a projection.
 - **Biocapacity could be lower in recent years.** Like the national accounts, it holds forest growth the same in every year. Forest inventories show that growth less natural deaths fell from about 1,087 million cubic feet a year in 2015 to 140 million in 2024. With measured growth, biocapacity would be 0.81 in 2022 and 0.67 in 2024.
 - Cropland biocapacity before 1980 rests for about 30% on California's share of US harvests, set from years with both figures. 2026 is partly a projection.
-- Not verified: how productive California's ocean shelf is (the US value is used, as in the 2013 study), and how grazing land changed over time.
+- Not verified: how productive California's ocean shelf is (the US value is used, as in the 2013 study), and grazing land (the 2013 study's rate is used). The area of grazing land is not measured before 1982 or after 2017, so it is held at the nearest survey.
 - Forests are assumed to absorb 0.73 tonnes of carbon per hectare a year. The published range, 0.37 either way, would move the 2022 total anywhere from 4.7 to 9.9. It moves every year in the same direction.
 - The US averages are official results from the 2026 Edition of the national accounts. The California figures use a different method, so gaps by land type are approximate. The US accounts use each year's own ocean uptake; on that basis the 2022 gap would be 19%, not 20%.
 
