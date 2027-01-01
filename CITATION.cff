@@ -9,7 +9,7 @@ abstract: >-
   years, estimated for the others to 2021, and projected for 2025 and 2026.
   Includes a yearly comparison with the United States average, 1961 to 2025.
   Complexity Group's estimates.
-version: 2.8.0
+version: 2.9.0
 license: GPL-3.0-only
 url: "https://www.complexitygroup.org/dashboard-california-ecological-footprint/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"
