@@ -1,6 +1,6 @@
 # Source files
 
-The original inputs behind the dashboard, unchanged. They belong to their respective owners. **The GPL v3 license of this repository does not apply to the files in this folder.**
+The original inputs behind the dashboard, unchanged, and extracts from larger ones. They belong to their respective owners. **The GPL v3 license of this repository does not apply to the files in this folder.**
 
 | File | What it is | Owner and terms |
 |---|---|---|
@@ -9,3 +9,40 @@ The original inputs behind the dashboard, unchanged. They belong to their respec
 | `NFBA_2023_Calculation_Factors_1.0.xlsx` | Yield, equivalence and intertemporal yield factors, National Footprint and Biocapacity Accounts, 2023 Edition | York University Ecological Footprint Initiative, FoDaFo and Global Footprint Network. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). |
 | `nc-ghg_inventory_ipcc_all_00-24.xlsx` | California greenhouse gas inventory by IPCC category, 2000-2024, 2026 Edition. Used for the best estimates and emissions by sector. | California Air Resources Board. [Source page](https://ww2.arb.ca.gov/ghg-inventory-data). |
 | `nc-ghg_inventory_ipcc_all_00-22.xlsx` | California greenhouse gas inventory by IPCC category, 2000-2022, 2024 Edition. Used only for the 2013-method figures in the workbooks. | California Air Resources Board. [Source page](https://ww2.arb.ca.gov/resources/documents/ab-32-ghg-emissions-inventory-2024-edition-documents). |
+
+## Trade, energy, ocean and US account data
+
+The files below are too large to keep here, or hold far more than the workbooks use. `extracts/` holds the California, US and world figures cut from them on 1 January 2027.
+
+| Extract | Cut from | Owner and terms |
+|---|---|---|
+| `faf_california.csv` | Freight Analysis Framework 5.7.1, state files for 1997 to 2012 and 2017 to 2024. [Download page](https://faf.ornl.gov/faf5/). | Oak Ridge National Laboratory and US Department of Transportation |
+| `ocean_uptake.csv` | Global Carbon Budget 2025, [historical budget](https://openclimatedata.net/emissions/global-carbon-budget/2025/global-budget/historical-budget) | Global Carbon Project |
+| `us_accounts_2026.csv` | National Ecological Footprint and Biocapacity Accounts, 2026 Edition. [Download page](https://footprint.info.yorku.ca/data/). | York University and FoDaFo. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). |
+| `eia_california.csv` | State Energy Data System, [all states, physical units](https://www.eia.gov/state/seds/sep_use/total/csv/use_all_phy.csv), and state CO2 ([FRED series EMISSCO2TOTVTTTOCAA](https://fred.stlouisfed.org/series/EMISSCO2TOTVTTTOCAA)) | US Energy Information Administration |
+| `owid_co2.csv` | [CO2 and greenhouse gas data](https://github.com/owid/co2-data) | Our World in Data, CC BY 4.0 |
+| `california_population.csv` | [FRED series CAPOP](https://fred.stlouisfed.org/series/CAPOP) | US Census Bureau |
+| `IMPMANCA.csv`, `B187RA3A086NBEA.csv` | FRED series for manufactured imports into California and US real imports without petroleum, whole files | US Census Bureau, US Bureau of Economic Analysis |
+
+### How to cut them again
+
+1. Download the files into one folder and give them these names:
+   - `FAF5.7.1_State.csv`, from `FAF5.7.1_State.zip`
+   - `faf_1997-2012_state.csv`, from the Access file in `FAF5.7.1_Reprocessed_1997-2012_State_access.zip`: `mdb-export FILE.accdb FAF_571 > faf_1997-2012_state.csv`
+   - `gcb2025.html`, the Global Carbon Budget page, saved as HTML
+   - `nefba2026.xlsx`, the workbook from York University
+   - `use_all_phy.csv`, `EMISSCO2TOTVTTTOCAA.csv`, `CAPOP.csv` and `owid-co2-data.csv`, as published
+2. Run `python scripts/extract_sources.py FOLDER`.
+3. Run `python scripts/check_sources.py` to compare the workbooks with the extracts.
+
+The freight tables are California's rows added up by good. Goods from other states are domestic shipments ending in California, goods from abroad are imports whose domestic leg ends there, and goods sent abroad are exports whose domestic leg starts there. The 2008 workbook uses 2007, and the 2022 workbook uses the average of 2017 and 2022.
+
+### Not included
+
+These inputs are typed into the workbooks without the original file here:
+
+- **Census import and export weights by state.** The [Census trade API](https://api.census.gov/data/timeseries/intltrade/imports/statehs) now needs a key. The workbook totals could not be downloaded again.
+- **Older state inventory, 1990 to 2004** (California Air Resources Board, 2007 edition, PDF), for imported electricity before 2000 and emissions in 1997.
+- **State fuel use for 1961 to 1969 and net interstate electricity before 1990** (US Energy Information Administration). The source is named in the workbook, but the steps that turned it into CO2 were not recorded.
+- **Container counts** (US Bureau of Transportation Statistics), for imports in 1997 and 2002.
+- **Reported emissions and diesel volumes** (California Air Resources Board), and **fuel sales and gas deliveries** (US Energy Information Administration), for 2023 to 2026.

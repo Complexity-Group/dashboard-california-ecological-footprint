@@ -1,0 +1,63 @@
+"""Compare the figures typed into the workbooks with source-files/extracts/.
+
+Usage: python scripts/check_sources.py
+Prints, for each group, how many values were compared and how many differ beyond rounding.
+"""
+import csv
+from pathlib import Path
+
+import openpyxl
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def table(name):
+    return list(csv.DictReader(open(ROOT / "source-files" / "extracts" / name)))
+
+
+def book(name):
+    return openpyxl.load_workbook(ROOT / "workbook" / name, data_only=True)
+
+
+def report(label, pairs, share, rounding=0.0):
+    """Count values further apart than a share of the source value, or than rounding, if larger."""
+    bad = [(k, a, b) for k, a, b in pairs if abs(a - b) > max(share * abs(b), rounding) + 1e-9]
+    print(f"{label}: {len(pairs)} compared, {len(bad)} differ")
+    for k, a, b in bad[:12]:
+        print(f"    {k}: workbook {a:g}, source {b:g}")
+    return len(bad)
+
+
+def main():
+    bad = 0
+    faf = {(int(r["year"]), r["flow"], int(r["sctg2"])): float(r["thousand_short_tons"]) for r in table("faf_california.csv")}
+    flows = ["From other states", "From abroad, used in California", "To other states", "California goods sent abroad"]
+    for year, years in ((1997, [1997]), (2002, [2002]), (2008, [2007]), (2022, [2017, 2022])):
+        s = book(f"SFA_California_{year}.xlsx")["best_estimate"]
+        pairs = [((s.cell(r, 1).value, f), s.cell(r, 3 + i).value or 0,
+                  sum(faf.get((y, f, s.cell(r, 2).value), 0) for y in years) / len(years))
+                 for r in range(46, 89) for i, f in enumerate(flows)]
+        bad += report(f"Freight, {year} workbook", pairs, 0.0, rounding=0.0501)
+    w = book("California_Footprint_1961-2002_estimate.xlsx")
+    o = {int(r["year"]): r for r in table("ocean_uptake.csv")}
+    pairs = [((r[0], "ocean"), r[k], float(o[r[0]][c])) for r in w["Ocean uptake"].iter_rows(min_row=5, values_only=True)
+             if isinstance(r[0], int) for k, c in ((1, "fossil_co2_gtc"), (2, "ocean_sink_gtc"))]
+    bad += report("Ocean uptake", pairs, 0.0001)
+    rows = {r[0]: r for r in w["Inputs"].iter_rows(min_row=2, values_only=True) if isinstance(r[0], int)}
+    pop = {int(r["year"]): float(r["population"]) for r in table("california_population.csv")}
+    bad += report("Population", [(y, r[1], pop[y]) for y, r in rows.items()], 0.0001)
+    eia = {int(r["year"]): r for r in table("eia_california.csv")}
+    bad += report("State CO2, 1970 on", [(y, r[2], float(eia[y]["state_co2_mt"])) for y, r in rows.items() if y >= 1970], 0.001)
+    us = {int(r["year"]): r for r in table("us_accounts_2026.csv")}
+    lands = ("crop", "grazing", "forest", "fishing", "built")
+    pairs = [((y, l), r[5 + i], float(us[y][f"efc_{l}_gha"]) / float(us[y]["pop_1000_persons"]) / 1000)
+             for y, r in rows.items() for i, l in enumerate(lands)]
+    pairs += [((y, "biocapacity"), r[10], float(us[y]["biocap_total_gha"])) for y, r in rows.items()]
+    bad += report("US accounts", pairs, 0.005)
+    ow = {int(r["year"]): r for r in table("owid_co2.csv") if r["country"] == "United States"}
+    bad += report("US CO2 per person, 1990 on", [(y, r[4], float(ow[y]["consumption_co2_per_capita"])) for y, r in rows.items() if y >= 1990], 0.005)
+    return bad
+
+
+if __name__ == "__main__":
+    raise SystemExit(1 if main() else 0)
