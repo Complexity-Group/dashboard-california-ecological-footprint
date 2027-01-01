@@ -4,11 +4,12 @@
 
 **Principal Investigator:** [Dr. Garry Sotnik](https://www.linkedin.com/in/garry-sotnik/)
 
-A dashboard of California's Ecological Footprint in nine tabs:
+A dashboard of California's Ecological Footprint in eight tabs:
 
 - **1960s**, **1970s**, **1980s**, **1990s**, **2000s**, **2010s** and **2020s**: one tab for each decade, with every year's figures and how each was made. The 1960s start in 1961 and the 2020s run to 2026. The years calculated in full are covered in detail in their decade: 1997, 2002, 2008 and 2022
 - **1961–2026**: every year, with the four calculated years compared
-- **California vs US**: California against the United States average, 2022
+
+Every tab compares California with the United States average, 1961 to 2025.
 
 | Global hectares per person | 1997 | 2002 | 2008 | 2022 |
 |---|---|---|---|---|
@@ -17,6 +18,14 @@ A dashboard of California's Ecological Footprint in nine tabs:
 | Separate estimate, from other data | 7.10 | 7.69 | 6.97 | 5.73 |
 
 The Footprint per person fell 18% from 1997 to 2022. It shows no clear change since, at 5.9 a year through 2026. A rough reconstruction of earlier years suggests a peak of about 8.7 (7.7 to 9.7) in the late 1970s, as a five-year average. In 2022, California was 20% below the US average of 7.49.
+
+## What changed in version 2.6.0
+
+The estimates are the same as in version 2.5.0. The page shows more of them:
+
+- each land type's Footprint and biocapacity are on the same chart, for 1961 to 2026. Only cropland biocapacity is calculated from records of each year. Forest, fishing grounds and grazing land are counted as supplying the same amount every year, so their lines per person fall because the population grew
+- the US comparison in each decade also covers biocapacity by land type. The US figures by land type end in 2023
+- the text of every tab is edited so that notes, tables and chart descriptions are complete sentences. No figures changed
 
 ## What changed in version 2.5.0
 
@@ -32,6 +41,15 @@ The Footprint is the same as before. Biocapacity is calculated again for every y
 - the continental shelf is 2.9 million hectares, measured from seafloor depths. The study had no shelf map and used California's share of the US coastline, which gave 15.1 million
 - inland water is 0.7 million hectares. The study's 2.0 million included the ocean within 3 miles of the coast
 - almonds are counted with the shell weight in USDA records, which lowers them by 17%. Barley, plums and cotton for 2008 had entry errors
+
+## What changed in version 2.4.0
+
+The California estimates are the same as in version 2.3.0. The comparison with the United States moves into every tab, and its own tab is gone:
+
+- each decade shows the US average in its chart, and compares footprint, land types and biocapacity per person, with a table of every year
+- the 1961–2026 tab has a US line in its trend and a section on how far to trust the gap. Links to the old tab (`#us`) open it
+- the comparison by land type for 2022 is in the 2020s
+- US averages now cover 1961 to 2025, in `data/us_by_year.csv`. Land types end in 2023, and there is no US figure for 2026
 
 ## What changed in version 2.3.0
 
@@ -94,11 +112,12 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 | `data/us_biocapacity_by_land_type.csv` | US biocapacity by land type, 1961 to 2023, and its total to 2025 |
 | `data/land_types_by_year.csv` | Footprint by land type for each year shown, 1961 to 2026 |
 | `data/footprint.csv` | Footprint, separate estimate and biocapacity by land type, 1997, 2002, 2008 and 2022, plus the 2022 US average |
+| `data/us_by_year.csv` | US average Footprint by land type and biocapacity, per person, 1961 to 2025, from the 2026 Edition of the national accounts |
 | `data/carbon_components.csv` | What makes up the carbon Footprint in each year calculated from freight: emissions, electricity, goods in and out, and international fuel |
 | `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008 and 2022, 2026 Edition |
 | `workbook/` | The Excel workbooks, with their sources and assumptions |
 | `source-files/` | Original input files and extracts, with their owners and terms, and a list of what is missing |
-| `scripts/` | Cut the extracts from the publishers' files, check the workbooks against them, and write the yearly totals and land types into `data/` and the page (`build_years.py`, then `build_land_types.py`) |
+| `scripts/` | Cut the extracts from the publishers' files, check the workbooks against them, and write the yearly totals and land types into `data/` and the page (`build_years.py`, then `build_land_types.py`), the US averages (`build_us.py`), and biocapacity by land type (`build_biocapacity_land.py`) |
 | `CITATION.cff` | Citation details. GitHub shows these under "Cite this repository". |
 | `LICENSE` | GNU General Public License v3.0 |
 
@@ -111,7 +130,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 - 1961 to 1996 are a rough reconstruction, carried back from 1997 with state emissions, US accounts and customs records. Trade with other states has no yearly data before 1997, and the CO2 rate of imported electricity before 1990 is unknown, so the size and year of the peak are uncertain. Read them as five-year averages.
 - No freight tables exist for 2003 to 2006, 2009 to 2011 or 2013 to 2016. Trade in those years is filled in from nearby years. In tests, this missed by 0.1 on average.
 - The freight source changed how it counts foreign goods after 2017. 2018 to 2021 are linked to an average of 2017 and 2022.
-- **Carbon is probably too low, because services traded with other states are not counted.** A US Environmental Protection Agency model gives 19.0 tonnes of CO2 per person for 2022, against 11.9 here. About 5.5 tonnes of that looks like an overstatement in the model: electricity from other states (2.9), emissions inside California (1.4) and goods from abroad (1.2). The other 1.6 may be missing here, and the model's earlier version leaves 2.4 for 2019. Recent Footprints could be 0.3 to 0.8 too low, though the separate estimate, which covers services through household spending, does not show this. The parts are in `source-files/extracts/epa_state_model_breakdown.csv`.
+- **Carbon is probably too low, because services traded with other states are not counted.** A US Environmental Protection Agency model gives 19.0 tonnes of CO2 per person for 2022, against 11.9 here. About 5.5 tonnes of that looks like an overstatement in the model: electricity from other states (2.9), emissions inside California (1.4) and goods from abroad (1.2). The other 1.6 may be missing here, and the model's earlier version leaves 2.4 for 2019. Recent Footprints could be 0.3 to 0.8 too low, though the separate estimate, which covers services through household spending, does not show this. For services alone, a rough estimate is about 0.3 per person, which would narrow the 2022 gap with the US from 20% to about 16%. They are left out because the only data found are for 2012 to 2022, from one model. The parts are in `source-files/extracts/epa_state_model_breakdown.csv`.
 - **The fall since 1997 is firm in direction, but 18% is probably the high end.** Recorded emissions and imported electricity account for 1.27 of the 1.32 fall. With the missing services, the fall could be 16% to 17%, or 7% to 14% if they have grown since 1997.
 - US averages for government and investment are 48% of the 2008 forest products figure and 12% of cropland, the starting values for every year.
 - 2025 is partly projected and 2026 is a projection.
@@ -127,9 +146,9 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.5.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.6.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
-To cite one decade, or the comparison with the United States, use the citation at the foot of that tab.
+To cite one decade, use the citation at the foot of that tab.
 
 Please also cite the original study and its method:
 
