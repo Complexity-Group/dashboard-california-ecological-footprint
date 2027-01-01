@@ -16,6 +16,8 @@ import re
 import openpyxl
 
 CALCULATED = (1997, 2002, 2008, 2022)
+# 1993 has its own calculation, with the mix of goods, food, wood and land adjusted from 1997
+EARLY = {1993: "Calculated, partly adjusted from 1997"}
 
 
 def book(name):
@@ -36,9 +38,9 @@ people = {r[0]: r[1] for r in early["Inputs"].iter_rows(min_row=2, values_only=T
 for r in by_head(early["Estimates"]):
     y = r["Year"]
     if y not in CALCULATED:
-        out[y] = ["Estimate", r["Footprint per person, midpoint"], r["Footprint per person, low case"],
+        out[y] = [EARLY.get(y, "Estimate"), r["Footprint per person, midpoint"], r["Footprint per person, low case"],
                   r["Footprint per person, high case"], None, None, people[y],
-                  r["Footprint, five-year average (1961 to 1996)"] if y < 1997 else None,
+                  r["Footprint, five-year average (1961 to 1992)"] if y < 1993 else None,
                   r["Footprint with the ocean rate held at its 1997 level"]]
 
 for r in by_head(book("California_Footprint_2003-2021")["Estimates"]):
