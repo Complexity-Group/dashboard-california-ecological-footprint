@@ -7,7 +7,7 @@
 A dashboard of California's Ecological Footprint in eight tabs:
 
 - **1960s**, **1970s**, **1980s**, **1990s**, **2000s**, **2010s** and **2020s**: one tab for each decade, with every year's figures and how each was made. The 1960s start in 1961 and the 2020s run to 2026. The years calculated in full are covered in detail in their decade: 1997, 2002, 2008 and 2022
-- **1961–2026**: every year, with the four calculated years compared
+- **1961–2026**: the trend over every year, and a closer comparison of the four years calculated in full
 
 Every tab compares California with the United States average, 1961 to 2025.
 
@@ -17,7 +17,17 @@ Every tab compares California with the United States average, 1961 to 2025.
 | Indicative range | 6.70 to 7.95 | 7.38 to 8.63 | 6.64 to 7.89 | 5.38 to 6.63 |
 | Separate estimate, from other data | 7.10 | 7.69 | 6.97 | 5.73 |
 
-The Footprint per person fell 18% from 1997 to 2022. It shows no clear change since, at 5.9 a year through 2026. A rough reconstruction of earlier years suggests a peak of about 8.7 (7.7 to 9.7) in the late 1970s, as a five-year average. In 2022, California was 20% below the US average of 7.49.
+The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.7 to 9.7) as a five-year average, and has fallen by nearly a third since. The peak rests on a rough reconstruction of the years before 1997. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
+
+## What changed in version 2.7.0
+
+The Footprint and biocapacity estimates are the same. The page now says "California" wherever a figure could be taken for the US one, and the download of the 2022 comparison has a region column. Text and charts left from earlier versions are brought up to date:
+
+- the headline and key numbers of the 1961–2026 tab cover the whole period. Before, they compared 1997, 2002, 2008 and 2022
+- emissions by sector run from 2000 to 2024, the whole state inventory. Before, they stopped at 2022. New script `build_co2.py` writes them
+- the parts of the carbon Footprint are shown every five years from 1997 to 2022. Before, nothing was shown between 2008 and 2022
+- sections that still compare 1997, 2002, 2008 and 2022 say why: they are the years calculated in full
+- the data tables describe how biocapacity is now calculated, and the notes give its range
 
 ## What changed in version 2.6.0
 
@@ -113,11 +123,11 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 | `data/land_types_by_year.csv` | Footprint by land type for each year shown, 1961 to 2026 |
 | `data/footprint.csv` | Footprint, separate estimate and biocapacity by land type, 1997, 2002, 2008 and 2022, plus the 2022 US average |
 | `data/us_by_year.csv` | US average Footprint by land type and biocapacity, per person, 1961 to 2025, from the 2026 Edition of the national accounts |
-| `data/carbon_components.csv` | What makes up the carbon Footprint in each year calculated from freight: emissions, electricity, goods in and out, and international fuel |
-| `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008 and 2022, 2026 Edition |
+| `data/carbon_components.csv` | What makes up the carbon Footprint in 1997, 2002, 2007, 2008, 2012 and 2017 to 2022, the years up to 2022 with freight data: emissions, electricity, goods in and out, and international fuel |
+| `data/co2_by_sector.csv` | California CO2 emissions by sector for each year, 2000 to 2024, 2026 Edition |
 | `workbook/` | The Excel workbooks, with their sources and assumptions |
 | `source-files/` | Original input files and extracts, with their owners and terms, and a list of what is missing |
-| `scripts/` | Cut the extracts from the publishers' files, check the workbooks against them, and write the yearly totals and land types into `data/` and the page (`build_years.py`, then `build_land_types.py`), the US averages (`build_us.py`), and biocapacity by land type (`build_biocapacity_land.py`) |
+| `scripts/` | Cut the extracts from the publishers' files, check the workbooks against them, and write the yearly totals and land types into `data/` and the page (`build_years.py`, then `build_land_types.py`), the US averages (`build_us.py`), biocapacity by land type (`build_biocapacity_land.py`) and emissions by sector (`build_co2.py`) |
 | `CITATION.cff` | Citation details. GitHub shows these under "Cite this repository". |
 | `LICENSE` | GNU General Public License v3.0 |
 
@@ -146,7 +156,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.6.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.7.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one decade, use the citation at the foot of that tab.
 
