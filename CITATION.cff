@@ -109,6 +109,16 @@ references:
       - name: "National Bureau of Economic Research"
     url: "https://www.nber.org/research/data/transportation-economics-21st-century-commodity-transportation-survey-data"
   - type: data
+    title: "Building Permits Survey, homes authorized by state"
+    authors:
+      - name: "US Census Bureau"
+    url: "https://www2.census.gov/econ/bps/State/"
+  - type: report
+    title: "Solid Wood Timber Products Consumption in Major End Uses in the United States, 1950-2009"
+    authors:
+      - name: "USDA Forest Service"
+    url: "https://research.fs.usda.gov/treesearch/39746"
+  - type: data
     title: "Manufacturing Energy Consumption Survey, 1998"
     authors:
       - name: "US Energy Information Administration"
