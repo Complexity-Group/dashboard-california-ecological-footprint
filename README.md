@@ -17,15 +17,18 @@ Every tab compares California with the United States average, 1961 to 2025.
 | Indicative range | 6.70 to 7.95 | 7.38 to 8.63 | 6.64 to 7.89 | 5.38 to 6.63 |
 | Separate estimate, from other data | 7.10 | 7.69 | 6.97 | 5.73 |
 
-The Footprint per person likely peaked in the late 1970s, at about 8.6 (7.6 to 9.7) as a five-year average, and has fallen by nearly a third since. The peak rests on a rough reconstruction of the years before 1993. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
+The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.7 to 9.7) as a five-year average, and has fallen by nearly a third since. The peak rests on a rough reconstruction of the years before 1993. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
 
 ## What changed in version 2.11.0
 
 The year 1993 is now calculated, and the years around it start from that calculation. The figures from 1997 on are the same.
 
-- **1993 is 7.06 (6.39 to 7.74).** It uses that year's emissions, imported electricity, customs records, fuel use and the 1993 Commodity Flow Survey, a national survey of freight. The mix of goods, the energy used to make them, and the land types other than carbon are adjusted from 1997. The reconstruction it replaces gave 7.11
-- the survey was tested against the freight tables in years that have both. Moving trade by four or five years with the survey missed the tables by about 0.1. Over ten years or more it missed by 0.3 to 0.4, so it is not used further back
-- 1961 to 1992 are carried back from 1993, not 1997. They fall by 0.05 to 0.08, and the peak five-year average moves from 8.72 to 8.64
+- **1993 is 7.08 (6.40 to 7.76).** It uses that year's emissions, imported electricity, customs records, fuel use and the 1993 Commodity Flow Survey, a national survey of freight. The energy used to make goods, the mix of goods traded abroad, and the land types other than carbon are adjusted from 1997. The reconstruction it replaces gave 7.11
+- goods traded with other states use the survey's tables by kind of good. The 1993 survey has an older list of goods, and the 1997 US report, which restates 1993 in the newer list, is used to match them. Cells withheld in the survey are filled in from the value of the goods and the state totals, about a quarter of the weight into California. The figure is the average of total weight and weight by kind of good. In the years with known answers (1997, 2002 and 2017), the average came closer than total weight for goods in and for goods out, and about as close for the net
+- US imports by sea in 1993 are a published figure (648.8 million short tons), not an estimate (638.6)
+- other 1993 inputs were checked against fuel sales, customs weights, a US land survey, factory energy surveys, household spending and building permits. None gave a better figure, and the gaps they show are in the range. The results are on the Other checks sheet of the 1993 workbook
+- the survey was tested against the freight tables in years that have both. Moving trade between 1997 and 2002 with the survey missed the tables by about 0.1. Over ten years or more it missed by 0.3 to 0.4, so it is not used further back
+- 1961 to 1992 are carried back from 1993, not 1997. They fall by 0.03 to 0.05, and the peak five-year average moves from 8.72 to 8.67
 - 1994 to 1996 are no longer part of the rough reconstruction. They use each year's own emissions and customs records, with trade with other states filled in between 1993 and 1997
 - the 1977 Commodity Transportation Survey was read from page images and used as a check. It covers only shipments from factories and gives a net inflow of goods from other states of about 0.8 per person, which is in line with the estimate. An earlier note here that it might lower the 1970s was based on weight alone and is withdrawn
 

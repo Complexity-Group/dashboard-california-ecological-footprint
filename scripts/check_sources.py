@@ -3,6 +3,7 @@
 Usage: python scripts/check_sources.py
 Prints, for each group, how many values were compared and how many differ beyond rounding.
 """
+import collections
 import csv
 from pathlib import Path
 
@@ -84,12 +85,19 @@ def main():
               for i, c in enumerate(cols)]
     pairs.append(((1993, "out"), n["Freight survey"]["B56"].value, float(totals[1993][cols[1]])))
     bad += report("Freight surveys, 1993 workbook", pairs, 0.0)
+    goods = collections.Counter()
+    for r in table("freight_survey_goods_1993.csv"):
+        goods[r["direction"], r["group"]] += float(r["thousand_short_tons_used"])
+    sheet = n["Mix of goods"]
+    pairs = [((way, sheet[f"A{r}"].value), sheet[f"B{r}"].value, goods[way, sheet[f"A{r}"].value])
+             for way, rows in (("into California", range(6, 19)), ("out of California", range(24, 37))) for r in rows]
+    bad += report("Freight survey by kind of good, 1993", pairs, 0.2)
     made = {str(r["code"]): r for r in table("transport_survey_1977.csv")}
     cols = ("all_us_to_california_thousand_short_tons", "california_origin_total", "california_to_pacific_states_including_california", "california_to_unknown_destination")
     bad += report("1977 survey", [((r[0], c), r[2 + i], float(made[str(r[1])][c])) for r in n["1977 check"].iter_rows(min_row=5, max_row=24, values_only=True)
                                   for i, c in enumerate(cols)], 0.0)
     bad += report("1993 total, both workbooks", [("total", w["Estimates"]["M37"].value, n["Results"]["B18"].value),
-                                                 ("range", w["Early range"]["B16"].value, n["Results"]["B25"].value)], 0.00001)
+                                                 ("range", w["Early range"]["B16"].value, n["Results"]["B27"].value)], 0.00001)
     s = book("California_Biocapacity_1961-2026.xlsx")["Harvests"]
     crops = {c.value: c.column for c in s[4][1:] if c.value}
     got = {(r["crop"], int(r["year"])): float(r["tonnes"]) for r in table("california_crop_production.csv")}
