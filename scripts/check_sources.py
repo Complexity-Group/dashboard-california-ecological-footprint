@@ -102,6 +102,9 @@ def main():
     crops = {c.value: c.column for c in s[4][1:] if c.value}
     got = {(r["crop"], int(r["year"])): float(r["tonnes"]) for r in table("california_crop_production.csv")}
     bad += report("Harvests", [((n, y), s.cell(y - 1961 + 6, c).value, got[n, y]) for n, c in crops.items() for y in range(1961, 2027)], 0.0)
+    s = book("California_Biocapacity_1961-2026.xlsx")["Grazing land"]
+    bad += report("Pasture and range", [((r["year"], k), s.cell(int(r["year"]) - 1961 + 5, c).value, float(r[k]))
+                                        for r in table("california_land_survey.csv") for c, k in ((2, "pastureland"), (3, "rangeland"))], 0.0)
     return bad
 
 

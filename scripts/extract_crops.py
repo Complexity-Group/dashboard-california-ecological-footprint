@@ -13,10 +13,14 @@ FOLDER holds the downloads listed in source-files/README.md:
 Writes source-files/extracts/california_crop_production.csv. The basis column says
 where each figure comes from:
     record   a California record for that year
+    county   the county agricultural commissioners' reports for that year, set to the level of the
+             state and farm census records
     share    the US harvest times California's share, set from years with both figures
     interp   between two recorded years
     held     held at the average of the nearest three recorded years
     none     not grown, or too little to be recorded
+Also reads california_county_crop_reports.csv (from extract_counties.py) and
+california_farm_census_crops.csv, both in source-files/extracts.
 Needs pandas and numpy.
 """
 import csv
@@ -125,13 +129,15 @@ put('Almonds, with shell',{y:v*1e6*lb/r for y,v in al.items()},U('Almonds'),ref=
 put('Walnuts, with shell',{**s(E('Walnuts'),T),**{2026:Q('WALNUTS, ENGLISH, UTILIZED, IN SHELL')[2026]*T}},U('Walnuts'),ref=(1980,1981,1982))
 put('Pistachios',s(E('Pistachios'),1000*lb),U('Pistachios'),ref=(1980,1981,1982))
 bul=48*lb
+# prunes are recorded dried; the world yield of plums is for fresh weight. 0.35 is the accounts' own factor
+FRESH=1/0.35
 g=E('Grapes',unit='thousand tons'); gq=Q('GRAPES')
 put('Grapes',{**s(g,1000*T),**s(gq,T)},U('Grapes'),{(1961,1962):[2804e3*T,2899e3*T],(1971,1972,1973):[3534e3*T,2266e3*T,3912e3*T]},ref=(1980,1981,1982))
-pl=s(E('Plums'),T); pr=s(E('Prunes',unit='tons, dried basis'),T)
+pl=s(E('Plums'),T); pr=s(E('Prunes',unit='tons, dried basis'),T*FRESH)
 put('Plums and sloes',add(pl,pr),None)
 # before 1980: benchmark years
-P['Plums and sloes'].update({y:(87e3+139e3)*T for y in (1961,)}); 
-uspl=U('Plums'); base=np.mean([(pl[y]+pr[y])/uspl[y] for y in (1980,1981,1982)]); e61=np.mean([(87e3+139e3)*T/uspl[1961],(84e3+148e3)*T/uspl[1962]])
+P['Plums and sloes'].update({y:(87e3+139e3*FRESH)*T for y in (1961,)}); 
+uspl=U('Plums'); base=np.mean([(pl[y]+pr[y])/uspl[y] for y in (1980,1981,1982)]); e61=np.mean([(87e3+139e3*FRESH)*T/uspl[1961],(84e3+148e3*FRESH)*T/uspl[1962]])
 for y in range(1961,1980): P['Plums and sloes'][y]=uspl[y]*np.interp(y,[1961.5,1981],[e61,base]); SRC['Plums and sloes'][y]='share'
 put('Peaches and nectarines',add(s({**fruit['Peaches'],**Q('PEACHES')},T),{y:v for y,v in s(E('Nectarines'),T).items() if y>=1984}),U('Peaches'),{(1961,1962):[40295e3*bul,43545e3*bul]})
 put('Pears',s({**fruit['Pears'],**Q('PEARS')},T),U('Pears'),{(1961,1962):[14460e3*bul,15834e3*bul],(1971,1972,1973):[309e3*T,295.6e3*T,327.3e3*T]})
@@ -184,12 +190,37 @@ put('Spinach',{**V02('^ +Spinach, Fresh'),**{y:v+s(Q('SPINACH, PROCESSING'),T).g
 put('Pumpkins, squash and gourds',add(s(Q('PUMPKINS'),C),s(Q('SQUASH'),C)))
 ce={**s(v93['Celery'],K),**V02('^ +Celery'),**s(Q('CELERY'),C)}
 put('Vegetables fresh nes',ce,U('Other vegetables'))
-sf=s(Q('SAFFLOWER'),lb); put('Safflower seed',sf,U('Safflower'),ref=(2005,2006,2007))
-su=s(Q('SUNFLOWER'),lb); put('Sunflower seed',su,None)
-# crops with no early record: hold first recorded level per US
+sf=s(Q('SAFFLOWER'),lb); su=s(Q('SUNFLOWER'),lb); put('Sunflower seed',su,None)
+# Crops the state statistics skip in some years: the county reports give the change from year to year,
+# and the state or farm census records the level, through the ratio between the two in years with both.
+CO={}; CE={}
+with open('source-files/extracts/california_county_crop_reports.csv') as fh:
+    for x in csv.DictReader(fh):
+        if x['tonnes']: CO.setdefault(x['crop'],{})[int(x['year'])]=float(x['tonnes'])
+with open('source-files/extracts/california_farm_census_crops.csv') as fh:
+    for x in csv.DictReader(fh): CE.setdefault(x['crop'],{})[int(x['year'])]=float(x['tonnes'])
+def county(name,years,rec,before=None,skip=None):
+    """Fill years from the county reports; the ratio lies between those of the nearest years with both."""
+    r={y:v/CO[name][y] for y,v in {**CE.get(name,{}),**rec}.items() if CO[name].get(y) and y!=skip}
+    xs=sorted(r)
+    return {y:CO[name][y]*(before if before and y<xs[0] else np.interp(y,xs,[r[x] for x in xs])) for y in years}
+def fill(name,d):
+    for y,v in d.items(): P[name][y]=v; SRC[name][y]='county'
+# safflower: state records for 1984 to 1987 in the 1993 annual review, then from 2005
+saf={**s(rows('cas1993','^ 1984 ',3,1318),1000*T),**sf}
+# (the 1987 county reports leave out seed for planting, so that year does not set the level);
+# no more than the whole US harvest
+saf={**saf,**{y:min(v,U('Safflower')[y]) for g in (range(1980,1984),range(1988,2005)) for y,v in county('Safflower seed',g,saf,1,1987).items()}}
+put('Safflower seed',saf,U('Safflower'),ref=range(1980,1988))
+for y in [*range(1980,1984),*range(1988,2005)]: SRC['Safflower seed'][y]='county'
+so=s(Q('SORGHUM, GRAIN'),bu(56)); fill('Sorghum',county('Sorghum',range(1990,2000),so))
+fill('Sunflower seed',county('Sunflower seed',range(1980,2009),su))
+pk={y:v for y,v in P['Pumpkins, squash and gourds'].items() if SRC['Pumpkins, squash and gourds'][y]=='record'}
+m=np.mean([pk[y]/CO['Pumpkins, squash and gourds'][y] for y in range(2000,2010)])
+fill('Pumpkins, squash and gourds',{y:CO['Pumpkins, squash and gourds'][y]*m for y in range(1980,2000)})
+# before the county reports: held at 1980 to 1982, and for sunflower never above the change in the US harvest
 for n in ('Pumpkins, squash and gourds','Sunflower seed'):
-    f=min(y for y,v in SRC[n].items() if v=='record')
-    for y in range(1961,f): P[n][y]=np.mean([P[n][z] for z in range(f,f+3)])*(1 if n[0]=='P' else min(1,U('Sunflower')[y]/U('Sunflower')[f])); SRC[n][y]='held'
+    for y in range(1961,1980): P[n][y]=np.mean([P[n][z] for z in (1980,1981,1982)])*(1 if n[0]=='P' else min(1,U('Sunflower')[y]/U('Sunflower')[1980])); SRC[n][y]='held'
 
 with open('source-files/extracts/california_crop_production.csv','w',newline='') as fh:
     w=csv.writer(fh,lineterminator='\n'); w.writerow(['year','crop','tonnes','basis'])
