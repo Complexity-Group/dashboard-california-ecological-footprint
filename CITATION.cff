@@ -9,7 +9,7 @@ abstract: >-
   years, estimated for the others to 2021, and projected for 2025 and 2026.
   Includes a yearly comparison with the United States average, 1961 to 2025.
   Complexity Group's estimates.
-version: 2.10.1
+version: 2.11.0
 license: GPL-3.0-only
 url: "https://www.complexitygroup.org/dashboard-california-ecological-footprint/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"
@@ -93,6 +93,16 @@ references:
     authors:
       - name: "NOAA Fisheries"
     url: "https://apps-st.fisheries.noaa.gov/ods/foss/trade_data/"
+  - type: data
+    title: "Commodity Flow Survey, 1993 and 1997"
+    authors:
+      - name: "US Census Bureau"
+    url: "https://www2.census.gov/programs-surveys/cfs/tables/"
+  - type: data
+    title: "1977 Census of Transportation, Commodity Transportation Survey"
+    authors:
+      - name: "US Census Bureau"
+    url: "https://archive.org/details/1977censusoftran03unse"
   - type: data
     title: "Freight Analysis Framework, version 5.7.1"
     authors:

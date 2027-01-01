@@ -1,0 +1,973 @@
+direction,state,stcc2,group,thousand_short_tons_published,thousand_short_tons_used,value_million_usd_published
+into California,Alabama,09,Food and farm,2,2,8
+into California,Alabama,14,Minerals and ores,,12.7,
+into California,Alabama,20,Food and farm,129,129,147
+into California,Alabama,22,Textiles and leather,30,30,103
+into California,Alabama,23,Textiles and leather,20,20,326
+into California,Alabama,24,"Wood, paper and print",,64.2,
+into California,Alabama,25,Furniture and other,28,28,70
+into California,Alabama,26,"Wood, paper and print",270,270,206
+into California,Alabama,27,"Wood, paper and print",,0.1,
+into California,Alabama,28,"Chemicals, plastics and rubber",44,44,116
+into California,Alabama,29,Petroleum and coal products,,8.9,9
+into California,Alabama,30,"Chemicals, plastics and rubber",27,27,116
+into California,Alabama,32,"Glass, cement and stone goods",17,17,13
+into California,Alabama,33,Metals,794,794,487
+into California,Alabama,34,Metals,17,17,69
+into California,Alabama,35,"Machinery, electronics, instruments",5,5,71
+into California,Alabama,36,"Machinery, electronics, instruments",46,46,446
+into California,Alabama,37,Vehicles,11,11,140
+into California,Alabama,39,Furniture and other,13,13,41
+into California,Alabama,40,Waste and scrap,,3.6,
+into California,Alabama,99,Furniture and other,,0.4,
+into California,Arizona,01,Food and farm,,543.2,
+into California,Arizona,08,"Wood, paper and print",,18.0,
+into California,Arizona,10,Minerals and ores,,167.0,
+into California,Arizona,14,Minerals and ores,,1050.4,
+into California,Arizona,20,Food and farm,704,704,839
+into California,Arizona,21,Food and farm,,2.9,
+into California,Arizona,22,Textiles and leather,18,18,66
+into California,Arizona,23,Textiles and leather,6,6,190
+into California,Arizona,24,"Wood, paper and print",86,86,31
+into California,Arizona,25,Furniture and other,8,8,29
+into California,Arizona,26,"Wood, paper and print",292,292,160
+into California,Arizona,27,"Wood, paper and print",,4.4,
+into California,Arizona,28,"Chemicals, plastics and rubber",369,369,194
+into California,Arizona,29,Petroleum and coal products,138,138,20
+into California,Arizona,30,"Chemicals, plastics and rubber",64,64,197
+into California,Arizona,32,"Glass, cement and stone goods",119,119,31
+into California,Arizona,33,Metals,,745.2,
+into California,Arizona,34,Metals,109,109,328
+into California,Arizona,35,"Machinery, electronics, instruments",28,28,1004
+into California,Arizona,36,"Machinery, electronics, instruments",64,64,3214
+into California,Arizona,37,Vehicles,26,26,1088
+into California,Arizona,38,"Machinery, electronics, instruments",3,3,380
+into California,Arizona,39,Furniture and other,20,20,306
+into California,Arizona,40,Waste and scrap,94,94,
+into California,Arizona,42,Furniture and other,,2.5,
+into California,Arizona,99,Furniture and other,,45.3,
+into California,Arkansas,01,Food and farm,,67.7,
+into California,Arkansas,10,Minerals and ores,1,1,
+into California,Arkansas,14,Minerals and ores,,77.6,
+into California,Arkansas,19,Furniture and other,1,1,12
+into California,Arkansas,20,Food and farm,666,666,923
+into California,Arkansas,22,Textiles and leather,,1.5,5
+into California,Arkansas,23,Textiles and leather,5,5,66
+into California,Arkansas,24,"Wood, paper and print",144,144,84
+into California,Arkansas,25,Furniture and other,15,15,52
+into California,Arkansas,26,"Wood, paper and print",624,624,414
+into California,Arkansas,27,"Wood, paper and print",,0.7,
+into California,Arkansas,28,"Chemicals, plastics and rubber",42,42,88
+into California,Arkansas,29,Petroleum and coal products,27,27,9
+into California,Arkansas,30,"Chemicals, plastics and rubber",52,52,233
+into California,Arkansas,31,Textiles and leather,,0.8,
+into California,Arkansas,32,"Glass, cement and stone goods",16,16,9
+into California,Arkansas,33,Metals,155,155,93
+into California,Arkansas,34,Metals,33,33,105
+into California,Arkansas,35,"Machinery, electronics, instruments",10,10,107
+into California,Arkansas,36,"Machinery, electronics, instruments",66,66,363
+into California,Arkansas,37,Vehicles,10,10,100
+into California,Arkansas,39,Furniture and other,7,7,59
+into California,Arkansas,40,Waste and scrap,,8.7,
+into California,Arkansas,41,Furniture and other,43,43,403
+into California,Colorado,01,Food and farm,313,313,98
+into California,Colorado,11,Coal,,543.8,
+into California,Colorado,14,Minerals and ores,53,53,4
+into California,Colorado,20,Food and farm,648,648,803
+into California,Colorado,22,Textiles and leather,,4.5,
+into California,Colorado,23,Textiles and leather,4,4,79
+into California,Colorado,24,"Wood, paper and print",21,21,32
+into California,Colorado,25,Furniture and other,8,8,21
+into California,Colorado,26,"Wood, paper and print",22,22,
+into California,Colorado,27,"Wood, paper and print",,1.9,
+into California,Colorado,28,"Chemicals, plastics and rubber",21,21,85
+into California,Colorado,29,Petroleum and coal products,,59.7,
+into California,Colorado,30,"Chemicals, plastics and rubber",13,13,58
+into California,Colorado,31,Textiles and leather,,0.6,
+into California,Colorado,32,"Glass, cement and stone goods",15,15,19
+into California,Colorado,33,Metals,6,6,38
+into California,Colorado,34,Metals,17,17,126
+into California,Colorado,35,"Machinery, electronics, instruments",58,58,1776
+into California,Colorado,36,"Machinery, electronics, instruments",11,11,697
+into California,Colorado,37,Vehicles,4,4,90
+into California,Colorado,38,"Machinery, electronics, instruments",106,106,1277
+into California,Colorado,39,Furniture and other,8,8,130
+into California,Colorado,40,Waste and scrap,,196.5,20
+into California,Connecticut,14,Minerals and ores,,23.1,
+into California,Connecticut,19,Furniture and other,,0.1,32
+into California,Connecticut,20,Food and farm,18,18,41
+into California,Connecticut,21,Food and farm,,0.1,
+into California,Connecticut,22,Textiles and leather,1,1,9
+into California,Connecticut,23,Textiles and leather,4,4,191
+into California,Connecticut,24,"Wood, paper and print",,8.6,3
+into California,Connecticut,25,Furniture and other,2,2,
+into California,Connecticut,26,"Wood, paper and print",,9.3,18
+into California,Connecticut,27,"Wood, paper and print",,0.5,
+into California,Connecticut,28,"Chemicals, plastics and rubber",25,25,207
+into California,Connecticut,30,"Chemicals, plastics and rubber",,10.2,131
+into California,Connecticut,32,"Glass, cement and stone goods",,27.2,12
+into California,Connecticut,33,Metals,20,20,171
+into California,Connecticut,34,Metals,9,9,142
+into California,Connecticut,35,"Machinery, electronics, instruments",,7.0,867
+into California,Connecticut,36,"Machinery, electronics, instruments",5,5,351
+into California,Connecticut,37,Vehicles,2,2,
+into California,Connecticut,38,"Machinery, electronics, instruments",13,13,265
+into California,Connecticut,39,Furniture and other,5,5,160
+into California,Connecticut,41,Furniture and other,,0.7,
+into California,Delaware,20,Food and farm,22,22,30
+into California,Delaware,25,Furniture and other,,2.3,
+into California,Delaware,26,"Wood, paper and print",,10.8,
+into California,Delaware,28,"Chemicals, plastics and rubber",24,24,
+into California,Delaware,30,"Chemicals, plastics and rubber",,4.4,27
+into California,Delaware,32,"Glass, cement and stone goods",,18.5,
+into California,Delaware,33,Metals,,7.3,
+into California,Delaware,37,Vehicles,,5.8,
+into California,Delaware,39,Furniture and other,,2.9,
+into California,Florida,01,Food and farm,136,136,77
+into California,Florida,09,Food and farm,4,4,24
+into California,Florida,14,Minerals and ores,,1041.5,
+into California,Florida,20,Food and farm,278,278,304
+into California,Florida,21,Food and farm,,0.9,
+into California,Florida,22,Textiles and leather,3,3,30
+into California,Florida,23,Textiles and leather,,10.5,
+into California,Florida,24,"Wood, paper and print",,227.0,
+into California,Florida,25,Furniture and other,4,4,
+into California,Florida,26,"Wood, paper and print",71,71,72
+into California,Florida,27,"Wood, paper and print",,1.0,
+into California,Florida,28,"Chemicals, plastics and rubber",,237.9,406
+into California,Florida,30,"Chemicals, plastics and rubber",5,5,56
+into California,Florida,31,Textiles and leather,,1.3,
+into California,Florida,32,"Glass, cement and stone goods",19,19,
+into California,Florida,33,Metals,,20.0,
+into California,Florida,34,Metals,16,16,107
+into California,Florida,35,"Machinery, electronics, instruments",7,7,325
+into California,Florida,36,"Machinery, electronics, instruments",11,11,828
+into California,Florida,37,Vehicles,12,12,592
+into California,Florida,38,"Machinery, electronics, instruments",6,6,317
+into California,Florida,39,Furniture and other,10,10,315
+into California,Florida,40,Waste and scrap,,14.5,
+into California,Florida,41,Furniture and other,1,1,
+into California,Florida,99,Furniture and other,,3.4,
+into California,Georgia,01,Food and farm,,17.7,
+into California,Georgia,08,"Wood, paper and print",,1.2,
+into California,Georgia,14,Minerals and ores,,64.3,7
+into California,Georgia,20,Food and farm,118,118,204
+into California,Georgia,22,Textiles and leather,184,184,615
+into California,Georgia,23,Textiles and leather,41,41,
+into California,Georgia,24,"Wood, paper and print",19,19,19
+into California,Georgia,25,Furniture and other,15,15,
+into California,Georgia,26,"Wood, paper and print",134,134,101
+into California,Georgia,27,"Wood, paper and print",,0.2,
+into California,Georgia,28,"Chemicals, plastics and rubber",140,140,315
+into California,Georgia,29,Petroleum and coal products,,36.4,
+into California,Georgia,30,"Chemicals, plastics and rubber",84,84,187
+into California,Georgia,31,Textiles and leather,1,1,25
+into California,Georgia,32,"Glass, cement and stone goods",97,97,140
+into California,Georgia,33,Metals,16,16,49
+into California,Georgia,34,Metals,25,25,156
+into California,Georgia,35,"Machinery, electronics, instruments",30,30,
+into California,Georgia,36,"Machinery, electronics, instruments",62,62,609
+into California,Georgia,37,Vehicles,62,62,675
+into California,Georgia,38,"Machinery, electronics, instruments",8,8,209
+into California,Georgia,39,Furniture and other,6,6,82
+into California,Georgia,99,Furniture and other,,1.1,
+into California,Hawaii,01,Food and farm,,93.5,
+into California,Hawaii,09,Food and farm,,1.3,4
+into California,Hawaii,20,Food and farm,953,953,378
+into California,Hawaii,27,"Wood, paper and print",,8.7,
+into California,Hawaii,28,"Chemicals, plastics and rubber",,189.1,
+into California,Hawaii,29,Petroleum and coal products,,142.1,
+into California,Hawaii,40,Waste and scrap,,84.3,
+into California,Hawaii,99,Furniture and other,,0.2,
+into California,Idaho,01,Food and farm,137,137,63
+into California,Idaho,08,"Wood, paper and print",,3.9,
+into California,Idaho,09,Food and farm,,1.1,
+into California,Idaho,14,Minerals and ores,15,15,3
+into California,Idaho,20,Food and farm,723,723,679
+into California,Idaho,22,Textiles and leather,,0.7,
+into California,Idaho,24,"Wood, paper and print",294,294,137
+into California,Idaho,26,"Wood, paper and print",190,190,154
+into California,Idaho,27,"Wood, paper and print",,1.4,
+into California,Idaho,28,"Chemicals, plastics and rubber",,82.4,60
+into California,Idaho,30,"Chemicals, plastics and rubber",9,9,56
+into California,Idaho,32,"Glass, cement and stone goods",,75.0,3
+into California,Idaho,33,Metals,,12.7,
+into California,Idaho,34,Metals,,5.7,9
+into California,Idaho,35,"Machinery, electronics, instruments",,2.1,
+into California,Idaho,36,"Machinery, electronics, instruments",3,3,
+into California,Idaho,37,Vehicles,6,6,24
+into California,Idaho,40,Waste and scrap,5,5,1
+into California,Illinois,01,Food and farm,,164.4,81
+into California,Illinois,14,Minerals and ores,,80.1,
+into California,Illinois,20,Food and farm,1938,1938,2389
+into California,Illinois,21,Food and farm,,0.6,
+into California,Illinois,22,Textiles and leather,7,7,43
+into California,Illinois,23,Textiles and leather,16,16,406
+into California,Illinois,24,"Wood, paper and print",,29.5,
+into California,Illinois,25,Furniture and other,25,25,103
+into California,Illinois,26,"Wood, paper and print",177,177,329
+into California,Illinois,27,"Wood, paper and print",,0.3,
+into California,Illinois,28,"Chemicals, plastics and rubber",502,502,1954
+into California,Illinois,29,Petroleum and coal products,79,79,65
+into California,Illinois,30,"Chemicals, plastics and rubber",141,141,443
+into California,Illinois,31,Textiles and leather,2,2,30
+into California,Illinois,32,"Glass, cement and stone goods",46,46,83
+into California,Illinois,33,Metals,352,352,501
+into California,Illinois,34,Metals,165,165,668
+into California,Illinois,35,"Machinery, electronics, instruments",108,108,1707
+into California,Illinois,36,"Machinery, electronics, instruments",97,97,1597
+into California,Illinois,37,Vehicles,224,224,1613
+into California,Illinois,38,"Machinery, electronics, instruments",24,24,524
+into California,Illinois,39,Furniture and other,50,50,371
+into California,Illinois,40,Waste and scrap,,7.7,
+into California,Illinois,41,Furniture and other,,4.3,19
+into California,Illinois,99,Furniture and other,,2.1,
+into California,Indiana,01,Food and farm,16,16,20
+into California,Indiana,09,Food and farm,,0.9,
+into California,Indiana,19,Furniture and other,,0.6,
+into California,Indiana,20,Food and farm,354,354,254
+into California,Indiana,22,Textiles and leather,2,2,4
+into California,Indiana,23,Textiles and leather,7,7,137
+into California,Indiana,24,"Wood, paper and print",32,32,83
+into California,Indiana,25,Furniture and other,39,39,171
+into California,Indiana,26,"Wood, paper and print",43,43,84
+into California,Indiana,27,"Wood, paper and print",,1.6,
+into California,Indiana,28,"Chemicals, plastics and rubber",219,219,502
+into California,Indiana,29,Petroleum and coal products,,47.5,
+into California,Indiana,30,"Chemicals, plastics and rubber",31,31,124
+into California,Indiana,31,Textiles and leather,,0.5,3
+into California,Indiana,32,"Glass, cement and stone goods",93,93,43
+into California,Indiana,33,Metals,821,821,466
+into California,Indiana,34,Metals,74,74,249
+into California,Indiana,35,"Machinery, electronics, instruments",,78.5,
+into California,Indiana,36,"Machinery, electronics, instruments",66,66,1183
+into California,Indiana,37,Vehicles,228,228,1681
+into California,Indiana,38,"Machinery, electronics, instruments",,18.4,
+into California,Indiana,39,Furniture and other,,30.1,
+into California,Indiana,40,Waste and scrap,,54.1,
+into California,Indiana,99,Furniture and other,,3.9,5
+into California,Iowa,01,Food and farm,27,27,33
+into California,Iowa,20,Food and farm,1842,1842,1526
+into California,Iowa,23,Textiles and leather,1,1,32
+into California,Iowa,24,"Wood, paper and print",5,5,10
+into California,Iowa,25,Furniture and other,16,16,49
+into California,Iowa,26,"Wood, paper and print",44,44,98
+into California,Iowa,27,"Wood, paper and print",,0.5,
+into California,Iowa,28,"Chemicals, plastics and rubber",68,68,321
+into California,Iowa,30,"Chemicals, plastics and rubber",24,24,74
+into California,Iowa,32,"Glass, cement and stone goods",,46.8,1
+into California,Iowa,33,Metals,,46.3,
+into California,Iowa,34,Metals,24,24,97
+into California,Iowa,35,"Machinery, electronics, instruments",26,26,251
+into California,Iowa,36,"Machinery, electronics, instruments",24,24,237
+into California,Iowa,37,Vehicles,34,34,116
+into California,Iowa,38,"Machinery, electronics, instruments",,1.5,14
+into California,Iowa,39,Furniture and other,4,4,54
+into California,Kansas,01,Food and farm,,190.2,
+into California,Kansas,14,Minerals and ores,,36.6,
+into California,Kansas,20,Food and farm,917,917,1290
+into California,Kansas,22,Textiles and leather,1,1,6
+into California,Kansas,23,Textiles and leather,3,3,58
+into California,Kansas,24,"Wood, paper and print",2,2,5
+into California,Kansas,25,Furniture and other,1,1,3
+into California,Kansas,26,"Wood, paper and print",37,37,83
+into California,Kansas,27,"Wood, paper and print",,0.4,
+into California,Kansas,28,"Chemicals, plastics and rubber",280,280,188
+into California,Kansas,29,Petroleum and coal products,20,20,17
+into California,Kansas,30,"Chemicals, plastics and rubber",62,62,
+into California,Kansas,31,Textiles and leather,,0.2,
+into California,Kansas,32,"Glass, cement and stone goods",90,90,51
+into California,Kansas,33,Metals,11,11,23
+into California,Kansas,34,Metals,19,19,139
+into California,Kansas,35,"Machinery, electronics, instruments",15,15,148
+into California,Kansas,36,"Machinery, electronics, instruments",,15.8,
+into California,Kansas,37,Vehicles,19,19,926
+into California,Kansas,38,"Machinery, electronics, instruments",,1.5,42
+into California,Kansas,39,Furniture and other,7,7,
+into California,Kansas,40,Waste and scrap,,7.6,
+into California,Kansas,41,Furniture and other,,1.9,
+into California,Kansas,99,Furniture and other,,0.8,
+into California,Kentucky,01,Food and farm,,83.0,
+into California,Kentucky,14,Minerals and ores,,44.7,
+into California,Kentucky,20,Food and farm,120,120,251
+into California,Kentucky,21,Food and farm,18,18,539
+into California,Kentucky,22,Textiles and leather,,6.3,13
+into California,Kentucky,23,Textiles and leather,20,20,360
+into California,Kentucky,24,"Wood, paper and print",9,9,14
+into California,Kentucky,25,Furniture and other,5,5,17
+into California,Kentucky,26,"Wood, paper and print",68,68,116
+into California,Kentucky,27,"Wood, paper and print",,1.2,
+into California,Kentucky,28,"Chemicals, plastics and rubber",148,148,250
+into California,Kentucky,29,Petroleum and coal products,,14.4,
+into California,Kentucky,30,"Chemicals, plastics and rubber",,11.5,
+into California,Kentucky,31,Textiles and leather,2,2,49
+into California,Kentucky,32,"Glass, cement and stone goods",26,26,97
+into California,Kentucky,33,Metals,72,72,152
+into California,Kentucky,34,Metals,28,28,155
+into California,Kentucky,35,"Machinery, electronics, instruments",24,24,370
+into California,Kentucky,36,"Machinery, electronics, instruments",,65.8,
+into California,Kentucky,37,Vehicles,271,271,2513
+into California,Kentucky,38,"Machinery, electronics, instruments",3,3,16
+into California,Kentucky,39,Furniture and other,7,7,88
+into California,Kentucky,40,Waste and scrap,,16.8,
+into California,Kentucky,99,Furniture and other,,3.4,
+into California,Louisiana,01,Food and farm,,2449.5,
+into California,Louisiana,08,"Wood, paper and print",,74.3,
+into California,Louisiana,09,Food and farm,,3.9,3
+into California,Louisiana,10,Minerals and ores,,5.9,
+into California,Louisiana,20,Food and farm,249,249,363
+into California,Louisiana,22,Textiles and leather,,25.7,
+into California,Louisiana,23,Textiles and leather,,33.6,
+into California,Louisiana,24,"Wood, paper and print",264,264,63
+into California,Louisiana,25,Furniture and other,1,1,
+into California,Louisiana,26,"Wood, paper and print",436,436,228
+into California,Louisiana,27,"Wood, paper and print",,5.9,
+into California,Louisiana,28,"Chemicals, plastics and rubber",663,663,433
+into California,Louisiana,29,Petroleum and coal products,,950.3,
+into California,Louisiana,30,"Chemicals, plastics and rubber",6,6,20
+into California,Louisiana,32,"Glass, cement and stone goods",,805.9,
+into California,Louisiana,33,Metals,36,36,
+into California,Louisiana,34,Metals,,161.1,
+into California,Louisiana,35,"Machinery, electronics, instruments",4,4,56
+into California,Louisiana,36,"Machinery, electronics, instruments",7,7,105
+into California,Louisiana,37,Vehicles,,173.9,
+into California,Louisiana,40,Waste and scrap,,73.0,
+into California,Louisiana,41,Furniture and other,,11.3,
+into California,Louisiana,99,Furniture and other,,7.6,
+into California,Maine,20,Food and farm,15,15,
+into California,Maine,22,Textiles and leather,1,1,9
+into California,Maine,23,Textiles and leather,,0.8,
+into California,Maine,24,"Wood, paper and print",,23.0,9
+into California,Maine,26,"Wood, paper and print",61,61,70
+into California,Maine,27,"Wood, paper and print",,0.3,
+into California,Maine,28,"Chemicals, plastics and rubber",7,7,
+into California,Maine,30,"Chemicals, plastics and rubber",8,8,19
+into California,Maine,31,Textiles and leather,,0.4,
+into California,Maine,35,"Machinery, electronics, instruments",1,1,30
+into California,Maine,38,"Machinery, electronics, instruments",,0.1,
+into California,Maine,39,Furniture and other,,0.4,12
+into California,Maryland,20,Food and farm,37,37,71
+into California,Maryland,22,Textiles and leather,2,2,32
+into California,Maryland,23,Textiles and leather,5,5,108
+into California,Maryland,24,"Wood, paper and print",,30.9,
+into California,Maryland,25,Furniture and other,1,1,9
+into California,Maryland,26,"Wood, paper and print",18,18,21
+into California,Maryland,27,"Wood, paper and print",,1.0,
+into California,Maryland,28,"Chemicals, plastics and rubber",33,33,69
+into California,Maryland,30,"Chemicals, plastics and rubber",,11.6,35
+into California,Maryland,31,Textiles and leather,,1.2,
+into California,Maryland,32,"Glass, cement and stone goods",,33.3,
+into California,Maryland,33,Metals,9,9,32
+into California,Maryland,34,Metals,13,13,71
+into California,Maryland,35,"Machinery, electronics, instruments",,7.9,
+into California,Maryland,36,"Machinery, electronics, instruments",7,7,398
+into California,Maryland,37,Vehicles,94,94,530
+into California,Maryland,38,"Machinery, electronics, instruments",2,2,64
+into California,Maryland,39,Furniture and other,2,2,27
+into California,Massachusetts,09,Food and farm,,0.4,
+into California,Massachusetts,19,Furniture and other,,0.1,
+into California,Massachusetts,20,Food and farm,42,42,103
+into California,Massachusetts,22,Textiles and leather,14,14,150
+into California,Massachusetts,23,Textiles and leather,8,8,351
+into California,Massachusetts,24,"Wood, paper and print",,11.1,
+into California,Massachusetts,25,Furniture and other,1,1,10
+into California,Massachusetts,26,"Wood, paper and print",25,25,70
+into California,Massachusetts,27,"Wood, paper and print",,0.3,
+into California,Massachusetts,28,"Chemicals, plastics and rubber",39,39,366
+into California,Massachusetts,30,"Chemicals, plastics and rubber",39,39,155
+into California,Massachusetts,31,Textiles and leather,15,15,512
+into California,Massachusetts,32,"Glass, cement and stone goods",10,10,55
+into California,Massachusetts,33,Metals,3,3,40
+into California,Massachusetts,34,Metals,23,23,198
+into California,Massachusetts,35,"Machinery, electronics, instruments",9,9,586
+into California,Massachusetts,36,"Machinery, electronics, instruments",51,51,1681
+into California,Massachusetts,37,Vehicles,5,5,
+into California,Massachusetts,38,"Machinery, electronics, instruments",4,4,665
+into California,Massachusetts,39,Furniture and other,28,28,397
+into California,Massachusetts,40,Waste and scrap,,4.2,
+into California,Michigan,01,Food and farm,,141.6,
+into California,Michigan,14,Minerals and ores,,141.1,
+into California,Michigan,19,Furniture and other,,0.6,
+into California,Michigan,20,Food and farm,305,305,661
+into California,Michigan,22,Textiles and leather,1,1,8
+into California,Michigan,23,Textiles and leather,1,1,18
+into California,Michigan,24,"Wood, paper and print",28,28,32
+into California,Michigan,25,Furniture and other,82,82,350
+into California,Michigan,26,"Wood, paper and print",192,192,193
+into California,Michigan,27,"Wood, paper and print",,0.7,
+into California,Michigan,28,"Chemicals, plastics and rubber",,141.2,
+into California,Michigan,29,Petroleum and coal products,,57.7,
+into California,Michigan,30,"Chemicals, plastics and rubber",36,36,111
+into California,Michigan,32,"Glass, cement and stone goods",,31.3,13
+into California,Michigan,33,Metals,30,30,94
+into California,Michigan,34,Metals,51,51,202
+into California,Michigan,35,"Machinery, electronics, instruments",,33.7,
+into California,Michigan,36,"Machinery, electronics, instruments",15,15,290
+into California,Michigan,37,Vehicles,429,429,4187
+into California,Michigan,38,"Machinery, electronics, instruments",3,3,117
+into California,Michigan,39,Furniture and other,7,7,109
+into California,Michigan,40,Waste and scrap,,21.1,
+into California,Michigan,41,Furniture and other,,41.7,
+into California,Michigan,99,Furniture and other,,4.3,7
+into California,Minnesota,01,Food and farm,,155.3,
+into California,Minnesota,14,Minerals and ores,142,142,4
+into California,Minnesota,19,Furniture and other,,0.3,
+into California,Minnesota,20,Food and farm,461,461,660
+into California,Minnesota,22,Textiles and leather,,1.4,27
+into California,Minnesota,23,Textiles and leather,4,4,72
+into California,Minnesota,24,"Wood, paper and print",63,63,132
+into California,Minnesota,25,Furniture and other,12,12,52
+into California,Minnesota,26,"Wood, paper and print",161,161,
+into California,Minnesota,27,"Wood, paper and print",,0.3,
+into California,Minnesota,28,"Chemicals, plastics and rubber",42,42,162
+into California,Minnesota,30,"Chemicals, plastics and rubber",70,70,469
+into California,Minnesota,31,Textiles and leather,,0.3,
+into California,Minnesota,32,"Glass, cement and stone goods",,87.1,38
+into California,Minnesota,33,Metals,3,3,33
+into California,Minnesota,34,Metals,31,31,163
+into California,Minnesota,35,"Machinery, electronics, instruments",47,47,1213
+into California,Minnesota,36,"Machinery, electronics, instruments",26,26,603
+into California,Minnesota,37,Vehicles,,18.6,
+into California,Minnesota,38,"Machinery, electronics, instruments",3,3,359
+into California,Minnesota,39,Furniture and other,17,17,152
+into California,Minnesota,99,Furniture and other,,0.8,
+into California,Mississippi,01,Food and farm,,42.7,
+into California,Mississippi,09,Food and farm,1,1,7
+into California,Mississippi,14,Minerals and ores,,28.8,
+into California,Mississippi,20,Food and farm,143,143,254
+into California,Mississippi,22,Textiles and leather,2,2,15
+into California,Mississippi,23,Textiles and leather,21,21,361
+into California,Mississippi,24,"Wood, paper and print",70,70,37
+into California,Mississippi,25,Furniture and other,20,20,98
+into California,Mississippi,26,"Wood, paper and print",91,91,92
+into California,Mississippi,27,"Wood, paper and print",,0.6,
+into California,Mississippi,28,"Chemicals, plastics and rubber",79,79,156
+into California,Mississippi,29,Petroleum and coal products,,26.0,
+into California,Mississippi,30,"Chemicals, plastics and rubber",,7.9,55
+into California,Mississippi,32,"Glass, cement and stone goods",8,8,4
+into California,Mississippi,33,Metals,14,14,48
+into California,Mississippi,34,Metals,9,9,27
+into California,Mississippi,35,"Machinery, electronics, instruments",27,27,226
+into California,Mississippi,36,"Machinery, electronics, instruments",16,16,136
+into California,Mississippi,37,Vehicles,13,13,93
+into California,Mississippi,39,Furniture and other,9,9,57
+into California,Mississippi,41,Furniture and other,10,10,54
+into California,Missouri,01,Food and farm,1,1,
+into California,Missouri,14,Minerals and ores,,62.2,
+into California,Missouri,19,Furniture and other,,1.1,65
+into California,Missouri,20,Food and farm,795,795,617
+into California,Missouri,22,Textiles and leather,1,1,10
+into California,Missouri,23,Textiles and leather,3,3,102
+into California,Missouri,24,"Wood, paper and print",,56.6,31
+into California,Missouri,25,Furniture and other,,16.4,
+into California,Missouri,26,"Wood, paper and print",38,38,128
+into California,Missouri,27,"Wood, paper and print",,0.5,
+into California,Missouri,28,"Chemicals, plastics and rubber",175,175,391
+into California,Missouri,29,Petroleum and coal products,,22.8,
+into California,Missouri,30,"Chemicals, plastics and rubber",,15.4,83
+into California,Missouri,31,Textiles and leather,8,8,165
+into California,Missouri,32,"Glass, cement and stone goods",23,23,44
+into California,Missouri,33,Metals,106,106,129
+into California,Missouri,34,Metals,44,44,312
+into California,Missouri,35,"Machinery, electronics, instruments",21,21,224
+into California,Missouri,36,"Machinery, electronics, instruments",49,49,504
+into California,Missouri,37,Vehicles,128,128,1606
+into California,Missouri,38,"Machinery, electronics, instruments",5,5,111
+into California,Missouri,39,Furniture and other,19,19,226
+into California,Missouri,40,Waste and scrap,,17.3,
+into California,Missouri,41,Furniture and other,,21.8,
+into California,Missouri,99,Furniture and other,,4.9,24
+into California,Montana,01,Food and farm,1130,1130,125
+into California,Montana,10,Minerals and ores,,5.0,
+into California,Montana,14,Minerals and ores,,42.5,
+into California,Montana,20,Food and farm,72,72,27
+into California,Montana,24,"Wood, paper and print",110,110,43
+into California,Montana,25,Furniture and other,2,2,6
+into California,Montana,26,"Wood, paper and print",,98.9,
+into California,Montana,28,"Chemicals, plastics and rubber",,66.5,4
+into California,Montana,29,Petroleum and coal products,,34.4,
+into California,Montana,31,Textiles and leather,,1.5,
+into California,Montana,32,"Glass, cement and stone goods",11,11,1
+into California,Montana,33,Metals,,58.8,
+into California,Montana,34,Metals,,16.3,
+into California,Montana,37,Vehicles,,2.8,
+into California,Montana,40,Waste and scrap,,15.9,
+into California,Montana,99,Furniture and other,,0.5,
+into California,Nebraska,01,Food and farm,2931,2931,243
+into California,Nebraska,14,Minerals and ores,,27.7,
+into California,Nebraska,20,Food and farm,764,764,1538
+into California,Nebraska,23,Textiles and leather,1,1,
+into California,Nebraska,25,Furniture and other,,4.5,
+into California,Nebraska,26,"Wood, paper and print",,16.4,
+into California,Nebraska,27,"Wood, paper and print",,0.3,
+into California,Nebraska,28,"Chemicals, plastics and rubber",15,15,97
+into California,Nebraska,30,"Chemicals, plastics and rubber",9,9,23
+into California,Nebraska,32,"Glass, cement and stone goods",6,6,2
+into California,Nebraska,34,Metals,18,18,77
+into California,Nebraska,35,"Machinery, electronics, instruments",9,9,85
+into California,Nebraska,36,"Machinery, electronics, instruments",,5.1,149
+into California,Nebraska,37,Vehicles,15,15,115
+into California,Nebraska,38,"Machinery, electronics, instruments",12,12,109
+into California,Nebraska,39,Furniture and other,,2.0,
+into California,Nevada,01,Food and farm,,184.8,70
+into California,Nevada,08,"Wood, paper and print",,2.8,
+into California,Nevada,13,Petroleum and coal products,,1.2,
+into California,Nevada,14,Minerals and ores,1014,1014,41
+into California,Nevada,20,Food and farm,150,150,300
+into California,Nevada,21,Food and farm,,0.5,
+into California,Nevada,22,Textiles and leather,12,12,194
+into California,Nevada,23,Textiles and leather,41,41,1240
+into California,Nevada,24,"Wood, paper and print",,79.2,27
+into California,Nevada,25,Furniture and other,52,52,400
+into California,Nevada,26,"Wood, paper and print",36,36,90
+into California,Nevada,27,"Wood, paper and print",,1.2,
+into California,Nevada,28,"Chemicals, plastics and rubber",477,477,451
+into California,Nevada,29,Petroleum and coal products,,502.6,116
+into California,Nevada,30,"Chemicals, plastics and rubber",64,64,157
+into California,Nevada,32,"Glass, cement and stone goods",656,656,54
+into California,Nevada,33,Metals,,33.9,62
+into California,Nevada,34,Metals,61,61,377
+into California,Nevada,35,"Machinery, electronics, instruments",16,16,209
+into California,Nevada,36,"Machinery, electronics, instruments",21,21,184
+into California,Nevada,37,Vehicles,,5.6,
+into California,Nevada,38,"Machinery, electronics, instruments",1,1,103
+into California,Nevada,39,Furniture and other,47,47,480
+into California,Nevada,40,Waste and scrap,,75.8,8
+into California,Nevada,99,Furniture and other,,7.5,
+into California,New Hampshire,20,Food and farm,1,1,6
+into California,New Hampshire,22,Textiles and leather,3,3,26
+into California,New Hampshire,23,Textiles and leather,1,1,34
+into California,New Hampshire,24,"Wood, paper and print",5,5,6
+into California,New Hampshire,25,Furniture and other,,1.2,
+into California,New Hampshire,26,"Wood, paper and print",6,6,40
+into California,New Hampshire,27,"Wood, paper and print",,1.1,
+into California,New Hampshire,28,"Chemicals, plastics and rubber",,9.9,17
+into California,New Hampshire,30,"Chemicals, plastics and rubber",1,1,10
+into California,New Hampshire,31,Textiles and leather,,0.6,40
+into California,New Hampshire,33,Metals,,12.8,17
+into California,New Hampshire,34,Metals,,8.9,25
+into California,New Hampshire,35,"Machinery, electronics, instruments",1,1,76
+into California,New Hampshire,36,"Machinery, electronics, instruments",5,5,772
+into California,New Hampshire,39,Furniture and other,5,5,67
+into California,New Hampshire,99,Furniture and other,,0.5,
+into California,New Jersey,19,Furniture and other,2,2,
+into California,New Jersey,20,Food and farm,256,256,617
+into California,New Jersey,22,Textiles and leather,35,35,306
+into California,New Jersey,23,Textiles and leather,34,34,915
+into California,New Jersey,24,"Wood, paper and print",,110.5,50
+into California,New Jersey,25,Furniture and other,2,2,
+into California,New Jersey,26,"Wood, paper and print",66,66,189
+into California,New Jersey,27,"Wood, paper and print",,0.6,
+into California,New Jersey,28,"Chemicals, plastics and rubber",197,197,1446
+into California,New Jersey,29,Petroleum and coal products,,58.2,
+into California,New Jersey,30,"Chemicals, plastics and rubber",,29.6,346
+into California,New Jersey,31,Textiles and leather,36,36,968
+into California,New Jersey,32,"Glass, cement and stone goods",36,36,124
+into California,New Jersey,33,Metals,,50.7,67
+into California,New Jersey,34,Metals,34,34,300
+into California,New Jersey,35,"Machinery, electronics, instruments",23,23,668
+into California,New Jersey,36,"Machinery, electronics, instruments",84,84,2025
+into California,New Jersey,37,Vehicles,21,21,313
+into California,New Jersey,38,"Machinery, electronics, instruments",47,47,1535
+into California,New Jersey,39,Furniture and other,20,20,290
+into California,New Jersey,41,Furniture and other,,7.0,22
+into California,New Jersey,99,Furniture and other,,2.4,
+into California,New Mexico,01,Food and farm,,23.7,
+into California,New Mexico,08,"Wood, paper and print",,0.7,
+into California,New Mexico,14,Minerals and ores,161,161,18
+into California,New Mexico,20,Food and farm,25,25,59
+into California,New Mexico,24,"Wood, paper and print",31,31,16
+into California,New Mexico,25,Furniture and other,,1.2,
+into California,New Mexico,26,"Wood, paper and print",,10.1,12
+into California,New Mexico,27,"Wood, paper and print",,0.7,
+into California,New Mexico,28,"Chemicals, plastics and rubber",,18.7,9
+into California,New Mexico,29,Petroleum and coal products,,25.6,
+into California,New Mexico,30,"Chemicals, plastics and rubber",3,3,5
+into California,New Mexico,32,"Glass, cement and stone goods",,75.9,6
+into California,New Mexico,33,Metals,3,3,6
+into California,New Mexico,35,"Machinery, electronics, instruments",,1.7,
+into California,New Mexico,36,"Machinery, electronics, instruments",3,3,120
+into California,New Mexico,37,Vehicles,,0.6,
+into California,New Mexico,38,"Machinery, electronics, instruments",,0.4,21
+into California,New Mexico,40,Waste and scrap,,16.7,
+into California,New York,01,Food and farm,,108.2,
+into California,New York,14,Minerals and ores,,128.3,
+into California,New York,20,Food and farm,545,545,814
+into California,New York,22,Textiles and leather,18,18,387
+into California,New York,23,Textiles and leather,16,16,621
+into California,New York,24,"Wood, paper and print",22,22,25
+into California,New York,25,Furniture and other,8,8,51
+into California,New York,26,"Wood, paper and print",94,94,186
+into California,New York,27,"Wood, paper and print",,0.7,
+into California,New York,28,"Chemicals, plastics and rubber",84,84,1318
+into California,New York,29,Petroleum and coal products,,7.1,
+into California,New York,30,"Chemicals, plastics and rubber",17,17,127
+into California,New York,31,Textiles and leather,,5.1,223
+into California,New York,32,"Glass, cement and stone goods",40,40,90
+into California,New York,33,Metals,33,33,132
+into California,New York,34,Metals,25,25,351
+into California,New York,35,"Machinery, electronics, instruments",17,17,1145
+into California,New York,36,"Machinery, electronics, instruments",24,24,990
+into California,New York,37,Vehicles,27,27,1343
+into California,New York,38,"Machinery, electronics, instruments",,18.8,
+into California,New York,39,Furniture and other,33,33,
+into California,New York,40,Waste and scrap,,36.2,
+into California,New York,41,Furniture and other,,9.6,
+into California,New York,99,Furniture and other,,4.9,10
+into California,North Carolina,01,Food and farm,,12.6,10
+into California,North Carolina,20,Food and farm,53,53,76
+into California,North Carolina,22,Textiles and leather,248,248,906
+into California,North Carolina,23,Textiles and leather,106,106,1620
+into California,North Carolina,24,"Wood, paper and print",36,36,39
+into California,North Carolina,25,Furniture and other,47,47,287
+into California,North Carolina,26,"Wood, paper and print",91,91,122
+into California,North Carolina,27,"Wood, paper and print",,0.4,
+into California,North Carolina,28,"Chemicals, plastics and rubber",225,225,509
+into California,North Carolina,29,Petroleum and coal products,,30.4,
+into California,North Carolina,30,"Chemicals, plastics and rubber",56,56,289
+into California,North Carolina,31,Textiles and leather,1,1,19
+into California,North Carolina,32,"Glass, cement and stone goods",45,45,163
+into California,North Carolina,33,Metals,,21.3,64
+into California,North Carolina,34,Metals,27,27,188
+into California,North Carolina,35,"Machinery, electronics, instruments",27,27,568
+into California,North Carolina,36,"Machinery, electronics, instruments",52,52,
+into California,North Carolina,37,Vehicles,29,29,
+into California,North Carolina,38,"Machinery, electronics, instruments",30,30,185
+into California,North Carolina,39,Furniture and other,11,11,114
+into California,North Carolina,41,Furniture and other,,4.4,
+into California,North Carolina,99,Furniture and other,,5.9,
+into California,Ohio,01,Food and farm,,28.4,
+into California,Ohio,10,Minerals and ores,,1.2,
+into California,Ohio,13,Petroleum and coal products,,0.1,
+into California,Ohio,14,Minerals and ores,,36.7,
+into California,Ohio,19,Furniture and other,,0.2,
+into California,Ohio,20,Food and farm,351,351,479
+into California,Ohio,22,Textiles and leather,5,5,60
+into California,Ohio,23,Textiles and leather,16,16,354
+into California,Ohio,24,"Wood, paper and print",24,24,47
+into California,Ohio,25,Furniture and other,29,29,88
+into California,Ohio,26,"Wood, paper and print",134,134,255
+into California,Ohio,27,"Wood, paper and print",,0.1,
+into California,Ohio,28,"Chemicals, plastics and rubber",391,391,783
+into California,Ohio,29,Petroleum and coal products,14,14,
+into California,Ohio,30,"Chemicals, plastics and rubber",115,115,499
+into California,Ohio,31,Textiles and leather,3,3,
+into California,Ohio,32,"Glass, cement and stone goods",119,119,167
+into California,Ohio,33,Metals,149,149,325
+into California,Ohio,34,Metals,85,85,480
+into California,Ohio,35,"Machinery, electronics, instruments",62,62,649
+into California,Ohio,36,"Machinery, electronics, instruments",184,184,1074
+into California,Ohio,37,Vehicles,191,191,2205
+into California,Ohio,38,"Machinery, electronics, instruments",7,7,280
+into California,Ohio,39,Furniture and other,13,13,161
+into California,Ohio,40,Waste and scrap,,6.3,
+into California,Ohio,41,Furniture and other,1,1,5
+into California,Ohio,99,Furniture and other,,1.1,23
+into California,Oklahoma,01,Food and farm,,40.0,
+into California,Oklahoma,14,Minerals and ores,,46.3,
+into California,Oklahoma,20,Food and farm,83,83,108
+into California,Oklahoma,22,Textiles and leather,,0.7,
+into California,Oklahoma,23,Textiles and leather,,0.6,
+into California,Oklahoma,24,"Wood, paper and print",10,10,9
+into California,Oklahoma,25,Furniture and other,,1.4,3
+into California,Oklahoma,26,"Wood, paper and print",,30.3,
+into California,Oklahoma,27,"Wood, paper and print",,0.4,
+into California,Oklahoma,28,"Chemicals, plastics and rubber",201,201,152
+into California,Oklahoma,29,Petroleum and coal products,13,13,6
+into California,Oklahoma,30,"Chemicals, plastics and rubber",47,47,119
+into California,Oklahoma,32,"Glass, cement and stone goods",96,96,41
+into California,Oklahoma,33,Metals,27,27,48
+into California,Oklahoma,34,Metals,55,55,167
+into California,Oklahoma,35,"Machinery, electronics, instruments",20,20,498
+into California,Oklahoma,36,"Machinery, electronics, instruments",18,18,
+into California,Oklahoma,37,Vehicles,51,51,394
+into California,Oklahoma,38,"Machinery, electronics, instruments",2,2,81
+into California,Oklahoma,39,Furniture and other,15,15,35
+into California,Oklahoma,40,Waste and scrap,,5.2,
+into California,Oregon,01,Food and farm,665,665,234
+into California,Oregon,08,"Wood, paper and print",,109.4,
+into California,Oregon,09,Food and farm,15,15,69
+into California,Oregon,14,Minerals and ores,,363.9,
+into California,Oregon,20,Food and farm,786,786,818
+into California,Oregon,21,Food and farm,,1.0,
+into California,Oregon,22,Textiles and leather,,5.3,10
+into California,Oregon,23,Textiles and leather,7,7,290
+into California,Oregon,24,"Wood, paper and print",6270,6270,1908
+into California,Oregon,25,Furniture and other,16,16,48
+into California,Oregon,26,"Wood, paper and print",2094,2094,1087
+into California,Oregon,27,"Wood, paper and print",,1.2,
+into California,Oregon,28,"Chemicals, plastics and rubber",,294.4,173
+into California,Oregon,29,Petroleum and coal products,90,90,42
+into California,Oregon,30,"Chemicals, plastics and rubber",,52.9,218
+into California,Oregon,31,Textiles and leather,1,1,31
+into California,Oregon,32,"Glass, cement and stone goods",75,75,42
+into California,Oregon,33,Metals,629,629,418
+into California,Oregon,34,Metals,57,57,192
+into California,Oregon,35,"Machinery, electronics, instruments",18,18,672
+into California,Oregon,36,"Machinery, electronics, instruments",13,13,810
+into California,Oregon,37,Vehicles,65,65,233
+into California,Oregon,38,"Machinery, electronics, instruments",5,5,177
+into California,Oregon,39,Furniture and other,14,14,133
+into California,Oregon,40,Waste and scrap,26,26,8
+into California,Oregon,41,Furniture and other,,7.9,
+into California,Oregon,99,Furniture and other,,4.9,
+into California,Pennsylvania,01,Food and farm,,20.4,
+into California,Pennsylvania,08,"Wood, paper and print",,0.5,
+into California,Pennsylvania,10,Minerals and ores,,0.6,
+into California,Pennsylvania,11,Coal,,132.5,
+into California,Pennsylvania,14,Minerals and ores,,35.8,
+into California,Pennsylvania,20,Food and farm,217,217,526
+into California,Pennsylvania,21,Food and farm,1,1,10
+into California,Pennsylvania,22,Textiles and leather,14,14,109
+into California,Pennsylvania,23,Textiles and leather,29,29,961
+into California,Pennsylvania,24,"Wood, paper and print",63,63,65
+into California,Pennsylvania,25,Furniture and other,28,28,158
+into California,Pennsylvania,26,"Wood, paper and print",129,129,187
+into California,Pennsylvania,27,"Wood, paper and print",,0.1,
+into California,Pennsylvania,28,"Chemicals, plastics and rubber",97,97,855
+into California,Pennsylvania,29,Petroleum and coal products,,4.2,
+into California,Pennsylvania,30,"Chemicals, plastics and rubber",37,37,248
+into California,Pennsylvania,31,Textiles and leather,3,3,
+into California,Pennsylvania,32,"Glass, cement and stone goods",148,148,182
+into California,Pennsylvania,33,Metals,155,155,
+into California,Pennsylvania,34,Metals,83,83,516
+into California,Pennsylvania,35,"Machinery, electronics, instruments",27,27,755
+into California,Pennsylvania,36,"Machinery, electronics, instruments",41,41,731
+into California,Pennsylvania,37,Vehicles,48,48,419
+into California,Pennsylvania,38,"Machinery, electronics, instruments",7,7,422
+into California,Pennsylvania,39,Furniture and other,62,62,354
+into California,Pennsylvania,99,Furniture and other,,0.9,
+into California,Rhode Island,20,Food and farm,,17.7,
+into California,Rhode Island,22,Textiles and leather,4,4,44
+into California,Rhode Island,24,"Wood, paper and print",,3.6,
+into California,Rhode Island,26,"Wood, paper and print",,1.7,
+into California,Rhode Island,28,"Chemicals, plastics and rubber",,3.9,7
+into California,Rhode Island,30,"Chemicals, plastics and rubber",,1.2,30
+into California,Rhode Island,32,"Glass, cement and stone goods",,7.9,
+into California,Rhode Island,33,Metals,17,17,42
+into California,Rhode Island,34,Metals,,1.9,24
+into California,Rhode Island,35,"Machinery, electronics, instruments",,0.4,
+into California,Rhode Island,36,"Machinery, electronics, instruments",,0.8,
+into California,Rhode Island,37,Vehicles,,0.9,
+into California,Rhode Island,38,"Machinery, electronics, instruments",4,4,64
+into California,Rhode Island,39,Furniture and other,6,6,321
+into California,South Carolina,14,Minerals and ores,,15.9,
+into California,South Carolina,19,Furniture and other,,0.2,67
+into California,South Carolina,20,Food and farm,29,29,68
+into California,South Carolina,22,Textiles and leather,108,108,552
+into California,South Carolina,23,Textiles and leather,26,26,504
+into California,South Carolina,24,"Wood, paper and print",,52.8,
+into California,South Carolina,25,Furniture and other,4,4,11
+into California,South Carolina,26,"Wood, paper and print",74,74,116
+into California,South Carolina,27,"Wood, paper and print",,0.3,
+into California,South Carolina,28,"Chemicals, plastics and rubber",113,113,294
+into California,South Carolina,29,Petroleum and coal products,,4.6,
+into California,South Carolina,30,"Chemicals, plastics and rubber",15,15,58
+into California,South Carolina,32,"Glass, cement and stone goods",28,28,21
+into California,South Carolina,33,Metals,,2.7,45
+into California,South Carolina,34,Metals,3,3,39
+into California,South Carolina,35,"Machinery, electronics, instruments",10,10,122
+into California,South Carolina,36,"Machinery, electronics, instruments",16,16,248
+into California,South Carolina,37,Vehicles,4,4,55
+into California,South Carolina,38,"Machinery, electronics, instruments",12,12,96
+into California,South Carolina,39,Furniture and other,,1.7,
+into California,South Carolina,40,Waste and scrap,,2.3,
+into California,South Carolina,41,Furniture and other,,1.5,
+into California,South Dakota,01,Food and farm,,16.5,
+into California,South Dakota,20,Food and farm,54,54,84
+into California,South Dakota,24,"Wood, paper and print",,1.7,
+into California,South Dakota,26,"Wood, paper and print",,0.5,
+into California,South Dakota,27,"Wood, paper and print",,0.2,
+into California,South Dakota,28,"Chemicals, plastics and rubber",2,2,17
+into California,South Dakota,30,"Chemicals, plastics and rubber",2,2,11
+into California,South Dakota,32,"Glass, cement and stone goods",50,50,16
+into California,South Dakota,33,Metals,,0.6,
+into California,South Dakota,34,Metals,2,2,6
+into California,South Dakota,35,"Machinery, electronics, instruments",2,2,66
+into California,South Dakota,36,"Machinery, electronics, instruments",1,1,87
+into California,South Dakota,37,Vehicles,,0.3,
+into California,South Dakota,39,Furniture and other,,0.2,
+into California,Tennessee,01,Food and farm,,124.2,
+into California,Tennessee,09,Food and farm,,0.8,7
+into California,Tennessee,14,Minerals and ores,,132.5,
+into California,Tennessee,19,Furniture and other,,1.4,
+into California,Tennessee,20,Food and farm,432,432,477
+into California,Tennessee,22,Textiles and leather,31,31,155
+into California,Tennessee,23,Textiles and leather,,15.5,2702
+into California,Tennessee,24,"Wood, paper and print",60,60,71
+into California,Tennessee,25,Furniture and other,22,22,101
+into California,Tennessee,26,"Wood, paper and print",84,84,100
+into California,Tennessee,27,"Wood, paper and print",,0.8,
+into California,Tennessee,28,"Chemicals, plastics and rubber",189,189,589
+into California,Tennessee,29,Petroleum and coal products,,29.6,
+into California,Tennessee,30,"Chemicals, plastics and rubber",63,63,220
+into California,Tennessee,31,Textiles and leather,1,1,19
+into California,Tennessee,32,"Glass, cement and stone goods",40,40,66
+into California,Tennessee,33,Metals,64,64,157
+into California,Tennessee,34,Metals,33,33,128
+into California,Tennessee,35,"Machinery, electronics, instruments",43,43,616
+into California,Tennessee,36,"Machinery, electronics, instruments",96,96,597
+into California,Tennessee,37,Vehicles,78,78,671
+into California,Tennessee,38,"Machinery, electronics, instruments",,14.4,405
+into California,Tennessee,39,Furniture and other,25,25,263
+into California,Tennessee,40,Waste and scrap,,16.3,
+into California,Tennessee,99,Furniture and other,,3.5,4
+into California,Texas,01,Food and farm,844,844,214
+into California,Texas,08,"Wood, paper and print",,5.8,
+into California,Texas,09,Food and farm,,1.2,
+into California,Texas,10,Minerals and ores,,17.1,
+into California,Texas,14,Minerals and ores,64,64,7
+into California,Texas,20,Food and farm,1194,1194,2141
+into California,Texas,22,Textiles and leather,,14.4,111
+into California,Texas,23,Textiles and leather,24,24,550
+into California,Texas,24,"Wood, paper and print",279,279,125
+into California,Texas,25,Furniture and other,48,48,168
+into California,Texas,26,"Wood, paper and print",352,352,350
+into California,Texas,27,"Wood, paper and print",,0.4,
+into California,Texas,28,"Chemicals, plastics and rubber",2297,2297,1884
+into California,Texas,29,Petroleum and coal products,,488.7,151
+into California,Texas,30,"Chemicals, plastics and rubber",165,165,515
+into California,Texas,31,Textiles and leather,3,3,87
+into California,Texas,32,"Glass, cement and stone goods",274,274,243
+into California,Texas,33,Metals,435,435,424
+into California,Texas,34,Metals,160,160,
+into California,Texas,35,"Machinery, electronics, instruments",89,89,2470
+into California,Texas,36,"Machinery, electronics, instruments",54,54,3179
+into California,Texas,37,Vehicles,35,35,714
+into California,Texas,38,"Machinery, electronics, instruments",18,18,398
+into California,Texas,39,Furniture and other,37,37,407
+into California,Texas,40,Waste and scrap,7,7,3
+into California,Texas,41,Furniture and other,1,1,11
+into California,Texas,99,Furniture and other,,8.4,
+into California,Vermont,20,Food and farm,7,7,15
+into California,Vermont,24,"Wood, paper and print",,18.7,9
+into California,Vermont,26,"Wood, paper and print",9,9,23
+into California,Vermont,27,"Wood, paper and print",,0.6,
+into California,Vermont,28,"Chemicals, plastics and rubber",1,1,4
+into California,Vermont,30,"Chemicals, plastics and rubber",,0.4,3
+into California,Vermont,32,"Glass, cement and stone goods",,0.6,
+into California,Vermont,34,Metals,,1.1,18
+into California,Vermont,35,"Machinery, electronics, instruments",1,1,34
+into California,Vermont,37,Vehicles,,0.6,
+into California,Vermont,39,Furniture and other,1,1,27
+into California,Virginia,01,Food and farm,4,4,5
+into California,Virginia,09,Food and farm,,1.1,
+into California,Virginia,14,Minerals and ores,,72.1,
+into California,Virginia,20,Food and farm,48,48,90
+into California,Virginia,21,Food and farm,,0.1,
+into California,Virginia,22,Textiles and leather,38,38,259
+into California,Virginia,23,Textiles and leather,7,7,115
+into California,Virginia,24,"Wood, paper and print",14,14,15
+into California,Virginia,25,Furniture and other,27,27,76
+into California,Virginia,26,"Wood, paper and print",23,23,29
+into California,Virginia,27,"Wood, paper and print",,0.8,
+into California,Virginia,28,"Chemicals, plastics and rubber",42,42,228
+into California,Virginia,29,Petroleum and coal products,,29.7,
+into California,Virginia,30,"Chemicals, plastics and rubber",43,43,161
+into California,Virginia,32,"Glass, cement and stone goods",6,6,27
+into California,Virginia,33,Metals,5,5,20
+into California,Virginia,34,Metals,,15.2,119
+into California,Virginia,35,"Machinery, electronics, instruments",16,16,451
+into California,Virginia,36,"Machinery, electronics, instruments",,13.0,
+into California,Virginia,37,Vehicles,14,14,
+into California,Virginia,38,"Machinery, electronics, instruments",3,3,70
+into California,Virginia,39,Furniture and other,,7.5,
+into California,Virginia,40,Waste and scrap,,13.5,
+into California,Virginia,99,Furniture and other,,2.0,
+into California,Washington,01,Food and farm,362,362,162
+into California,Washington,08,"Wood, paper and print",,177.9,
+into California,Washington,09,Food and farm,9,9,42
+into California,Washington,14,Minerals and ores,,2966.7,7
+into California,Washington,20,Food and farm,1217,1217,1674
+into California,Washington,22,Textiles and leather,23,23,
+into California,Washington,23,Textiles and leather,18,18,488
+into California,Washington,24,"Wood, paper and print",824,824,389
+into California,Washington,25,Furniture and other,,105.1,
+into California,Washington,26,"Wood, paper and print",1744,1744,1008
+into California,Washington,27,"Wood, paper and print",,4.5,
+into California,Washington,28,"Chemicals, plastics and rubber",,1874.2,273
+into California,Washington,29,Petroleum and coal products,,1361.5,
+into California,Washington,30,"Chemicals, plastics and rubber",59,59,170
+into California,Washington,32,"Glass, cement and stone goods",81,81,55
+into California,Washington,33,Metals,312,312,349
+into California,Washington,34,Metals,52,52,302
+into California,Washington,35,"Machinery, electronics, instruments",,259.6,947
+into California,Washington,36,"Machinery, electronics, instruments",9,9,530
+into California,Washington,37,Vehicles,39,39,1552
+into California,Washington,38,"Machinery, electronics, instruments",2,2,179
+into California,Washington,39,Furniture and other,21,21,781
+into California,Washington,40,Waste and scrap,8,8,2
+into California,Washington,41,Furniture and other,,9.6,
+into California,Washington,48,Furniture and other,,3.6,
+into California,Washington,99,Furniture and other,,84.2,
+into California,West Virginia,08,"Wood, paper and print",,0.1,
+into California,West Virginia,11,Coal,,114.8,
+into California,West Virginia,22,Textiles and leather,1,1,
+into California,West Virginia,24,"Wood, paper and print",19,19,11
+into California,West Virginia,27,"Wood, paper and print",,0.1,
+into California,West Virginia,28,"Chemicals, plastics and rubber",100,100,
+into California,West Virginia,29,Petroleum and coal products,,4.5,
+into California,West Virginia,30,"Chemicals, plastics and rubber",1,1,4
+into California,West Virginia,32,"Glass, cement and stone goods",16,16,35
+into California,West Virginia,33,Metals,,3.7,134
+into California,West Virginia,34,Metals,3,3,15
+into California,West Virginia,35,"Machinery, electronics, instruments",,0.4,
+into California,West Virginia,36,"Machinery, electronics, instruments",,0.4,
+into California,West Virginia,37,Vehicles,3,3,
+into California,West Virginia,38,"Machinery, electronics, instruments",,0.1,
+into California,Wisconsin,01,Food and farm,,60.9,
+into California,Wisconsin,14,Minerals and ores,,19.0,
+into California,Wisconsin,19,Furniture and other,2,2,
+into California,Wisconsin,20,Food and farm,653,653,1049
+into California,Wisconsin,22,Textiles and leather,,2.8,38
+into California,Wisconsin,23,Textiles and leather,6,6,267
+into California,Wisconsin,24,"Wood, paper and print",116,116,67
+into California,Wisconsin,25,Furniture and other,12,12,54
+into California,Wisconsin,26,"Wood, paper and print",267,267,359
+into California,Wisconsin,27,"Wood, paper and print",,0.2,
+into California,Wisconsin,28,"Chemicals, plastics and rubber",99,99,
+into California,Wisconsin,29,Petroleum and coal products,3,3,5
+into California,Wisconsin,30,"Chemicals, plastics and rubber",63,63,330
+into California,Wisconsin,31,Textiles and leather,15,15,203
+into California,Wisconsin,32,"Glass, cement and stone goods",28,28,
+into California,Wisconsin,33,Metals,6,6,66
+into California,Wisconsin,34,Metals,29,29,206
+into California,Wisconsin,35,"Machinery, electronics, instruments",84,84,757
+into California,Wisconsin,36,"Machinery, electronics, instruments",44,44,548
+into California,Wisconsin,37,Vehicles,99,99,424
+into California,Wisconsin,38,"Machinery, electronics, instruments",,2.7,186
+into California,Wisconsin,39,Furniture and other,18,18,236
+into California,Wisconsin,41,Furniture and other,,0.5,
+out of California,All other states,01,Food and farm,3677,3677,
+out of California,All other states,08,"Wood, paper and print",,0,
+out of California,All other states,09,Food and farm,,19,
+out of California,All other states,10,Minerals and ores,29,29,
+out of California,All other states,11,Coal,,0,
+out of California,All other states,13,Petroleum and coal products,,0,
+out of California,All other states,14,Minerals and ores,1157,1157,
+out of California,All other states,19,Furniture and other,47,47,
+out of California,All other states,20,Food and farm,16597,16597,
+out of California,All other states,21,Food and farm,5,5,
+out of California,All other states,22,Textiles and leather,352,352,
+out of California,All other states,23,Textiles and leather,763,763,
+out of California,All other states,24,"Wood, paper and print",4405,4405,
+out of California,All other states,25,Furniture and other,617,617,
+out of California,All other states,26,"Wood, paper and print",2384,2384,
+out of California,All other states,27,"Wood, paper and print",,1487,
+out of California,All other states,28,"Chemicals, plastics and rubber",3488,3488,
+out of California,All other states,29,Petroleum and coal products,9957,9957,
+out of California,All other states,30,"Chemicals, plastics and rubber",1367,1367,
+out of California,All other states,31,Textiles and leather,187,187,
+out of California,All other states,32,"Glass, cement and stone goods",3442,3442,
+out of California,All other states,33,Metals,2219,2219,
+out of California,All other states,34,Metals,1653,1653,
+out of California,All other states,35,"Machinery, electronics, instruments",963,963,
+out of California,All other states,36,"Machinery, electronics, instruments",1146,1146,
+out of California,All other states,37,Vehicles,2077,2077,
+out of California,All other states,38,"Machinery, electronics, instruments",328,328,
+out of California,All other states,39,Furniture and other,892,892,
+out of California,All other states,40,Waste and scrap,2284,2284,
+out of California,All other states,41,Furniture and other,529,529,
+out of California,All other states,42,Furniture and other,,0,
+out of California,All other states,48,Furniture and other,55,55,
+out of California,All other states,99,Furniture and other,199,199,
