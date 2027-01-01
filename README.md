@@ -25,6 +25,7 @@ The estimates are the same as in version 2.5.0. The page shows more of them:
 
 - each land type's Footprint and biocapacity are on the same chart, for 1961 to 2026. Only cropland biocapacity is calculated from records of each year. Forest, fishing grounds and grazing land are counted as supplying the same amount every year, so their lines per person fall because the population grew
 - the US comparison in each decade also covers biocapacity by land type. The US figures by land type end in 2023
+- the text of every tab is edited so that notes, tables and chart descriptions are complete sentences. No figures changed
 
 ## What changed in version 2.5.0
 
