@@ -2,9 +2,11 @@
 
 **Live dashboard:** https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
-A dashboard of California's Ecological Footprint in six tabs:
+**Principal Investigator:** [Dr. Garry Sotnik](https://www.linkedin.com/in/garry-sotnik/)
 
-- **1997**, **2002**, **2008** and **2022**: one tab for each year calculated in full
+A dashboard of California's Ecological Footprint in nine tabs:
+
+- **1960s**, **1970s**, **1980s**, **1990s**, **2000s**, **2010s** and **2020s**: one tab for each decade, with every year's figures and how each was made. The 1960s start in 1961 and the 2020s run to 2026. The years calculated in full are covered in detail in their decade: 1997, 2002, 2008 and 2022
 - **1961–2026**: every year, with the four calculated years compared
 - **California vs US**: California against the United States average, 2022
 
@@ -15,6 +17,16 @@ A dashboard of California's Ecological Footprint in six tabs:
 | Separate estimate, from other data | 7.10 | 7.69 | 6.97 | 5.73 |
 
 The Footprint per person fell 18% from 1997 to 2022. It shows no clear change since, at 5.9 a year through 2026. A rough reconstruction of earlier years suggests a peak of about 8.7 (7.7 to 9.7) in the late 1970s, as a five-year average. In 2022, California was 20% below the US average of 7.49.
+
+## What changed in version 2.3.0
+
+The estimates are the same as in version 2.2.0. The page changes:
+
+- tabs are organized by decade instead of by calculated year. Links to the old year tabs, such as `#y2008`, open the matching decade
+- each decade has a yearly chart, averages by land type compared with the decade before, a table of every year, and notes on its data
+- the 2010s show what made up carbon in 2012, 2017 and 2019, from `data/carbon_components.csv`
+- Dr. Garry Sotnik is named as Principal Investigator
+- lines, margins, text colors and tables are consistent, on computers and phones
 
 ## What changed in version 2.2.0
 
@@ -95,9 +107,9 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.2.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.3.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
-To cite one year, or the comparison with the United States, use the citation at the foot of that tab.
+To cite one decade, or the comparison with the United States, use the citation at the foot of that tab.
 
 Please also cite the original study and its method:
 
