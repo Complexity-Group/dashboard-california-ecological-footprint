@@ -29,6 +29,10 @@ The year 1993 is now calculated, and the years around it start from that calcula
 - 1994 to 1996 are no longer part of the rough reconstruction. They use each year's own emissions and customs records, with trade with other states filled in between 1993 and 1997
 - the 1977 Commodity Transportation Survey was read from page images and used as a check. It covers only shipments from factories and gives a net inflow of goods from other states of about 0.8 per person, which is in line with the estimate. An earlier note here that it might lower the 1970s was based on weight alone and is withdrawn
 
+## What changed in version 2.10.1
+
+The estimates are the same. The lines for the US averages are thinner than the lines for California in every chart.
+
 ## What changed in version 2.10.0
 
 The estimates are the same. In the trend charts and the yearly chart of each decade, California and the US both have solid lines, told apart by color and labels. A broken line now always marks a different kind of figure: the Footprint with the ocean's share of CO2 held at its 1997 level, or a land type held at its 2022 level. The six land type charts also show the US average Footprint and biocapacity, which end in 2023. Their download has new columns at the end, for California's biocapacity and the US averages by land type.
