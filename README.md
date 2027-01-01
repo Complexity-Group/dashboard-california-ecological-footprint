@@ -21,7 +21,7 @@ The Footprint per person fell 18% from 1997 to 2022. It shows no clear change si
 
 ## What changed in version 2.6.1
 
-The estimates are the same. The page now says "California" wherever a figure could be taken for the US one, and the download of the 2022 comparison has a region column.
+The estimates are the same. The page now says "California" wherever a figure could be taken for the US one, and the download of the 2022 comparison has a region column. The headline of the 1961–2026 tab covers the whole period, and the fall from 1997 to 2022 is in the text below it.
 
 ## What changed in version 2.6.0
 
