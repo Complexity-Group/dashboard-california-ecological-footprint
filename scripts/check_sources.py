@@ -73,6 +73,10 @@ def main():
     bad += report("US accounts", pairs, 0.005)
     ow = {int(r["year"]): r for r in table("owid_co2.csv") if r["country"] == "United States"}
     bad += report("US CO2 per person, 1990 on", [(y, r[4], float(ow[y]["consumption_co2_per_capita"])) for y, r in rows.items() if y >= 1990], 0.005)
+    s = book("California_Biocapacity_1961-2026.xlsx")["Harvests"]
+    crops = {c.value: c.column for c in s[4][1:] if c.value}
+    got = {(r["crop"], int(r["year"])): float(r["tonnes"]) for r in table("california_crop_production.csv")}
+    bad += report("Harvests", [((n, y), s.cell(y - 1961 + 6, c).value, got[n, y]) for n, c in crops.items() for y in range(1961, 2027)], 0.0)
     return bad
 
 
