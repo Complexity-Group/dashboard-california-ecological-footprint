@@ -21,7 +21,7 @@ The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.7 to 9
 
 ## What changed in version 2.8.0
 
-The estimates are the same. The trend chart and the yearly chart in each decade also show US biocapacity per person, and their descriptions name the US averages. The downloads of every year and of each decade have two new columns at the end, for the US average Footprint and biocapacity.
+The estimates are the same. The trend chart and the yearly chart in each decade also show US biocapacity per person, and their descriptions name the US averages. The downloads of every year and of each decade have two new columns at the end, for the US average Footprint and biocapacity. Text now uses the full width of its box on every tab.
 
 ## What changed in version 2.7.0
 
