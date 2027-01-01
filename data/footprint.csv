@@ -1,18 +1,18 @@
 year,unit,land_type,footprint,separate_estimate,biocapacity
-1997,gha per person,Carbon,4.8409,5.1309,0.0
-1997,gha per person,Cropland,0.9404,0.7575,0.4613
-1997,gha per person,Forest products,1.1475,0.7833,0.3202
-1997,gha per person,Built-up land,0.1396,0.1566,0.1396
-1997,gha per person,Fishing grounds,0.0997,0.1099,0.205
-1997,gha per person,Grazing land,0.1952,0.1684,0.0872
-1997,gha per person,Total,7.3633,7.1066,1.2133
-1997,million gha,Carbon,155.963,165.306,0.0
-1997,million gha,Cropland,30.298,24.405,14.862
-1997,million gha,Forest products,36.97,25.236,10.316
-1997,million gha,Built-up land,4.498,5.045,4.498
-1997,million gha,Fishing grounds,3.212,3.541,6.605
-1997,million gha,Grazing land,6.289,5.425,2.809
-1997,million gha,Total,237.229,228.958,39.09
+1997,gha per person,Carbon,4.8019,5.1309,0.0
+1997,gha per person,Cropland,0.9404,0.7575,0.4575
+1997,gha per person,Forest products,1.1475,0.7833,0.3176
+1997,gha per person,Built-up land,0.1384,0.1553,0.1384
+1997,gha per person,Fishing grounds,0.0997,0.109,0.2033
+1997,gha per person,Grazing land,0.1952,0.1684,0.0865
+1997,gha per person,Total,7.3231,7.1044,1.2033
+1997,million gha,Carbon,155.993,166.682,0.0
+1997,million gha,Cropland,30.55,24.609,14.863
+1997,million gha,Forest products,37.278,25.447,10.316
+1997,million gha,Built-up land,4.496,5.045,4.496
+1997,million gha,Fishing grounds,3.239,3.541,6.604
+1997,million gha,Grazing land,6.34,5.47,2.811
+1997,million gha,Total,237.897,230.793,39.091
 2002,gha per person,Carbon,5.5168,5.3111,0.0
 2002,gha per person,Cropland,0.9056,1.0523,0.4215
 2002,gha per person,Forest products,1.158,0.906,0.2962

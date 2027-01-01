@@ -38,6 +38,14 @@ def main():
                   sum(faf.get((y, f, s.cell(r, 2).value), 0) for y in years) / len(years))
                  for r in range(46, 89) for i, f in enumerate(flows)]
         bad += report(f"Freight, {year} workbook", pairs, 0.0, rounding=0.0501)
+    w = book("California_Footprint_2003-2021.xlsx")
+    s = w["Freight"]
+    heads = {s.cell(4, c).value: c for c in range(5, s.max_column + 1)}
+    pairs = [((h, s.cell(r, 2).value), s.cell(r, c).value or 0, faf.get((int(h[-4:]), h[:-6], s.cell(r, 2).value), 0))
+             for h, c in heads.items() for r in range(5, 48)]
+    bad += report("Freight, 2003 to 2021 workbook", pairs, 0.0, rounding=0.0101)
+    people = {int(r["year"]): float(r["population"]) for r in table("california_population.csv")}
+    bad += report("Population, 2003 to 2021 workbook", [(r[0], r[1], people[r[0]]) for r in w["Inputs"].iter_rows(min_row=5, values_only=True)], 0.0)
     w = book("California_Footprint_1961-2002_estimate.xlsx")
     o = {int(r["year"]): r for r in table("ocean_uptake.csv")}
     pairs = [((r[0], "ocean"), r[k], float(o[r[0]][c])) for r in w["Ocean uptake"].iter_rows(min_row=5, values_only=True)
@@ -47,7 +55,16 @@ def main():
     pop = {int(r["year"]): float(r["population"]) for r in table("california_population.csv")}
     bad += report("Population", [(y, r[1], pop[y]) for y, r in rows.items()], 0.0001)
     eia = {int(r["year"]): r for r in table("eia_california.csv")}
-    bad += report("State CO2, 1970 on", [(y, r[2], float(eia[y]["state_co2_mt"])) for y, r in rows.items() if y >= 1970], 0.001)
+    bad += report("State CO2", [(y, r[2], float(eia[y]["state_co2_mt"])) for y, r in rows.items()], 0.001)
+    trade = {int(r["year"]): r for r in table("california_customs_trade.csv")}
+    cols = ("imports_california_districts_usd_bn", "exports_california_districts_usd_bn", "imports_wider_region_usd_bn", "exports_wider_region_usd_bn")
+    pairs = [((r[0], c), r[1 + i] or 0, float(trade[r[0]][c] or 0))
+             for r in w["Foreign trade"].iter_rows(min_row=4, values_only=True) if isinstance(r[0], int) for i, c in enumerate(cols)]
+    bad += report("Customs values", pairs, 0.0)
+    power = {int(r["year"]): r for r in table("california_electricity_imports.csv")}
+    pairs = [((r[0], c), r[1 + i], float(power[r[0]][c])) for r in w["Imported electricity"].iter_rows(min_row=4, values_only=True)
+             if isinstance(r[0], int) for i, c in enumerate(("direct_coal_imports_gwh", "other_imports_gwh"))]
+    bad += report("Imported electricity, 1985 to 1990", pairs, 0.0)
     us = {int(r["year"]): r for r in table("us_accounts_2026.csv")}
     lands = ("crop", "grazing", "forest", "fishing", "built")
     pairs = [((y, l), r[5 + i], float(us[y][f"efc_{l}_gha"]) / float(us[y]["pop_1000_persons"]) / 1000)

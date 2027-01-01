@@ -1,7 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-only
 """Write the Footprint by land type for every year, from the workbooks.
 
-Run from the repository root after the workbooks or data/footprint.csv change:
+Run from the repository root after the workbooks or data/footprint.csv change,
+and after build_years.py:
     python scripts/build_land_types.py
 
 Writes data/land_types_by_year.csv and the LY line in index.html, which the
@@ -33,6 +34,13 @@ for r in range(5, ws.max_row + 1):
         v = {l: ws.cell(r, col[l]).value for l in LAND[1:]}
         v["Carbon"] = ws.cell(r, col["Footprint per person, midpoint"]).value - sum(v.values())
         years[ws.cell(r, 1).value] = v
+
+# 2003 to 2021, without 2008
+ws = sheet("California_Footprint_2003-2021", "Estimates")
+col = {ws.cell(4, c).value: c for c in range(1, ws.max_column + 1)}
+for r in range(5, ws.max_row + 1):
+    if isinstance(ws.cell(r, 1).value, int):
+        years[ws.cell(r, 1).value] = {l: ws.cell(r, col[l]).value for l in LAND}
 
 # 2023 to 2026
 ws = sheet("California_Footprint_2022-2026", "Results")
