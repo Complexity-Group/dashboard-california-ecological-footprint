@@ -5,11 +5,11 @@ title: "California's Ecological Footprint, 1961 to 2026"
 abstract: >-
   Dashboard and data on California's Ecological Footprint and biocapacity for
   every year from 1961 to 2026. The Footprint is calculated in full for 1997,
-  2002, 2008 and 2022, calculated mostly from data for the year for nine more
-  years, estimated for the others to 2021, and projected for 2025 and 2026.
+  2002, 2008 and 2022, calculated mostly from data for the year for 1993 and
+  nine more years, estimated for the others to 2021, and projected for 2025 and 2026.
   Includes a yearly comparison with the United States average, 1961 to 2025.
   Complexity Group's estimates.
-version: 2.11.0
+version: 2.12.0
 license: GPL-3.0-only
 url: "https://www.complexitygroup.org/dashboard-california-ecological-footprint/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"
@@ -118,3 +118,18 @@ references:
     authors:
       - {family-names: Friedlingstein, given-names: Pierre}
     url: "https://openclimatedata.net/emissions/global-carbon-budget/2025/global-budget/historical-budget"
+  - type: data
+    title: "California county agricultural commissioners’ reports, 1980 to 2020"
+    authors:
+      - name: "USDA National Agricultural Statistics Service"
+    url: "https://www.nass.usda.gov/Statistics_by_State/California/Publications/AgComm/index.php"
+  - type: data
+    title: "Census of Agriculture 1992 and 1997, California"
+    authors:
+      - name: "US Census Bureau"
+    url: "https://www.nass.usda.gov/AgCensus/"
+  - type: data
+    title: "National Resources Inventory, 2017 summary report"
+    authors:
+      - name: "USDA Natural Resources Conservation Service"
+    url: "https://www.nrcs.usda.gov/sites/default/files/2022-10/2017NRISummary_Final.pdf"

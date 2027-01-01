@@ -19,6 +19,25 @@ Every tab compares California with the United States average, 1961 to 2025.
 
 The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.7 to 9.7) as a five-year average, and has fallen by nearly a third since. The peak rests on a rough reconstruction of the years before 1993. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
 
+## What changed in version 2.12.0
+
+Biocapacity for 1993 is checked against records from that time, and every year is calculated again with what they show. The Footprint is the same.
+
+| Biocapacity, global hectares per person | 1961 | 1993 | 1997 | 2002 | 2008 | 2022 | 2026 |
+|---|---|---|---|---|---|---|---|
+| Now | 2.29 | 1.41 | 1.41 | 1.30 | 1.24 | 1.12 | 1.15 |
+| Before | 2.25 | 1.39 | 1.40 | 1.29 | 1.23 | 1.12 | 1.15 |
+
+The range for 1993 is 1.35 to 1.56.
+
+- **crops without a state figure in 1993** now come from the county agricultural commissioners' reports: safflower, sunflower, sorghum, squash and pumpkins. Farm census and state records set their level. Safflower was the largest gap. It was estimated at 134,000 tonnes for 1993 and is now 220,000. The farm census of 1992 supports the county reports: 151,000 tonnes against 144,000, where the old method gave 102,000
+- **prunes** are counted at fresh weight in every year. They are recorded dried, but the world yield they are compared with is for fresh plums
+- **grazing land** is the pasture and range that is not federal, from the National Resources Inventory, a US land survey taken every five years from 1982 to 2017. It is 21.7 million acres in 1993, 22.7 million in 1982 and 20.5 million in 2017. Before, a round figure of 20 million acres without a year was used for all years. The county reports give 21.9 million for 1993
+- **forest** is unchanged, because it follows the national accounts and holds growth the same in every year. The state inventory of 1991 to 1994 found about 1,300 million cubic feet a year, against the 1,086 used. It is now in the measured series, so biocapacity with measured growth is 1.50 in 1993
+- **inland water and built-up land** are unchanged. The land survey gives 1.8 million acres of inland water for 1992, 2% less than the figure used. It would raise built-up land in 1993 by less than 0.01
+- on the page, the 1990s tab shows 1993 beside 1997 for the total, land types and biocapacity, as it did for carbon. Notes, sources and table texts describe the new data
+- not found: a productivity for California's ocean, grazing land or cities in 1993, and harvests of some minor vegetables
+
 ## What changed in version 2.11.0
 
 The year 1993 is now calculated, and the years around it start from that calculation. The figures from 1997 on are the same.
@@ -181,9 +200,9 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 - **The fall since 1997 is firm in direction, but 18% is probably the high end.** Recorded emissions and imported electricity account for 1.27 of the 1.32 fall. With the missing services, the fall could be 16% to 17%, or 7% to 14% if they have grown since 1997.
 - US averages for government and investment are 48% of the 2008 forest products figure and 12% of cropland, the starting values for every year.
 - 2025 is partly projected and 2026 is a projection.
-- **Biocapacity could be lower in recent years.** Like the national accounts, it holds forest growth the same in every year. Forest inventories show that growth less natural deaths fell from about 1,087 million cubic feet a year in 2015 to 140 million in 2024. With measured growth, biocapacity would be 0.80 in 2022 and 0.67 in 2024.
+- **Biocapacity could be lower in recent years.** Like the national accounts, it holds forest growth the same in every year. Forest inventories show that growth less natural deaths fell from about 1,087 million cubic feet a year in 2015 to 140 million in 2024. With measured growth, biocapacity would be 0.81 in 2022 and 0.67 in 2024.
 - Cropland biocapacity before 1980 rests for about 30% on California's share of US harvests, set from years with both figures. 2026 is partly a projection.
-- Not verified: how productive California's ocean shelf is (the US value is used, as in the 2013 study), and how grazing land changed over time.
+- Not verified: how productive California's ocean shelf is (the US value is used, as in the 2013 study), and grazing land (the 2013 study's rate is used). The area of grazing land is not measured before 1982 or after 2017, so it is held at the nearest survey.
 - Forests are assumed to absorb 0.73 tonnes of carbon per hectare a year. The published range, 0.37 either way, would move the 2022 total anywhere from 4.7 to 9.9. It moves every year in the same direction.
 - The US averages are official results from the 2026 Edition of the national accounts. The California figures use a different method, so gaps by land type are approximate. The US accounts use each year's own ocean uptake; on that basis the 2022 gap would be 19%, not 20%.
 
@@ -193,7 +212,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.11.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.12.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one decade, use the citation at the foot of that tab.
 
