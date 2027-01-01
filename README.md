@@ -19,6 +19,10 @@ Every tab compares California with the United States average, 1961 to 2025.
 
 The Footprint per person fell 18% from 1997 to 2022. It shows no clear change since, at 5.9 a year through 2026. A rough reconstruction of earlier years suggests a peak of about 8.7 (7.7 to 9.7) in the late 1970s, as a five-year average. In 2022, California was 20% below the US average of 7.49.
 
+## What changed in version 2.6.1
+
+The estimates are the same. The page now says "California" wherever a figure could be taken for the US one, and the download of the 2022 comparison has a region column.
+
 ## What changed in version 2.6.0
 
 The estimates are the same as in version 2.5.0. The page shows more of them:
@@ -146,7 +150,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.6.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.6.1) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one decade, use the citation at the foot of that tab.
 
