@@ -4,8 +4,10 @@
 Run from the repository root after the workbooks change, before build_land_types.py:
     python scripts/build_years.py
 
-Writes data/footprint_by_year.csv and the S line in index.html, which the trend
-chart reads. Needs openpyxl.
+Writes data/footprint_by_year.csv, data/biocapacity_by_land_type.csv,
+data/us_biocapacity_by_land_type.csv, the biocapacity in data/footprint.csv, and the S
+and D lines in index.html, which the charts read. Biocapacity comes from
+workbook/California_Biocapacity_1961-2026.xlsx. Needs openpyxl.
 """
 import csv
 import json
@@ -35,13 +37,13 @@ for r in by_head(early["Estimates"]):
     y = r["Year"]
     if y not in CALCULATED:
         out[y] = ["Estimate", r["Footprint per person, midpoint"], r["Footprint per person, low case"],
-                  r["Footprint per person, high case"], None, r["Biocapacity per person"], people[y],
+                  r["Footprint per person, high case"], None, None, people[y],
                   r["Footprint, five-year average (1961 to 1996)"] if y < 1997 else None,
                   r["Footprint with the ocean rate held at its 1997 level"]]
 
 for r in by_head(book("California_Footprint_2003-2021")["Estimates"]):
     status = "Calculated, mostly published data" if r["Basis"] == "Freight data for the year" else "Estimate"
-    out[r["Year"]] = [status, r["Footprint per person"], r["Low"], r["High"], None, r["Biocapacity per person"],
+    out[r["Year"]] = [status, r["Footprint per person"], r["Low"], r["High"], None, None,
                       r["Population"], None, r["Footprint with the ocean rate held at its 1997 level"]]
 
 late = book("California_Footprint_2022-2026")["Results"]
@@ -69,10 +71,55 @@ for y in CALCULATED:
     s = book(f"SFA_California_{y}")["best_estimate"]
     total, carbon = s["B21"].value, s["B15"].value
     low, high = s["B37"].value, s["C37"].value
-    out[y] = ["Calculated", total, low, high, s["G21"].value, s["H21"].value, people[y], None,
+    out[y] = ["Calculated", total, low, high, s["G21"].value, None, people[y], None,
               total - carbon + carbon * factor[1997] / factor[y]]
 
 assert sorted(out) == list(range(1961, 2027)), "a year is missing"
+
+# Biocapacity by land type
+LAND = {"Cropland": "cropland", "Forest": "forest_products", "Built-up land": "built_up_land",
+        "Fishing grounds": "fishing_grounds", "Grazing land": "grazing_land"}
+SAME = "Same supply every year"
+bio = {r["Year"]: r for r in by_head(book("California_Biocapacity_1961-2026")["Results"])}
+assert sorted(bio) == sorted(out), "biocapacity and Footprint cover different years"
+for y, v in out.items():
+    assert abs(bio[y]["Population"] - v[6]) < 1, f"population differs in {y}"
+    v[5] = bio[y]["Total, gha per person"]
+
+
+def write(name, head, rows):
+    with open(f"data/{name}.csv", "w", newline="") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(head)
+        w.writerows(rows)
+
+
+write("biocapacity_by_land_type",
+      ["year", "status"] + [f"{k}_gha_per_person" for k in LAND.values()] + ["total_gha_per_person", "low", "high"]
+      + [f"{k}_status" for k in LAND.values()] + ["total_with_measured_forest_growth_gha_per_person", "biocapacity_million_gha"],
+      [[y, r["Basis"]] + [round(r[f"{k}, gha per person"], 4) for k in [*LAND, "Total", "Low", "High"]]
+       + [r["Basis"], SAME, {"Calculated": "Calculated"}.get(out[y][0], "Estimate" if y < 2022 else "Held at 2022"), SAME, SAME]
+       + [round(r["Total with measured forest growth, gha per person"], 4), round(r["Total, million gha"], 3)]
+       for y, r in sorted(bio.items())])
+
+with open("source-files/extracts/us_accounts_2026.csv", newline="") as fh:
+    us = list(csv.DictReader(fh))
+short = {"Cropland": "crop", "Forest": "forest", "Built-up land": "built", "Fishing grounds": "fishing", "Grazing land": "grazing"}
+write("us_biocapacity_by_land_type",
+      ["year", "status"] + [f"{k}_gha_per_person" for k in LAND.values()] + ["total_gha_per_person"],
+      [[r["year"], "Published" if r["biocap_crop_gha"] else "Published early estimate, total only"]
+       + [round(float(r[f"biocap_{k}_gha"]) / float(r["pop_1000_persons"]) / 1000, 4) if r[f"biocap_{k}_gha"] else ""
+          for k in [*short.values(), "total"]] for r in us])
+
+with open("data/footprint.csv", newline="") as fh:
+    table = list(csv.reader(fh))
+for r in table[1:]:
+    if r[0].isdigit() and r[2] != "Carbon":
+        b, name = bio[int(r[0])], "Forest" if r[2] == "Forest products" else r[2]
+        r[5] = round(b[f"{name}, gha per person"], 4) if r[1] == "gha per person" else round(
+            b["Built-up land with hydropower, million gha" if name == "Built-up land" else f"{name}, million gha"], 3)
+with open("data/footprint.csv", "w", newline="") as fh:
+    csv.writer(fh, lineterminator="\n").writerows(table)
 
 
 def num(v, d=4):
@@ -90,6 +137,13 @@ with open("index.html", encoding="utf-8", newline="") as fh:
     page = fh.read()
 page, n = re.subn(r"(?m)^const S=.*$", lambda _: "const S=" + json.dumps(S, separators=(",", ":")) + ";", page)
 assert n == 1, "S line not found in index.html"
+m = re.search(r"(?m)^const D=(.*);", page)
+D = json.loads(m.group(1))
+for y, d in D.items():
+    for name, v in d["land"].items():
+        if name != "Carbon":
+            v[2] = round(bio[int(y)][f"{'Forest' if name == 'Forest products' else name}, gha per person"], 4)
+page = page[:m.start(1)] + json.dumps(D, separators=(",", ":")) + page[m.end(1):]
 with open("index.html", "w", encoding="utf-8", newline="") as fh:
     fh.write(page)
 print(f"{len(S)} years written")

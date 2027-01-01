@@ -27,6 +27,9 @@ The files below are too large to keep here, or hold far more than the workbooks 
 | `california_electricity_imports.csv` | [California Electrical Energy Generation, 1985 to 2018](https://www.energy.ca.gov/media/11877) | California Energy Commission |
 | `epa_state_model_california.csv` | CO2 from California's consumption, per person, worked out from the state input-output models, versions 1.1 and 1.3. Used only to compare. [Model page](https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models). | US Environmental Protection Agency |
 | `epa_state_model_breakdown.csv` | The same models split into parts, beside the dashboard's figures, tonnes of CO2 per person. Goods, services and electricity carry the emissions of their whole supply chain. | US Environmental Protection Agency; dashboard figures by Complexity Group |
+| `california_crop_production.csv` | California's harvest of each crop, tonnes, with the basis of each figure. From [Quick Stats](https://www.nass.usda.gov/datasets), California annual statistical reviews for 1993, 2002 and 2008, [Fruit and Tree Nut Data](https://www.ers.usda.gov/data-products/fruit-and-tree-nut-data), *Agricultural Statistics* 1963 and 1974, and [FAOSTAT](https://bulks-faostat.fao.org/production/) for US harvests | USDA National Agricultural Statistics Service, USDA Economic Research Service, and FAO (CC BY 4.0) |
+| `california_forest_inventory.csv` | Forest area and growth, worked out from the [FIA DataMart](https://apps.fs.usda.gov/fia/datamart/) | USDA Forest Service |
+| `california_shelf.csv` | Area of the ocean shelf by depth, measured from the [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) | Mapzen and its data providers |
 | `IMPMANCA.csv`, `B187RA3A086NBEA.csv`, `B255RG3A086NBEA.csv`, `B253RG3A086NBEA.csv` | FRED series for manufactured imports into California, US real imports without petroleum, and US price indexes for imports and exports of goods, whole files | US Census Bureau, US Bureau of Economic Analysis |
 
 ### How to cut them again
@@ -39,6 +42,7 @@ The files below are too large to keep here, or hold far more than the workbooks 
    - `energy_commission.xlsx`, the Energy Commission workbook
    - `Complete_SEDS.csv`, `use_all_phy.csv`, `EMISSCO2TOTVTTTOCAA.csv`, `CAPOP.csv` and `owid-co2-data.csv`, as published
 2. Run `python scripts/extract_sources.py FOLDER`.
+   For harvests, forest and shelf, run `scripts/extract_crops.py` and `scripts/extract_land.py`. Each lists the files it needs.
 3. Run `python scripts/check_sources.py` to compare the workbooks with the extracts.
 
 The freight tables are California's rows added up by good. Goods from other states are domestic shipments ending in California, goods from abroad are imports whose domestic leg ends there, and goods sent abroad are exports whose domestic leg starts there. The 2008 workbook uses 2007, and the 2022 workbook uses the average of 2017 and 2022.

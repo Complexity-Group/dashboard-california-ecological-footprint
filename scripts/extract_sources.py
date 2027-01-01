@@ -57,10 +57,10 @@ def ocean(src):
 
 
 def us_accounts(src):
-    """US Footprint by land type and biocapacity, 2026 Edition."""
+    """US Footprint and biocapacity by land type, 2026 Edition."""
     it = openpyxl.load_workbook(src / "nefba2026.xlsx", read_only=True)["national_data"].iter_rows(values_only=True)
     head = next(it)
-    cols = ["year", "pop_1000_persons"] + [h for h in head if h and (h.startswith("efc_") or h == "biocap_total_gha")]
+    cols = ["year", "pop_1000_persons"] + [h for h in head if h and (h.startswith("efc_") or h.startswith("biocap_") and h.endswith("_gha"))]
     ix = [head.index(c) for c in cols]
     write("us_accounts_2026.csv", cols, [[r[i] for i in ix] for r in it if r[1] == "USA"])
 
