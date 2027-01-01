@@ -26,6 +26,7 @@ The files below are too large to keep here, or hold far more than the workbooks 
 | `california_customs_trade.csv` | Imports and exports by customs district, billion dollars, copied from printed tables: [Statistical Abstract of the United States](https://www2.census.gov/library/publications/1997/compendia/statab/117ed/tables/), editions 1982 to 1998, and *Historical Statistics of the United States*, series U 264 to 273 | US Census Bureau |
 | `california_electricity_imports.csv` | [California Electrical Energy Generation, 1985 to 2018](https://www.energy.ca.gov/media/11877) | California Energy Commission |
 | `epa_state_model_california.csv` | CO2 from California's consumption, per person, worked out from the state input-output models, versions 1.1 and 1.3. Used only to compare. [Model page](https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models). | US Environmental Protection Agency |
+| `epa_state_model_breakdown.csv` | The same models split into parts, beside the dashboard's figures, tonnes of CO2 per person. Goods, services and electricity carry the emissions of their whole supply chain. | US Environmental Protection Agency; dashboard figures by Complexity Group |
 | `IMPMANCA.csv`, `B187RA3A086NBEA.csv`, `B255RG3A086NBEA.csv`, `B253RG3A086NBEA.csv` | FRED series for manufactured imports into California, US real imports without petroleum, and US price indexes for imports and exports of goods, whole files | US Census Bureau, US Bureau of Economic Analysis |
 
 ### How to cut them again
