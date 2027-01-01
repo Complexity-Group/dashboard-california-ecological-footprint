@@ -297,7 +297,7 @@ function trend(){const narrow=innerWidth<620,W=narrow?460:1000,H=narrow?400:440,
  s+=band(P);
  const B='var(--new)',I='var(--ink)';
  s+=path(P.filter(p=>p.b!==null),'b',B)+(pc?path(USY.map(r=>({y:r[0],u:r[7]})),'u','var(--third)','',1.5):'')+path(span(1961,1997),'v','var(--mute)','',1)+path(P,'o','var(--old)','2 4')+path(P,'m',I);
- s+=`<text x="${x(1963)}" y="${y(yr(1963).ml)+26}" style="font-size:${fs+2}px">California ${narrow?"":"Footprint, "}rough reconstruction to 1996</text><text x="${x(1963)}" y="${y(yr(1963).b)-12}" style="font-size:${fs+2}px">California biocapacity</text>`;
+ s+=`<text x="${x(1963)}" y="${y(yr(1963).ml)+26}" style="font-size:${fs+2}px">California${narrow?"":" Footprint"}, rough reconstruction to 1996</text><text x="${x(1963)}" y="${y(yr(1963).b)-12}" style="font-size:${fs+2}px">California biocapacity</text>`;
  P.filter(p=>p.y>1996&&p.s!=='Estimate').forEach(p=>{const t=p.y,o=t>2024;s+=`<circle cx="${x(t)}" cy="${y(p.v)}" r="${p.s==='Calculated'?(narrow?4:5.5):(narrow?2.5:3.5)}" fill="${o?'var(--page)':I}" stroke="${o?I:'var(--page)'}" stroke-width="1.5"/>`});
  [1997,2002,2008,2022].forEach(t=>s+=`<circle cx="${x(t)}" cy="${y(yr(t).b)}" r="${narrow?3.5:4.5}" fill="${B}" stroke="var(--page)" stroke-width="1.5"/>`);
  (narrow?[1977,2002,2022]:[1961,1977,1997,2002,2008,2022,2026]).forEach(t=>{const p=yr(t);s+=`<text class="v" x="${x(t)}" y="${y(p.m)-(t===1997?-34:t===1961?-20:t===1977?22:13)}" text-anchor="${t===1961?'start':'middle'}">${val(p.m)}</text>`});
