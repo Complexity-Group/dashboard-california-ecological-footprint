@@ -19,6 +19,13 @@ Every tab compares California with the United States average, 1961 to 2025.
 
 The Footprint per person fell 18% from 1997 to 2022. It shows no clear change since, at 5.9 a year through 2026. A rough reconstruction of earlier years suggests a peak of about 8.7 (7.7 to 9.7) in the late 1970s, as a five-year average. In 2022, California was 20% below the US average of 7.49.
 
+## What changed in version 2.6.0
+
+The estimates are the same as in version 2.5.0. The page shows more of them:
+
+- each land type's Footprint and biocapacity are on the same chart, for 1961 to 2026. Only cropland biocapacity is calculated from records of each year. Forest, fishing grounds and grazing land are counted as supplying the same amount every year, so their lines per person fall because the population grew
+- the US comparison in each decade also covers biocapacity by land type. The US figures by land type end in 2023
+
 ## What changed in version 2.5.0
 
 The Footprint is the same as before. Biocapacity is calculated again for every year, and now covers 2023 to 2026:
@@ -109,7 +116,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 | `data/co2_by_sector.csv` | California CO2 emissions by sector, 2002, 2008 and 2022, 2026 Edition |
 | `workbook/` | The Excel workbooks, with their sources and assumptions |
 | `source-files/` | Original input files and extracts, with their owners and terms, and a list of what is missing |
-| `scripts/` | Cut the extracts from the publishers' files, check the workbooks against them, and write the yearly totals and land types into `data/` and the page (`build_years.py`, then `build_land_types.py`), and the US averages (`build_us.py`) |
+| `scripts/` | Cut the extracts from the publishers' files, check the workbooks against them, and write the yearly totals and land types into `data/` and the page (`build_years.py`, then `build_land_types.py`), the US averages (`build_us.py`), and biocapacity by land type (`build_biocapacity_land.py`) |
 | `CITATION.cff` | Citation details. GitHub shows these under "Cite this repository". |
 | `LICENSE` | GNU General Public License v3.0 |
 
@@ -138,7 +145,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.5.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.6.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one decade, use the citation at the foot of that tab.
 
