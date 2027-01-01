@@ -78,7 +78,7 @@
  ],
  "downloads": {
   "years": ["California’s Ecological Footprint and biocapacity for every year, with the US averages", "carbon land sep bio pop us"],
-  "lt": ["California’s Ecological Footprint by land type for every year", "carbon land"],
+  "lt": ["Ecological Footprint and biocapacity by land type for every year, California and the US average", "carbon land bio us"],
   "us": ["Ecological Footprint and biocapacity of California and the United States, gha per person", "carbon land bio us"],
   "decade": ["California’s Ecological Footprint by land type and biocapacity, with the US averages", "carbon land bio pop us"],
   "calc": ["California’s Ecological Footprint and biocapacity by land type, per person and in total", "carbon land sep bio pop"],
