@@ -38,6 +38,12 @@ def main():
                   sum(faf.get((y, f, s.cell(r, 2).value), 0) for y in years) / len(years))
                  for r in range(46, 89) for i, f in enumerate(flows)]
         bad += report(f"Freight, {year} workbook", pairs, 0.0, rounding=0.0501)
+    epa = {(r["model_version"], int(r["year"])): r for r in table("epa_services_trade.csv")}
+    cols = ("bought_t_co2_per_person", "sold_t_co2_per_person")
+    pairs = [((r[0], r[1], c), r[2 + i], float(epa[r[0][:3], r[1]][c]))
+             for r in book("California_Services_Trade_1961-2026.xlsx")["Model results"].iter_rows(min_row=5, values_only=True)
+             if isinstance(r[0], str) and isinstance(r[1], int) for i, c in enumerate(cols)]
+    bad += report("Services, EPA models", pairs, 0.0, rounding=0.0101)
     w = book("California_Footprint_2003-2021.xlsx")
     s = w["Freight"]
     heads = {s.cell(4, c).value: c for c in range(5, s.max_column + 1)}
