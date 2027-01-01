@@ -1,0 +1,294 @@
+year,crop,item,quantity,unit,tonnes,source
+1964,"Almonds, with shell",shelled weight,83,million pounds,37648,Agricultural Statistics 1979
+1965,"Almonds, with shell",shelled weight,79.6,million pounds,36106,Agricultural Statistics 1979
+1966,"Almonds, with shell",shelled weight,95.4,million pounds,43273,Agricultural Statistics 1979
+1967,"Almonds, with shell",shelled weight,82.8,million pounds,37557,Agricultural Statistics 1979
+1968,"Almonds, with shell",shelled weight,80.4,million pounds,36469,Agricultural Statistics 1979
+1969,"Almonds, with shell",shelled weight,132,million pounds,59874,Agricultural Statistics 1979
+1970,"Almonds, with shell",shelled weight,149,million pounds,67585,Agricultural Statistics 1979
+1971,"Almonds, with shell",shelled weight,162,million pounds,73482,Agricultural Statistics 1979
+1972,"Almonds, with shell",shelled weight,151,million pounds,68492,Agricultural Statistics 1979
+1973,"Almonds, with shell",shelled weight,155,million pounds,70307,Agricultural Statistics 1979
+1974,"Almonds, with shell",shelled weight,230,million pounds,104326,Agricultural Statistics 1979
+1975,"Almonds, with shell",shelled weight,186,million pounds,84368,Agricultural Statistics 1979
+1976,"Almonds, with shell",shelled weight,284,million pounds,128820,Agricultural Statistics 1979
+1977,"Almonds, with shell",shelled weight,313,million pounds,141974,Agricultural Statistics 1979
+1978,"Almonds, with shell",shelled weight,181,million pounds,82100,Agricultural Statistics 1979
+1976,Apples,,480,million pounds,217724,Agricultural Statistics 1979
+1977,Apples,,480,million pounds,217724,Agricultural Statistics 1979
+1978,Apples,,500,million pounds,226796,Agricultural Statistics 1979
+1976,Apricots,,150000,short tons,136078,Agricultural Statistics 1979
+1977,Apricots,,143000,short tons,129727,Agricultural Statistics 1979
+1978,Apricots,,123000,short tons,111584,Agricultural Statistics 1979
+1964,Artichokes,,566,"1,000 hundredweight",25673,Agricultural Statistics 1979
+1965,Artichokes,,644,"1,000 hundredweight",29211,Agricultural Statistics 1979
+1966,Artichokes,,668,"1,000 hundredweight",30300,Agricultural Statistics 1979
+1967,Artichokes,,730,"1,000 hundredweight",33112,Agricultural Statistics 1979
+1968,Artichokes,,576,"1,000 hundredweight",26127,Agricultural Statistics 1979
+1969,Artichokes,,657,"1,000 hundredweight",29801,Agricultural Statistics 1979
+1970,Artichokes,,671,"1,000 hundredweight",30436,Agricultural Statistics 1979
+1971,Artichokes,,792,"1,000 hundredweight",35925,Agricultural Statistics 1979
+1972,Artichokes,,710,"1,000 hundredweight",32205,Agricultural Statistics 1979
+1973,Artichokes,,600,"1,000 hundredweight",27216,Agricultural Statistics 1979
+1974,Artichokes,,702,"1,000 hundredweight",31842,Agricultural Statistics 1979
+1975,Artichokes,,734,"1,000 hundredweight",33294,Agricultural Statistics 1979
+1976,Artichokes,,806,"1,000 hundredweight",36560,Agricultural Statistics 1979
+1977,Artichokes,,713,"1,000 hundredweight",32341,Agricultural Statistics 1979
+1978,Artichokes,,525,"1,000 hundredweight",23814,Agricultural Statistics 1979
+1976,Asparagus,,1254,"1,000 hundredweight",56880,Agricultural Statistics 1979
+1977,Asparagus,,1121,"1,000 hundredweight",50848,Agricultural Statistics 1979
+1978,Asparagus,,784,"1,000 hundredweight",35562,Agricultural Statistics 1979
+1964,Avocados,season starting in the year,24000,short tons,21772,Agricultural Statistics 1979
+1965,Avocados,season starting in the year,58000,short tons,52617,Agricultural Statistics 1979
+1966,Avocados,season starting in the year,74500,short tons,67585,Agricultural Statistics 1979
+1967,Avocados,season starting in the year,37400,short tons,33929,Agricultural Statistics 1979
+1968,Avocados,season starting in the year,61100,short tons,55429,Agricultural Statistics 1979
+1969,Avocados,season starting in the year,31700,short tons,28758,Agricultural Statistics 1979
+1970,Avocados,season starting in the year,67000,short tons,60781,Agricultural Statistics 1979
+1971,Avocados,season starting in the year,26100,short tons,23678,Agricultural Statistics 1979
+1972,Avocados,season starting in the year,70500,short tons,63957,Agricultural Statistics 1979
+1973,Avocados,season starting in the year,53400,short tons,48444,Agricultural Statistics 1979
+1974,Avocados,season starting in the year,105500,short tons,95708,Agricultural Statistics 1979
+1975,Avocados,season starting in the year,58400,short tons,52980,Agricultural Statistics 1979
+1976,Avocados,season starting in the year,120000,short tons,108862,Agricultural Statistics 1979
+1977,Avocados,season starting in the year,107000,short tons,97069,Agricultural Statistics 1979
+1978,Avocados,season starting in the year,129000,short tons,117027,Agricultural Statistics 1979
+1976,"Beans, green","snap beans, for processing",11300,short tons,10251,Agricultural Statistics 1979
+1977,"Beans, green","snap beans, for processing",15750,short tons,14288,Agricultural Statistics 1979
+1978,"Beans, green","snap beans, for processing",16050,short tons,14560,Agricultural Statistics 1979
+1976,"Beans, green","snap beans, fresh",318,"1,000 hundredweight",14424,Agricultural Statistics 1979
+1977,"Beans, green","snap beans, fresh",332,"1,000 hundredweight",15059,Agricultural Statistics 1979
+1978,"Beans, green","snap beans, fresh",305,"1,000 hundredweight",13835,Agricultural Statistics 1979
+1976,Cabbages and other brassicas,cabbage,1713,"1,000 hundredweight",77700,Agricultural Statistics 1979
+1977,Cabbages and other brassicas,cabbage,1838,"1,000 hundredweight",83370,Agricultural Statistics 1979
+1978,Cabbages and other brassicas,cabbage,1782,"1,000 hundredweight",80830,Agricultural Statistics 1979
+1976,Carrots and turnips,carrots,9287,"1,000 hundredweight",421251,Agricultural Statistics 1979
+1977,Carrots and turnips,carrots,9234,"1,000 hundredweight",418847,Agricultural Statistics 1979
+1978,Carrots and turnips,carrots,8600,"1,000 hundredweight",390089,Agricultural Statistics 1979
+1976,Cauliflowers and broccoli,broccoli,4135,"1,000 hundredweight",187560,Agricultural Statistics 1979
+1977,Cauliflowers and broccoli,broccoli,5487,"1,000 hundredweight",248886,Agricultural Statistics 1979
+1978,Cauliflowers and broccoli,broccoli,5499,"1,000 hundredweight",249430,Agricultural Statistics 1979
+1976,Cauliflowers and broccoli,cauliflower,2397,"1,000 hundredweight",108726,Agricultural Statistics 1979
+1977,Cauliflowers and broccoli,cauliflower,2944,"1,000 hundredweight",133538,Agricultural Statistics 1979
+1978,Cauliflowers and broccoli,cauliflower,3281,"1,000 hundredweight",148824,Agricultural Statistics 1979
+1976,Cherries,sweet,51000,short tons,46266,Agricultural Statistics 1979
+1977,Cherries,sweet,27000,short tons,24494,Agricultural Statistics 1979
+1978,Cherries,sweet,14000,short tons,12701,Agricultural Statistics 1979
+1976,"Chillies and peppers, green",green peppers,1568,"1,000 hundredweight",71123,Agricultural Statistics 1979
+1977,"Chillies and peppers, green",green peppers,1589,"1,000 hundredweight",72076,Agricultural Statistics 1979
+1978,"Chillies and peppers, green",green peppers,1439,"1,000 hundredweight",65272,Agricultural Statistics 1979
+1976,Cucumbers and gherkins,for processing,71050,short tons,64455,Agricultural Statistics 1979
+1977,Cucumbers and gherkins,for processing,61800,short tons,56064,Agricultural Statistics 1979
+1978,Cucumbers and gherkins,for processing,61600,short tons,55883,Agricultural Statistics 1979
+1976,Cucumbers and gherkins,fresh,727,"1,000 hundredweight",32976,Agricultural Statistics 1979
+1977,Cucumbers and gherkins,fresh,722,"1,000 hundredweight",32749,Agricultural Statistics 1979
+1978,Cucumbers and gherkins,fresh,712,"1,000 hundredweight",32296,Agricultural Statistics 1979
+1964,Dates,,24300,short tons,22045,Agricultural Statistics 1979
+1965,Dates,,21000,short tons,19051,Agricultural Statistics 1979
+1966,Dates,,21300,short tons,19323,Agricultural Statistics 1979
+1967,Dates,,20800,short tons,18869,Agricultural Statistics 1979
+1968,Dates,,23000,short tons,20865,Agricultural Statistics 1979
+1969,Dates,,16500,short tons,14969,Agricultural Statistics 1979
+1970,Dates,,18200,short tons,16511,Agricultural Statistics 1979
+1971,Dates,,19500,short tons,17690,Agricultural Statistics 1979
+1972,Dates,,15700,short tons,14243,Agricultural Statistics 1979
+1973,Dates,,23100,short tons,20956,Agricultural Statistics 1979
+1974,Dates,,22700,short tons,20593,Agricultural Statistics 1979
+1975,Dates,,24800,short tons,22498,Agricultural Statistics 1979
+1976,Dates,,22400,short tons,20321,Agricultural Statistics 1979
+1977,Dates,,25400,short tons,23042,Agricultural Statistics 1979
+1978,Dates,,24650,short tons,22362,Agricultural Statistics 1979
+1964,Figs,fresh weight,67000,short tons,60781,Agricultural Statistics 1979
+1965,Figs,fresh weight,61200,short tons,55520,Agricultural Statistics 1979
+1966,Figs,fresh weight,67800,short tons,61507,Agricultural Statistics 1979
+1967,Figs,fresh weight,42200,short tons,38283,Agricultural Statistics 1979
+1968,Figs,fresh weight,51600,short tons,46811,Agricultural Statistics 1979
+1969,Figs,fresh weight,58500,short tons,53070,Agricultural Statistics 1979
+1970,Figs,fresh weight,49600,short tons,44996,Agricultural Statistics 1979
+1971,Figs,fresh weight,45600,short tons,41368,Agricultural Statistics 1979
+1972,Figs,fresh weight,36400,short tons,33022,Agricultural Statistics 1979
+1973,Figs,fresh weight,41600,short tons,37739,Agricultural Statistics 1979
+1974,Figs,fresh weight,44600,short tons,40460,Agricultural Statistics 1979
+1975,Figs,fresh weight,38000,short tons,34473,Agricultural Statistics 1979
+1976,Figs,fresh weight,32100,short tons,29121,Agricultural Statistics 1979
+1977,Figs,fresh weight,41500,short tons,37648,Agricultural Statistics 1979
+1978,Figs,fresh weight,30400,short tons,27578,Agricultural Statistics 1979
+1964,Garlic,,506,"1,000 hundredweight",22952,Agricultural Statistics 1979
+1965,Garlic,,552,"1,000 hundredweight",25038,Agricultural Statistics 1979
+1966,Garlic,,350,"1,000 hundredweight",15876,Agricultural Statistics 1979
+1967,Garlic,,506,"1,000 hundredweight",22952,Agricultural Statistics 1979
+1968,Garlic,,800,"1,000 hundredweight",36287,Agricultural Statistics 1979
+1969,Garlic,,876,"1,000 hundredweight",39735,Agricultural Statistics 1979
+1970,Garlic,,728,"1,000 hundredweight",33022,Agricultural Statistics 1979
+1971,Garlic,,481,"1,000 hundredweight",21818,Agricultural Statistics 1979
+1972,Garlic,,663,"1,000 hundredweight",30073,Agricultural Statistics 1979
+1973,Garlic,,897,"1,000 hundredweight",40687,Agricultural Statistics 1979
+1974,Garlic,,1170,"1,000 hundredweight",53070,Agricultural Statistics 1979
+1975,Garlic,,1404,"1,000 hundredweight",63684,Agricultural Statistics 1979
+1976,Garlic,,924,"1,000 hundredweight",41912,Agricultural Statistics 1979
+1977,Garlic,,1144,"1,000 hundredweight",51891,Agricultural Statistics 1979
+1978,Garlic,,1560,"1,000 hundredweight",70760,Agricultural Statistics 1979
+1967,Grapes,,2700000,short tons,2449399,Agricultural Statistics 1969
+1968,Grapes,,3255000,short tons,2952886,Agricultural Statistics 1969
+1971,Grapes,,3534000,short tons,3205991,Agricultural Statistics 1974
+1972,Grapes,,2266000,short tons,2055681,Agricultural Statistics 1974
+1973,Grapes,,3887000,short tons,3526227,Agricultural Statistics 1975
+1974,Grapes,,3789000,short tons,3437323,Agricultural Statistics 1975
+1976,Grapes,,3978000,short tons,3608781,Agricultural Statistics 1979
+1977,Grapes,,3986000,short tons,3616038,Agricultural Statistics 1979
+1978,Grapes,,4017000,short tons,3644161,Agricultural Statistics 1979
+1979,Grapes,,4558000,short tons,4134948,Agricultural Statistics 1981
+1976,Lettuce and chicory,,39640,"1,000 hundredweight",1798040,Agricultural Statistics 1979
+1977,Lettuce and chicory,,42026,"1,000 hundredweight",1906267,Agricultural Statistics 1979
+1978,Lettuce and chicory,,44349,"1,000 hundredweight",2011637,Agricultural Statistics 1979
+1976,"Maize, green","sweet corn, fresh",1193,"1,000 hundredweight",54114,Agricultural Statistics 1979
+1977,"Maize, green","sweet corn, fresh",1105,"1,000 hundredweight",50122,Agricultural Statistics 1979
+1978,"Maize, green","sweet corn, fresh",1041,"1,000 hundredweight",47219,Agricultural Statistics 1979
+1964,Olives,,54000,short tons,48988,Agricultural Statistics 1979
+1965,Olives,,50000,short tons,45359,Agricultural Statistics 1979
+1966,Olives,,63000,short tons,57153,Agricultural Statistics 1979
+1967,Olives,,14000,short tons,12701,Agricultural Statistics 1979
+1968,Olives,,86000,short tons,78018,Agricultural Statistics 1979
+1969,Olives,,70000,short tons,63503,Agricultural Statistics 1979
+1970,Olives,,52000,short tons,47174,Agricultural Statistics 1979
+1971,Olives,,55000,short tons,49895,Agricultural Statistics 1979
+1972,Olives,,24200,short tons,21954,Agricultural Statistics 1979
+1973,Olives,,70000,short tons,63503,Agricultural Statistics 1979
+1974,Olives,,58500,short tons,53070,Agricultural Statistics 1979
+1975,Olives,,67000,short tons,60781,Agricultural Statistics 1979
+1976,Olives,,80000,short tons,72575,Agricultural Statistics 1979
+1977,Olives,,43000,short tons,39009,Agricultural Statistics 1979
+1978,Olives,,126000,short tons,114305,Agricultural Statistics 1979
+1976,"Onions, dry",,8867,"1,000 hundredweight",402200,Agricultural Statistics 1979
+1977,"Onions, dry",,10420,"1,000 hundredweight",472643,Agricultural Statistics 1979
+1978,"Onions, dry",,9978,"1,000 hundredweight",452594,Agricultural Statistics 1979
+1976,Other melons (inc.cantaloupes),cantaloupes,6626,"1,000 hundredweight",300550,Agricultural Statistics 1979
+1977,Other melons (inc.cantaloupes),cantaloupes,6236,"1,000 hundredweight",282860,Agricultural Statistics 1979
+1978,Other melons (inc.cantaloupes),cantaloupes,8522,"1,000 hundredweight",386551,Agricultural Statistics 1979
+1976,Other melons (inc.cantaloupes),honeydew melons,1868,"1,000 hundredweight",84731,Agricultural Statistics 1979
+1977,Other melons (inc.cantaloupes),honeydew melons,1896,"1,000 hundredweight",86001,Agricultural Statistics 1979
+1978,Other melons (inc.cantaloupes),honeydew melons,2573,"1,000 hundredweight",116709,Agricultural Statistics 1979
+1964,Peaches and nectarines,nectarines,75000,short tons,68039,Agricultural Statistics 1979
+1965,Peaches and nectarines,nectarines,64800,short tons,58786,Agricultural Statistics 1979
+1966,Peaches and nectarines,nectarines,68000,short tons,61689,Agricultural Statistics 1979
+1967,Peaches and nectarines,nectarines,55000,short tons,49895,Agricultural Statistics 1979
+1968,Peaches and nectarines,nectarines,64000,short tons,58060,Agricultural Statistics 1979
+1969,Peaches and nectarines,nectarines,66000,short tons,59874,Agricultural Statistics 1979
+1970,Peaches and nectarines,nectarines,66500,short tons,60328,Agricultural Statistics 1979
+1971,Peaches and nectarines,nectarines,70000,short tons,63503,Agricultural Statistics 1979
+1972,Peaches and nectarines,nectarines,87000,short tons,78925,Agricultural Statistics 1979
+1973,Peaches and nectarines,nectarines,86500,short tons,78471,Agricultural Statistics 1979
+1974,Peaches and nectarines,nectarines,117000,short tons,106141,Agricultural Statistics 1979
+1975,Peaches and nectarines,nectarines,111000,short tons,100698,Agricultural Statistics 1979
+1976,Peaches and nectarines,nectarines,128000,short tons,116120,Agricultural Statistics 1979
+1977,Peaches and nectarines,nectarines,155000,short tons,140614,Agricultural Statistics 1979
+1978,Peaches and nectarines,nectarines,148000,short tons,134263,Agricultural Statistics 1979
+1968,Peaches and nectarines,"peaches, clingstone and freestone",2208,million pounds,1001532,Agricultural Statistics 1969
+1972,Peaches and nectarines,"peaches, clingstone and freestone",1576,million pounds,714862,Agricultural Statistics 1975
+1973,Peaches and nectarines,"peaches, clingstone and freestone",1714,million pounds,777457,Agricultural Statistics 1975
+1974,Peaches and nectarines,"peaches, clingstone and freestone",2050,million pounds,929864,Agricultural Statistics 1975
+1976,Peaches and nectarines,"peaches, clingstone and freestone",1962,million pounds,889948,Agricultural Statistics 1979
+1977,Peaches and nectarines,"peaches, clingstone and freestone",1976,million pounds,896299,Agricultural Statistics 1979
+1978,Peaches and nectarines,"peaches, clingstone and freestone",1631,million pounds,739809,Agricultural Statistics 1979
+1967,Pears,,117000,short tons,106141,Agricultural Statistics 1969
+1968,Pears,,344000,short tons,312072,Agricultural Statistics 1969
+1972,Pears,,295600,short tons,268164,Agricultural Statistics 1975
+1973,Pears,,327300,short tons,296922,Agricultural Statistics 1975
+1974,Pears,,310900,short tons,282044,Agricultural Statistics 1975
+1975,Pears,,303350,short tons,275194,Agricultural Statistics 1978
+1976,Pears,,373500,short tons,338834,Agricultural Statistics 1979
+1977,Pears,,334600,short tons,303544,Agricultural Statistics 1979
+1978,Pears,,288300,short tons,261541,Agricultural Statistics 1979
+1964,Plums and sloes,plums,113000,short tons,102512,Agricultural Statistics 1979
+1965,Plums and sloes,plums,113000,short tons,102512,Agricultural Statistics 1979
+1966,Plums and sloes,plums,95000,short tons,86183,Agricultural Statistics 1979
+1967,Plums and sloes,plums,98000,short tons,88904,Agricultural Statistics 1979
+1968,Plums and sloes,plums,106000,short tons,96162,Agricultural Statistics 1979
+1969,Plums and sloes,plums,67000,short tons,60781,Agricultural Statistics 1979
+1970,Plums and sloes,plums,123000,short tons,111584,Agricultural Statistics 1979
+1971,Plums and sloes,plums,101000,short tons,91626,Agricultural Statistics 1979
+1972,Plums and sloes,plums,96000,short tons,87090,Agricultural Statistics 1979
+1973,Plums and sloes,plums,97000,short tons,87997,Agricultural Statistics 1979
+1974,Plums and sloes,plums,143000,short tons,129727,Agricultural Statistics 1979
+1975,Plums and sloes,plums,124000,short tons,112491,Agricultural Statistics 1979
+1976,Plums and sloes,plums,115000,short tons,104326,Agricultural Statistics 1979
+1977,Plums and sloes,plums,157000,short tons,142428,Agricultural Statistics 1979
+1978,Plums and sloes,plums,154000,short tons,139706,Agricultural Statistics 1979
+1964,Plums and sloes,"prunes, dried weight",180000,short tons,163293,Agricultural Statistics 1979
+1965,Plums and sloes,"prunes, dried weight",167000,short tons,151500,Agricultural Statistics 1979
+1966,Plums and sloes,"prunes, dried weight",132000,short tons,119748,Agricultural Statistics 1979
+1967,Plums and sloes,"prunes, dried weight",164000,short tons,148778,Agricultural Statistics 1979
+1968,Plums and sloes,"prunes, dried weight",153000,short tons,138799,Agricultural Statistics 1979
+1969,Plums and sloes,"prunes, dried weight",130000,short tons,117934,Agricultural Statistics 1979
+1970,Plums and sloes,"prunes, dried weight",200000,short tons,181437,Agricultural Statistics 1979
+1971,Plums and sloes,"prunes, dried weight",131000,short tons,118841,Agricultural Statistics 1979
+1972,Plums and sloes,"prunes, dried weight",77000,short tons,69853,Agricultural Statistics 1979
+1973,Plums and sloes,"prunes, dried weight",205000,short tons,185973,Agricultural Statistics 1979
+1974,Plums and sloes,"prunes, dried weight",142000,short tons,128820,Agricultural Statistics 1979
+1975,Plums and sloes,"prunes, dried weight",149000,short tons,135171,Agricultural Statistics 1979
+1976,Plums and sloes,"prunes, dried weight",148000,short tons,134263,Agricultural Statistics 1979
+1977,Plums and sloes,"prunes, dried weight",159000,short tons,144242,Agricultural Statistics 1979
+1978,Plums and sloes,"prunes, dried weight",131000,short tons,118841,Agricultural Statistics 1979
+1961,Safflower seed,,142000,short tons,128820,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1962,Safflower seed,,275000,short tons,249476,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1963,Safflower seed,,302000,short tons,273970,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1964,Safflower seed,,268000,short tons,243126,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1965,Safflower seed,,299000,short tons,271248,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1966,Safflower seed,,341000,short tons,309350,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1967,Safflower seed,,278000,short tons,252197,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1968,Safflower seed,,179000,short tons,162386,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1969,Safflower seed,,217000,short tons,196859,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1970,Safflower seed,,188000,short tons,170551,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1971,Safflower seed,,237000,short tons,215003,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1972,Safflower seed,,201000,short tons,182344,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1973,Safflower seed,,123000,short tons,111584,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1974,Safflower seed,,155000,short tons,140614,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1975,Safflower seed,,162000,short tons,146964,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1976,Safflower seed,,58000,short tons,52617,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1977,Safflower seed,,139000,short tons,126099,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1978,Safflower seed,,130000,short tons,117934,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1979,Safflower seed,,120000,short tons,108862,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1980,Safflower seed,,104000,short tons,94347,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1981,Safflower seed,,88000,short tons,79832,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1982,Safflower seed,,110000,short tons,99790,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1983,Safflower seed,,53000,short tons,48081,"Giannini Foundation, California Field Crops 1945-1991, appendix table 9.2"
+1976,Spinach,"for processing, winter crop",95650,short tons,86772,Agricultural Statistics 1979
+1977,Spinach,"for processing, winter crop",91900,short tons,83370,Agricultural Statistics 1979
+1978,Spinach,"for processing, winter crop",71050,short tons,64455,Agricultural Statistics 1979
+1976,Spinach,fresh,327,"1,000 hundredweight",14832,Agricultural Statistics 1979
+1977,Spinach,fresh,436,"1,000 hundredweight",19777,Agricultural Statistics 1979
+1978,Spinach,fresh,472,"1,000 hundredweight",21410,Agricultural Statistics 1979
+1976,Strawberries,,4212,"1,000 hundredweight",191053,Agricultural Statistics 1979
+1977,Strawberries,,5220,"1,000 hundredweight",236775,Agricultural Statistics 1979
+1978,Strawberries,,5138,"1,000 hundredweight",233056,Agricultural Statistics 1979
+1967,Tomatoes,for processing,3192600,short tons,2896278,Agricultural Statistics 1969
+1968,Tomatoes,for processing,4902000,short tons,4447020,Agricultural Statistics 1969
+1976,Tomatoes,for processing,5066450,short tons,4596206,Agricultural Statistics 1979
+1977,Tomatoes,for processing,6669550,short tons,6050514,Agricultural Statistics 1979
+1978,Tomatoes,for processing,5289650,short tons,4798690,Agricultural Statistics 1979
+1967,Tomatoes,fresh,5537,"1,000 hundredweight",251154,Agricultural Statistics 1969
+1968,Tomatoes,fresh,6305,"1,000 hundredweight",285990,Agricultural Statistics 1969
+1976,Tomatoes,fresh,6661,"1,000 hundredweight",302138,Agricultural Statistics 1979
+1977,Tomatoes,fresh,7192,"1,000 hundredweight",326224,Agricultural Statistics 1979
+1978,Tomatoes,fresh,7648,"1,000 hundredweight",346907,Agricultural Statistics 1979
+1976,Vegetables fresh nes,celery,11110,"1,000 hundredweight",503941,Agricultural Statistics 1979
+1977,Vegetables fresh nes,celery,11828,"1,000 hundredweight",536509,Agricultural Statistics 1979
+1978,Vegetables fresh nes,celery,10304,"1,000 hundredweight",467382,Agricultural Statistics 1979
+1964,"Walnuts, with shell",in shell,86100,short tons,78109,Agricultural Statistics 1979
+1965,"Walnuts, with shell",in shell,79000,short tons,71668,Agricultural Statistics 1979
+1966,"Walnuts, with shell",in shell,92000,short tons,83461,Agricultural Statistics 1979
+1967,"Walnuts, with shell",in shell,74000,short tons,67132,Agricultural Statistics 1979
+1968,"Walnuts, with shell",in shell,92000,short tons,83461,Agricultural Statistics 1979
+1969,"Walnuts, with shell",in shell,103000,short tons,93440,Agricultural Statistics 1979
+1970,"Walnuts, with shell",in shell,108000,short tons,97976,Agricultural Statistics 1979
+1971,"Walnuts, with shell",in shell,135000,short tons,122470,Agricultural Statistics 1979
+1972,"Walnuts, with shell",in shell,116000,short tons,105233,Agricultural Statistics 1979
+1973,"Walnuts, with shell",in shell,174000,short tons,157850,Agricultural Statistics 1979
+1974,"Walnuts, with shell",in shell,155000,short tons,140614,Agricultural Statistics 1979
+1975,"Walnuts, with shell",in shell,198000,short tons,179623,Agricultural Statistics 1979
+1976,"Walnuts, with shell",in shell,183000,short tons,166015,Agricultural Statistics 1979
+1977,"Walnuts, with shell",in shell,192000,short tons,174179,Agricultural Statistics 1979
+1978,"Walnuts, with shell",in shell,160000,short tons,145150,Agricultural Statistics 1979
+1976,Watermelons,,1960,"1,000 hundredweight",88904,Agricultural Statistics 1979
+1977,Watermelons,,1731,"1,000 hundredweight",78517,Agricultural Statistics 1979
+1978,Watermelons,,2175,"1,000 hundredweight",98656,Agricultural Statistics 1979
