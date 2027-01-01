@@ -98,6 +98,21 @@ def main():
                                   for i, c in enumerate(cols)], 0.0)
     bad += report("1993 total, both workbooks", [("total", w["Estimates"]["M37"].value, n["Results"]["B18"].value),
                                                  ("range", w["Early range"]["B16"].value, n["Results"]["B27"].value)], 0.00001)
+    n = book("California_Footprint_1977.xlsx")
+    cols = cols[:4]
+    bad += report("1977 survey, 1977 workbook", [((r[0], c), r[2 + i], float(made[str(r[1])][c])) for r in n["Factory goods"].iter_rows(min_row=5, max_row=24, values_only=True)
+                                                 for i, c in enumerate(cols)], 0.0)
+    cols = ("energy_1977_trillion_btu", "energy_1998_trillion_btu", "output_index_1977", "output_index_1998")
+    energy = {r["code"]: r for r in table("manufacturing_energy_1977_1998.csv")}
+    bad += report("Energy used by factories", [((r[0], c), r[2 + i], float(energy[str(r[1])][c])) for r in n["Energy to make goods"].iter_rows(min_row=5, max_row=12, values_only=True)
+                                               for i, c in enumerate(cols)], 0.0)
+    shippers = {int(r["year"]): list(r.values()) for r in table("freight_survey_factories_2012-2022.csv")}
+    bad += report("Factories and other shippers", [((r[0], i), r[i], float(shippers[r[0]][i])) for r in n["Other shippers"].iter_rows(min_row=5, max_row=7, values_only=True)
+                                                   for i in range(1, 5)], 0.0)
+    trade = [r for r in table("state_trade_1977.csv") if r["state"] != "California"]
+    bad += report("Trade by value, 1977", [(c, n["Checks"][a].value, sum(float(r[c]) for r in trade)) for a, c in (("B8", "to_california_million_dollars"), ("C8", "from_california_million_dollars"))], 0.001)
+    bad += report("1977 total, both workbooks", [("total", w["Estimates"]["M21"].value, n["Results"]["B16"].value),
+                                                 ("error", w["Base 1977"]["B6"].value, n["Results"]["B31"].value)], 0.00001)
     s = book("California_Biocapacity_1961-2026.xlsx")["Harvests"]
     crops = {c.value: c.column for c in s[4][1:] if c.value}
     got = {(r["crop"], int(r["year"])): float(r["tonnes"]) for r in table("california_crop_production.csv")}

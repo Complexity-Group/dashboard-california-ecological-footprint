@@ -5,11 +5,11 @@ title: "California's Ecological Footprint, 1961 to 2026"
 abstract: >-
   Dashboard and data on California's Ecological Footprint and biocapacity for
   every year from 1961 to 2026. The Footprint is calculated in full for 1997,
-  2002, 2008 and 2022, calculated mostly from data for the year for 1993 and
+  2002, 2008 and 2022, calculated mostly from data for the year for 1977, 1993 and
   nine more years, estimated for the others to 2021, and projected for 2025 and 2026.
   Includes a yearly comparison with the United States average, 1961 to 2025.
   Complexity Group's estimates.
-version: 2.12.0
+version: 2.13.0
 license: GPL-3.0-only
 url: "https://www.complexitygroup.org/dashboard-california-ecological-footprint/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"
@@ -103,6 +103,16 @@ references:
     authors:
       - name: "US Census Bureau"
     url: "https://archive.org/details/1977censusoftran03unse"
+  - type: data
+    title: "Commodity Transportation Survey, value of shipments between states, 1977"
+    authors:
+      - name: "National Bureau of Economic Research"
+    url: "https://www.nber.org/research/data/transportation-economics-21st-century-commodity-transportation-survey-data"
+  - type: data
+    title: "Manufacturing Energy Consumption Survey, 1998"
+    authors:
+      - name: "US Energy Information Administration"
+    url: "https://www.eia.gov/consumption/manufacturing/data/1998/"
   - type: data
     title: "Freight Analysis Framework, version 5.7.1"
     authors:

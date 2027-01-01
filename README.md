@@ -17,7 +17,19 @@ Every tab compares California with the United States average, 1961 to 2025.
 | Indicative range | 6.70 to 7.95 | 7.38 to 8.63 | 6.64 to 7.89 | 5.38 to 6.63 |
 | Separate estimate, from other data | 7.10 | 7.69 | 6.97 | 5.73 |
 
-The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.7 to 9.7) as a five-year average, and has fallen by nearly a third since. The peak rests on a rough reconstruction of the years before 1993. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
+The Footprint per person likely peaked in the late 1970s, at about 8.5 (7.7 to 9.3) as a five-year average, and has fallen by about 30% since. The peak rests on a rough reconstruction of most years before 1993, and on a calculation for 1977 that could be about 0.8 too high or too low. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
+
+## What changed in version 2.13.0
+
+The year 1977 is now calculated, and the other years before 1993 are tied to it as well as to 1993. The figures from 1993 on are the same.
+
+- **1977 is 8.77 (7.97 to 9.57).** It was 8.98 (7.96 to 10.00) when carried back from 1993. It uses state emissions, power plant records, customs records and world fuel use for 1977, and the 1977 Commodity Transportation Survey for goods traded with other states
+- **goods use the energy factories used in 1977.** The Census of Manufactures gives the energy, and the 1998 energy survey is the comparison. Per unit of output, chemicals took 39% more energy in 1977 than in 1998, metals 20% more, and cement, glass and concrete 77% more. Net goods from other states rise from 0.83 to 1.01 before the steps below
+- **the survey covers factories only.** In the surveys of 2012, 2017 and 2022, other shippers lowered the net inflow by 0.33 to 0.39 per person. Half of the average is used for 1977, because far fewer goods came through California's ports then. This is a judgment, and the range covers both none and all of it
+- **electricity from other states** uses the output of the Mohave, Four Corners and Navajo coal plants and California's share of each. It gives 28 million tonnes of CO2, where the 1990 rate gave 35. The same lower rate is used for earlier years, and it moves to the 1990 rate by 1985
+- 1961 to 1976 are carried back from 1977, and 1978 to 1992 move evenly between the two calculations. 1961 goes from 6.69 to 6.63, 1970 from 8.21 to 8.09 and 1990 from 7.65 to 7.64. The peak five-year average goes from 8.70 to 8.50
+- the change is a test of the method: carrying 1993 back 16 years missed the 1977 calculation by 0.20
+- not found: the computer tape of the 1977 Multiregional Input-Output Accounts, which covered all shippers. Factory surveys for 1963, 1967 and 1972 show only total weight for the Los Angeles and San Francisco areas, so no earlier year can be calculated this way
 
 ## What changed in version 2.12.0
 
@@ -190,10 +202,10 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 ## Limits of the data
 
 - These are Complexity Group's estimates.
-- Each calculated year could be about 0.6 higher or lower, and 1993 about 0.7. This is indicative: it comes from the gaps between two estimates in four years, a small sample, and the two share some factors and sources. The rise from 1997 to 2002 and the changes since 2022 are too small to be findings.
-- Trade with other states has only one source from 1997 on, the Freight Analysis Framework. For 1993 it rests on the Commodity Flow Survey, whose figures for four states are withheld. For 2008 it is from 2007, and for 2022 it is the average of 2017 and 2022.
+- Each calculated year could be about 0.6 higher or lower, 1993 about 0.7 and 1977 about 0.8. This is indicative: it comes from the gaps between two estimates in four years, a small sample, and the two share some factors and sources. The rise from 1997 to 2002 and the changes since 2022 are too small to be findings.
+- Trade with other states has only one source from 1997 on, the Freight Analysis Framework. For 1993 it rests on the Commodity Flow Survey, whose figures for four states are withheld. For 1977 it rests on a survey of factories only. For 2008 it is from 2007, and for 2022 it is the average of 2017 and 2022.
 - No figures were found for the food, wood and paper that Californians themselves consume.
-- 1961 to 1992 are a rough reconstruction, carried back from 1993 with state emissions, US accounts and customs records. Trade with other states has no yearly data before 1993, and the CO2 rate of imported electricity before 1990 is unknown, so the size and year of the peak are uncertain. Read them as five-year averages.
+- 1961 to 1992, apart from 1977, are a rough reconstruction, tied to 1977 and 1993 with state emissions, US accounts and customs records. Trade with other states has no usable data for these years, and the CO2 rate of imported electricity is known only roughly, so the size and year of the peak are uncertain. Read them as five-year averages.
 - No freight tables exist for 2003 to 2006, 2009 to 2011 or 2013 to 2016. Trade in those years is filled in from nearby years. In tests, this missed by 0.1 on average.
 - The freight source changed how it counts foreign goods after 2017. 2018 to 2021 are linked to an average of 2017 and 2022.
 - **Carbon is probably too low, because services traded with other states are not counted.** A US Environmental Protection Agency model gives 19.0 tonnes of CO2 per person for 2022, against 11.9 here. About 5.5 tonnes of that looks like an overstatement in the model: electricity from other states (2.9), emissions inside California (1.4) and goods from abroad (1.2). The other 1.6 may be missing here, and the model's earlier version leaves 2.4 for 2019. Recent Footprints could be 0.3 to 0.8 too low, though the separate estimate, which covers services through household spending, does not show this. For services alone, a rough estimate is about 0.3 per person, which would narrow the 2022 gap with the US from 20% to about 16%. They are left out because the only data found are for 2012 to 2022, from one model. The parts are in `source-files/extracts/epa_state_model_breakdown.csv`.
