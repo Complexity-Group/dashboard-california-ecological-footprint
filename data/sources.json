@@ -31,6 +31,8 @@
   "ers": ["USDA Economic Research Service", "Fruit and Tree Nut Data", "https://www.ers.usda.gov/data-products/fruit-and-tree-nuts-data", "US government data, public domain in the United States"],
   "agstat": ["USDA", "Agricultural Statistics, editions of 1963, 1969, 1974, 1975, 1978, 1979 and 1981", "https://archive.org/details/agriculturalstat00unab", "US government data, public domain in the United States"],
   "giannini": ["Giannini Foundation of Agricultural Economics, University of California", "California Field Crops: Location and Trends in Acreage, Yields, and Production, 1945-1991", "https://s.giannini.ucop.edu/uploads/giannini_public/83/d6/83d6a2a7-0a51-4aa5-83fe-0a3e7e64ffdf/941-field_crops.pdf", "Copyright University of California. One table of harvests is used"],
+  "monfreda": ["Monfreda, Ramankutty and Foley", "Farming the planet: 2. Geographic distribution of crop areas, yields, physiological types, and net primary production in the year 2000 (Global Biogeochemical Cycles, 2008)", "https://doi.org/10.1029/2007GB002947", "No license stated on the copy at UC Davis. One yield worked out from the maps is used"],
+  "barlow": ["Barlow, Kahru and Mitchell", "Cetacean biomass, prey consumption, and primary production requirements in the California Current ecosystem (Marine Ecology Progress Series 371, 2008)", "https://doi.org/10.3354/meps07695", "Open access, copyright Inter-Research 2008. Three figures are used"],
   "fao": ["Food and Agriculture Organization of the United Nations", "FAOSTAT, crops and livestock products", "https://www.fao.org/faostat/en/#data/QCL", "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/"],
   "cfs": ["US Census Bureau and US Bureau of Transportation Statistics", "Commodity Flow Survey", "https://www2.census.gov/programs-surveys/cfs/tables/", "US government data, public domain in the United States"],
   "cts": ["US Census Bureau; state-to-state values digitized by the National Bureau of Economic Research", "1977 Census of Transportation, Commodity Transportation Survey", "https://www.nber.org/research/data/transportation-economics-21st-century-commodity-transportation-survey-data", "US government data, public domain in the United States. No license stated for the digitized file"],
@@ -102,6 +104,8 @@
   ["fao", "US harvests, for biocapacity", 1961, 2026, "bio"],
   ["usfs", "Forest area and growth", 1961, 2026, "bio"],
   ["tiles", "Depth of the ocean shelf", 1961, 2026, "bio"],
+  ["barlow", "Plant growth in the ocean off California", 1961, 2026, "bio"],
+  ["monfreda", "Green weight of California’s alfalfa", 1961, 2026, "bio"],
   ["water", "Area of inland water", 1961, 2026, "bio"]
  ],
  "downloads": {

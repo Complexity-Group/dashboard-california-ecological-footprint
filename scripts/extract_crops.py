@@ -127,7 +127,13 @@ bu=lambda lb:lb*0.45359237/1000
 lb=0.45359237/1000
 put('Barley',s(Q('BARLEY'),bu(48))); put('Maize',s(Q('CORN, GRAIN'),bu(56))); put('Oats',s(Q('OATS'),bu(32)))
 put('Wheat',s(Q('WHEAT'),bu(60))); put('Rice, paddy',s(Q('RICE'),C))
-put('Maize for forage and silage',s(Q('CORN, SILAGE'),T)); put('Alfalfa for forage and silage',s(Q('HAY, ALFALFA'),T))
+put('Maize for forage and silage',s(Q('CORN, SILAGE'),T)); 
+# alfalfa is recorded as dry hay; the world yield is for green weight. Crop maps built on the FAO data behind
+# that yield give California 47.4 t per hectare around 2000, and its hay records for 1997 to 2003 give 15.6
+with open('source-files/extracts/alfalfa_green_weight.csv') as fh:
+    ga={x['item']:float(x['value']) for x in csv.DictReader(fh)}
+GREEN=ga['green yield, California']/(ga['hay harvest, California']/ga['hay area, California']*T/0.40468564)
+put('Alfalfa for forage and silage',s(Q('HAY, ALFALFA'),T*GREEN))
 put('Seed cotton',add(s(add(Q('COTTON, UPLAND'),Q('COTTON, PIMA')),bu(480)),{k:v*T for k,v in Q('COTTON, COTTONSEED').items()}))
 bn=Q('BEANS, DRY EDIBLE, INCL CHICKPEAS'); b2=Q('BEANS, DRY EDIBLE, (EXCL CHICKPEAS)'); ch=Q('CHICKPEAS')
 put('Beans, dry',s({**{k:v+ch.get(k,0) for k,v in b2.items()},**bn},C))
