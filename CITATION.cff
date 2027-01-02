@@ -5,11 +5,11 @@ title: "California's Ecological Footprint, 1961 to 2026"
 abstract: >-
   Dashboard and data on California's Ecological Footprint and biocapacity for
   every year from 1961 to 2026. The Footprint is calculated in full for 1997,
-  2002, 2008 and 2022, calculated mostly from data for the year for nine more
-  years, estimated for the others to 2021, and projected for 2025 and 2026.
+  2002, 2008 and 2022, calculated mostly from data for the year for 1977, 1993 and
+  nine more years, estimated for the others to 2021, and projected for 2025 and 2026.
   Includes a yearly comparison with the United States average, 1961 to 2025.
   Complexity Group's estimates.
-version: 2.11.0
+version: 2.15.0
 license: GPL-3.0-only
 url: "https://www.complexitygroup.org/dashboard-california-ecological-footprint/"
 repository-code: "https://github.com/Complexity-Group/dashboard-california-ecological-footprint"
@@ -104,6 +104,26 @@ references:
       - name: "US Census Bureau"
     url: "https://archive.org/details/1977censusoftran03unse"
   - type: data
+    title: "Commodity Transportation Survey, value of shipments between states, 1977"
+    authors:
+      - name: "National Bureau of Economic Research"
+    url: "https://www.nber.org/research/data/transportation-economics-21st-century-commodity-transportation-survey-data"
+  - type: data
+    title: "Building Permits Survey, homes authorized by state"
+    authors:
+      - name: "US Census Bureau"
+    url: "https://www2.census.gov/econ/bps/State/"
+  - type: report
+    title: "Solid Wood Timber Products Consumption in Major End Uses in the United States, 1950-2009"
+    authors:
+      - name: "USDA Forest Service"
+    url: "https://research.fs.usda.gov/treesearch/39746"
+  - type: data
+    title: "Manufacturing Energy Consumption Survey, 1998"
+    authors:
+      - name: "US Energy Information Administration"
+    url: "https://www.eia.gov/consumption/manufacturing/data/1998/"
+  - type: data
     title: "Freight Analysis Framework, version 5.7.1"
     authors:
       - name: "Oak Ridge National Laboratory"
@@ -118,3 +138,18 @@ references:
     authors:
       - {family-names: Friedlingstein, given-names: Pierre}
     url: "https://openclimatedata.net/emissions/global-carbon-budget/2025/global-budget/historical-budget"
+  - type: data
+    title: "California county agricultural commissioners’ reports, 1980 to 2020"
+    authors:
+      - name: "USDA National Agricultural Statistics Service"
+    url: "https://www.nass.usda.gov/Statistics_by_State/California/Publications/AgComm/index.php"
+  - type: data
+    title: "Census of Agriculture 1992 and 1997, California"
+    authors:
+      - name: "US Census Bureau"
+    url: "https://www.nass.usda.gov/AgCensus/"
+  - type: data
+    title: "National Resources Inventory, 2017 summary report"
+    authors:
+      - name: "USDA Natural Resources Conservation Service"
+    url: "https://www.nrcs.usda.gov/sites/default/files/2022-10/2017NRISummary_Final.pdf"

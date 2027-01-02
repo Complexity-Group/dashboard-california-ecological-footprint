@@ -16,8 +16,8 @@ import re
 import openpyxl
 
 CALCULATED = (1997, 2002, 2008, 2022)
-# 1993 has its own calculation, with the mix of goods, food, wood and land adjusted from 1997
-EARLY = {1993: "Calculated, partly adjusted from 1997"}
+# 1977 and 1993 have their own calculations, with food, wood and land adjusted from 1997
+EARLY = {1977: "Calculated, partly adjusted from 1993 and 1997", 1993: "Calculated, partly adjusted from 1997"}
 
 
 def book(name):
@@ -82,6 +82,16 @@ assert sorted(out) == list(range(1961, 2027)), "a year is missing"
 LAND = {"Cropland": "cropland", "Forest": "forest_products", "Built-up land": "built_up_land",
         "Fishing grounds": "fishing_grounds", "Grazing land": "grazing_land"}
 SAME = "Same supply every year"
+
+
+def grazing(y):
+    """Status of grazing land: a survey every five years, 1982 to 2017."""
+    if y < 1982:
+        return "Held at 1982"
+    if y > 2017:
+        return "Held at 2017"
+    return "Calculated from a survey for the year" if (y - 1982) % 5 == 0 else "Estimate"
+
 bio = {r["Year"]: r for r in by_head(book("California_Biocapacity_1961-2026")["Results"])}
 assert sorted(bio) == sorted(out), "biocapacity and Footprint cover different years"
 for y, v in out.items():
@@ -100,7 +110,7 @@ write("biocapacity_by_land_type",
       ["year", "status"] + [f"{k}_gha_per_person" for k in LAND.values()] + ["total_gha_per_person", "low", "high"]
       + [f"{k}_status" for k in LAND.values()] + ["total_with_measured_forest_growth_gha_per_person", "biocapacity_million_gha"],
       [[y, r["Basis"]] + [round(r[f"{k}, gha per person"], 4) for k in [*LAND, "Total", "Low", "High"]]
-       + [r["Basis"], SAME, {"Calculated": "Calculated"}.get(out[y][0], "Estimate" if y < 2022 else "Held at 2022"), SAME, SAME]
+       + [r["Basis"], SAME, {"Calculated": "Calculated"}.get(out[y][0], "Estimate" if y < 2022 else "Held at 2022"), SAME, grazing(y)]
        + [round(r["Total with measured forest growth, gha per person"], 4), round(r["Total, million gha"], 3)]
        for y, r in sorted(bio.items())])
 

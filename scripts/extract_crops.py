@@ -13,10 +13,14 @@ FOLDER holds the downloads listed in source-files/README.md:
 Writes source-files/extracts/california_crop_production.csv. The basis column says
 where each figure comes from:
     record   a California record for that year
+    county   the county agricultural commissioners' reports for that year, set to the level of the
+             state and farm census records
     share    the US harvest times California's share, set from years with both figures
     interp   between two recorded years
     held     held at the average of the nearest three recorded years
     none     not grown, or too little to be recorded
+Also reads california_county_crop_reports.csv (from extract_counties.py),
+california_farm_census_crops.csv and california_crops_1961-1983.csv (copied from printed tables), all in source-files/extracts.
 Needs pandas and numpy.
 """
 import csv
@@ -85,11 +89,27 @@ def U(p): return next(v for k,v in us.items() if k.startswith(p))
 def V(rx,a=4955,end=2002): return rows('cas2002',rx,2,a)
 K=1000*C
 P={}; SRC={}
+# California's harvest in years before the other files begin, from printed yearbooks and a University of
+# California report (safflower). Peaches and nectarines count only in
+# years with both. Almonds are recorded shelled and prunes dried: put() below turns them into the usual weight.
+OLD={}
+with open('source-files/extracts/california_crops_1961-1983.csv') as fh:
+    for x in csv.DictReader(fh): OLD.setdefault(x['crop'],{}).setdefault(x['item'],{})[int(x['year'])]=float(x['tonnes'])
+def old(name,scale={}):
+    D=OLD.get(name,{})
+    ys=set.intersection(*(set(d) for d in D.values())) if D else set()
+    return {y:sum(d[y]*scale.get(i,1) for i,d in D.items()) for y in ys}
+SCALE={}
 def put(name,main,fao=None,anch=None,ref=(1984,1985,1986)):
     """main: tonnes by year from California records; earlier years: US output (FAO) x California share."""
-    d=dict(main); src={y:'record' for y in d}
+    od=old(name,SCALE.get(name,{})); anch=dict(anch or {})
+    main={**od,**main}; d=dict(main); src={y:'record' for y in d}
+    # a year with a record needs no estimate, and sets California's share for the years around it
     if fao is not None:
-        ref=[y for y in ref if y in main] or sorted(main)[:3]
+        anch={k:v for k,v in anch.items() if not any(y in od for y in ([k] if isinstance(k,int) else k))}
+        anch.update({y:[v] for y,v in od.items()})
+    if fao is not None:
+        ref=[y for y in ref if y in main] or [y for y in sorted(main) if y>=1980][:3]
         sh={np.mean(ref):np.mean([main[y]/fao[y] for y in ref])}
         for y,t in (anch or {}).items():
             ys=[y] if isinstance(y,int) else list(y); sh[np.mean(ys)]=np.mean([t[i]/fao[z] for i,z in enumerate(ys)])
@@ -107,7 +127,13 @@ bu=lambda lb:lb*0.45359237/1000
 lb=0.45359237/1000
 put('Barley',s(Q('BARLEY'),bu(48))); put('Maize',s(Q('CORN, GRAIN'),bu(56))); put('Oats',s(Q('OATS'),bu(32)))
 put('Wheat',s(Q('WHEAT'),bu(60))); put('Rice, paddy',s(Q('RICE'),C))
-put('Maize for forage and silage',s(Q('CORN, SILAGE'),T)); put('Alfalfa for forage and silage',s(Q('HAY, ALFALFA'),T))
+put('Maize for forage and silage',s(Q('CORN, SILAGE'),T)); 
+# alfalfa is recorded as dry hay; the world yield is for green weight. Crop maps built on the FAO data behind
+# that yield give California 47.4 t per hectare around 2000, and its hay records for 1997 to 2003 give 15.6
+with open('source-files/extracts/alfalfa_green_weight.csv') as fh:
+    ga={x['item']:float(x['value']) for x in csv.DictReader(fh)}
+GREEN=ga['green yield, California']/(ga['hay harvest, California']/ga['hay area, California']*T/0.40468564)
+put('Alfalfa for forage and silage',s(Q('HAY, ALFALFA'),T*GREEN))
 put('Seed cotton',add(s(add(Q('COTTON, UPLAND'),Q('COTTON, PIMA')),bu(480)),{k:v*T for k,v in Q('COTTON, COTTONSEED').items()}))
 bn=Q('BEANS, DRY EDIBLE, INCL CHICKPEAS'); b2=Q('BEANS, DRY EDIBLE, (EXCL CHICKPEAS)'); ch=Q('CHICKPEAS')
 put('Beans, dry',s({**{k:v+ch.get(k,0) for k,v in b2.items()},**bn},C))
@@ -121,18 +147,18 @@ put('Oranges',bx('ORANGES',75,80)); put('Lemons and limes',bx('LEMONS',76,80)); 
 ai=Q('ALMONDS, IN SHELL'); ash=E('Almonds')  # M lb shelled
 r=np.mean([ash[y]*1e6/ai[y] for y in ai if y in ash])
 al={**ash,2026:Q('ALMONDS, SHELLED')[2026]/1e6}
+SCALE['Almonds, with shell']={'shelled weight':1/r}
 put('Almonds, with shell',{y:v*1e6*lb/r for y,v in al.items()},U('Almonds'),ref=(1980,1981,1982))
 put('Walnuts, with shell',{**s(E('Walnuts'),T),**{2026:Q('WALNUTS, ENGLISH, UTILIZED, IN SHELL')[2026]*T}},U('Walnuts'),ref=(1980,1981,1982))
 put('Pistachios',s(E('Pistachios'),1000*lb),U('Pistachios'),ref=(1980,1981,1982))
 bul=48*lb
+# prunes are recorded dried; the world yield of plums is for fresh weight. 0.35 is the accounts' own factor
+FRESH=1/0.35
 g=E('Grapes',unit='thousand tons'); gq=Q('GRAPES')
 put('Grapes',{**s(g,1000*T),**s(gq,T)},U('Grapes'),{(1961,1962):[2804e3*T,2899e3*T],(1971,1972,1973):[3534e3*T,2266e3*T,3912e3*T]},ref=(1980,1981,1982))
-pl=s(E('Plums'),T); pr=s(E('Prunes',unit='tons, dried basis'),T)
-put('Plums and sloes',add(pl,pr),None)
-# before 1980: benchmark years
-P['Plums and sloes'].update({y:(87e3+139e3)*T for y in (1961,)}); 
-uspl=U('Plums'); base=np.mean([(pl[y]+pr[y])/uspl[y] for y in (1980,1981,1982)]); e61=np.mean([(87e3+139e3)*T/uspl[1961],(84e3+148e3)*T/uspl[1962]])
-for y in range(1961,1980): P['Plums and sloes'][y]=uspl[y]*np.interp(y,[1961.5,1981],[e61,base]); SRC['Plums and sloes'][y]='share'
+pl=s(E('Plums'),T); pr=s(E('Prunes',unit='tons, dried basis'),T*FRESH)
+SCALE['Plums and sloes']={'prunes, dried weight':FRESH}
+put('Plums and sloes',add(pl,pr),U('Plums'),{(1961,1962):[(87e3+139e3*FRESH)*T,(84e3+148e3*FRESH)*T]},ref=(1980,1981,1982))
 put('Peaches and nectarines',add(s({**fruit['Peaches'],**Q('PEACHES')},T),{y:v for y,v in s(E('Nectarines'),T).items() if y>=1984}),U('Peaches'),{(1961,1962):[40295e3*bul,43545e3*bul]})
 put('Pears',s({**fruit['Pears'],**Q('PEARS')},T),U('Pears'),{(1961,1962):[14460e3*bul,15834e3*bul],(1971,1972,1973):[309e3*T,295.6e3*T,327.3e3*T]})
 put('Apples',{**s(fruit['Apples'],T),**s(Q('APPLES'),lb)},U('Apples')); put('Apricots',s({**fruit['Apricots'],**Q('APRICOTS')},T),U('Apricots'))
@@ -184,12 +210,37 @@ put('Spinach',{**V02('^ +Spinach, Fresh'),**{y:v+s(Q('SPINACH, PROCESSING'),T).g
 put('Pumpkins, squash and gourds',add(s(Q('PUMPKINS'),C),s(Q('SQUASH'),C)))
 ce={**s(v93['Celery'],K),**V02('^ +Celery'),**s(Q('CELERY'),C)}
 put('Vegetables fresh nes',ce,U('Other vegetables'))
-sf=s(Q('SAFFLOWER'),lb); put('Safflower seed',sf,U('Safflower'),ref=(2005,2006,2007))
-su=s(Q('SUNFLOWER'),lb); put('Sunflower seed',su,None)
-# crops with no early record: hold first recorded level per US
+sf=s(Q('SAFFLOWER'),lb); su=s(Q('SUNFLOWER'),lb); put('Sunflower seed',su,None)
+# Crops the state statistics skip in some years: the county reports give the change from year to year,
+# and the state or farm census records the level, through the ratio between the two in years with both.
+CO={}; CE={}
+with open('source-files/extracts/california_county_crop_reports.csv') as fh:
+    for x in csv.DictReader(fh):
+        if x['tonnes']: CO.setdefault(x['crop'],{})[int(x['year'])]=float(x['tonnes'])
+with open('source-files/extracts/california_farm_census_crops.csv') as fh:
+    for x in csv.DictReader(fh): CE.setdefault(x['crop'],{})[int(x['year'])]=float(x['tonnes'])
+def county(name,years,rec,before=None,skip=None):
+    """Fill years from the county reports; the ratio lies between those of the nearest years with both."""
+    r={y:v/CO[name][y] for y,v in {**CE.get(name,{}),**rec}.items() if CO[name].get(y) and y!=skip}
+    xs=sorted(r)
+    return {y:CO[name][y]*(before if before and y<xs[0] else np.interp(y,xs,[r[x] for x in xs])) for y in years}
+def fill(name,d):
+    for y,v in d.items(): P[name][y]=v; SRC[name][y]='county'
+# safflower: state records for 1984 to 1987 in the 1993 annual review, then from 2005
+saf={**s(rows('cas1993','^ 1984 ',3,1318),1000*T),**sf}
+# (the 1987 county reports leave out seed for planting, so that year does not set the level);
+# no more than the whole US harvest
+saf={**saf,**{y:min(v,U('Safflower')[y]) for y,v in county('Safflower seed',range(1988,2005),saf,1,1987).items()}}
+put('Safflower seed',saf,U('Safflower'),ref=range(1980,1988))
+for y in range(1988,2005): SRC['Safflower seed'][y]='county'
+so=s(Q('SORGHUM, GRAIN'),bu(56)); fill('Sorghum',county('Sorghum',range(1990,2000),so))
+fill('Sunflower seed',county('Sunflower seed',range(1980,2009),su))
+pk={y:v for y,v in P['Pumpkins, squash and gourds'].items() if SRC['Pumpkins, squash and gourds'][y]=='record'}
+m=np.mean([pk[y]/CO['Pumpkins, squash and gourds'][y] for y in range(2000,2010)])
+fill('Pumpkins, squash and gourds',{y:CO['Pumpkins, squash and gourds'][y]*m for y in range(1980,2000)})
+# before the county reports: held at 1980 to 1982, and for sunflower never above the change in the US harvest
 for n in ('Pumpkins, squash and gourds','Sunflower seed'):
-    f=min(y for y,v in SRC[n].items() if v=='record')
-    for y in range(1961,f): P[n][y]=np.mean([P[n][z] for z in range(f,f+3)])*(1 if n[0]=='P' else min(1,U('Sunflower')[y]/U('Sunflower')[f])); SRC[n][y]='held'
+    for y in range(1961,1980): P[n][y]=np.mean([P[n][z] for z in (1980,1981,1982)])*(1 if n[0]=='P' else min(1,U('Sunflower')[y]/U('Sunflower')[1980])); SRC[n][y]='held'
 
 with open('source-files/extracts/california_crop_production.csv','w',newline='') as fh:
     w=csv.writer(fh,lineterminator='\n'); w.writerow(['year','crop','tonnes','basis'])

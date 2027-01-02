@@ -1,0 +1,6 @@
+item,value,unit,years,source
+"green yield, California",47.40,tonnes per hectare,around 2000,"Monfreda, Ramankutty and Foley (2008), crop maps for 1997 to 2003 scaled to FAO totals: production of the cells in California divided by their harvested area"
+"green yield, United States south of 49 degrees north",24.41,tonnes per hectare,around 2000,"Same maps, check only"
+"green yield, world",23.74,tonnes per hectare,around 2000,"Same maps, check only"
+"hay harvest, California",50859000,short tons,1997 to 2003,"USDA Quick Stats, alfalfa hay, sum of seven years"
+"hay area, California",7330000,acres,1997 to 2003,"USDA Quick Stats, alfalfa hay harvested, sum of seven years"
