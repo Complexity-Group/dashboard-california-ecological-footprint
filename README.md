@@ -13,11 +13,31 @@ Every tab compares California with the United States average, 1961 to 2025.
 
 | Global hectares per person | 1997 | 2002 | 2008 | 2022 |
 |---|---|---|---|---|
-| Best estimate | 7.32 | 8.00 | 7.27 | 6.00 |
-| Indicative range | 6.70 to 7.95 | 7.38 to 8.63 | 6.64 to 7.89 | 5.38 to 6.63 |
-| Separate estimate, from other data | 7.10 | 7.69 | 6.97 | 5.73 |
+| Best estimate | 7.33 | 8.01 | 7.30 | 6.00 |
+| Indicative range | 6.71 to 7.96 | 7.39 to 8.63 | 6.67 to 7.92 | 5.38 to 6.63 |
+| Separate estimate, from other data | 7.11 | 7.69 | 6.99 | 5.73 |
 
 The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.9 to 9.5) as a five-year average, and has fallen by about 30% since. The peak rests on a rough reconstruction of most years before 1993, and on a calculation for 1977 that could be about 0.8 too high or too low. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
+
+## What changed in version 2.15.0
+
+Built-up land uses corrected crop yields, in every year. It is counted as if it were average California cropland, so it depends on how California's crop yields compare with the world's. The same correction applies to its biocapacity. No finding changes: the fall from 1997 to 2022 is still 18%, and California was still 20% below the US average in 2022.
+
+| Global hectares per person | 1961 | 1977 | 1993 | 1997 | 2002 | 2008 | 2022 |
+|---|---|---|---|---|---|---|---|
+| Footprint, now | 7.06 | 9.17 | 7.12 | 7.33 | 8.01 | 7.30 | 6.00 |
+| Footprint, before | 7.06 | 9.16 | 7.11 | 7.32 | 8.00 | 7.27 | 6.00 |
+| Biocapacity, now | 2.38 | 1.95 | 1.47 | 1.47 | 1.36 | 1.31 | 1.15 |
+| Biocapacity, before | 2.37 | 1.94 | 1.46 | 1.46 | 1.35 | 1.28 | 1.15 |
+
+California's crop yields are now 1.94 times the world's in 1997, 1.99 in 2002, 2.12 in 2008 and 2.13 in 2022. They were 1.80, 1.86, 1.66 and 2.11. The corrections:
+
+- **alfalfa** is counted at green weight and **prunes** at fresh weight, as the world yields are. Version 2.14.0 and version 2.12.0 did this for biocapacity
+- **2008 had other errors, and changes the most.** The barley harvest was 20 times too low, cotton lacked its seed, and prunes were missing. Areas planted were used in place of areas harvested for corn, wheat, oats and barley, which counted corn grown for silage twice
+- **every harvest and area** of the 1997, 2002, 2008 and 2022 workbooks is checked against the records, and some are replaced. The result is on the new Crop yields sheet of each workbook, and the areas are in `source-files/extracts/california_crop_areas.csv`
+- the other years follow these four, as before
+
+Checked and left as it was: **the cropland Footprint does not use California's harvests.** It starts from a 2008 estimate based on household spending and follows the US accounts. Those accounts use FAO data, where US alfalfa is at green weight (24.4 tonnes per hectare around 2000, in [maps built on them](https://geodata.ucdavis.edu/geodata/crops/monfreda/)) and US plums include prunes at fresh weight. The separate estimate takes its cropland from food tonnages and California's harvest, and how it weighed alfalfa and prunes is not recorded. If it has both errors in full, it would be up to 0.04 higher, and the range would be 0.61 instead of 0.62.
 
 ## What changed in version 2.14.0
 
@@ -252,7 +272,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.14.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.15.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one decade, use the citation at the foot of that tab.
 

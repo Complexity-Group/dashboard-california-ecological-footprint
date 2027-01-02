@@ -1,6 +1,6 @@
 # Sources and credits for the files in this folder
 
-Compiled by Complexity Group for [California's Ecological Footprint, 1961 to 2026](https://www.complexitygroup.org/dashboard-california-ecological-footprint/), version 2.14.0.
+Compiled by Complexity Group for [California's Ecological Footprint, 1961 to 2026](https://www.complexitygroup.org/dashboard-california-ecological-footprint/), version 2.15.0.
 
 The tables are under the GNU General Public License v3.0, like the dashboard. The source data remain under their own terms.
 
@@ -45,7 +45,7 @@ California’s Ecological Footprint, its range, biocapacity and population for e
 | Diesel made from soybean and canola oil used in California | California Air Resources Board, [Low Carbon Fuel Standard quarterly summaries](https://ww2.arb.ca.gov/resources/documents/low-carbon-fuel-standard-reporting-tool-quarterly-summaries) | State of California data. No open license stated; see the publisher's conditions of use |
 | Soybean and canola oil used for fuel in the US | US Energy Information Administration, [Monthly Biofuels Capacity and Feedstocks Update](https://www.eia.gov/biofuels/update/) | US government data, public domain in the United States |
 | Population | US Census Bureau, [Population estimates (FRED series CAPOP), with 1990 to 1999 as revised after the 2000 census](https://fred.stlouisfed.org/series/CAPOP) | US government data, public domain in the United States |
-| Harvests and livestock, for the separate estimate. Harvests, for biocapacity | USDA National Agricultural Statistics Service, [Quick Stats and California annual statistical reviews](https://www.nass.usda.gov/datasets) | US government data, public domain in the United States |
+| Harvests and livestock, for the separate estimate. Crop harvests and areas, for the yield factor of built-up land. Harvests, for biocapacity | USDA National Agricultural Statistics Service, [Quick Stats and California annual statistical reviews](https://www.nass.usda.gov/datasets) | US government data, public domain in the United States |
 | Harvests and livestock in 2022, for the separate estimate | California Department of Food and Agriculture, [California Agricultural Statistics Review 2022-2023](https://www.cdfa.ca.gov/Statistics/PDFs/2022-2023_california_agricultural_statistics_review.pdf) | State of California data. No open license stated; see the publisher's conditions of use |
 | Rail freight of crops | Surface Transportation Board, [Public Use Waybill Sample](https://www.stb.gov/reports-data/waybill) | US government data, public domain in the United States |
 | Fish landed and traded | NOAA Fisheries, [Commercial landings and foreign trade in fishery products](https://apps-st.fisheries.noaa.gov/ods/foss/trade_data/) | US government data, public domain in the United States |
@@ -99,6 +99,8 @@ California’s Ecological Footprint by land type for every year, 1961 to 2026.
 | Diesel made from soybean and canola oil used in California | California Air Resources Board, [Low Carbon Fuel Standard quarterly summaries](https://ww2.arb.ca.gov/resources/documents/low-carbon-fuel-standard-reporting-tool-quarterly-summaries) | State of California data. No open license stated; see the publisher's conditions of use |
 | Soybean and canola oil used for fuel in the US | US Energy Information Administration, [Monthly Biofuels Capacity and Feedstocks Update](https://www.eia.gov/biofuels/update/) | US government data, public domain in the United States |
 | Population | US Census Bureau, [Population estimates (FRED series CAPOP), with 1990 to 1999 as revised after the 2000 census](https://fred.stlouisfed.org/series/CAPOP) | US government data, public domain in the United States |
+| Crop harvests and areas, for the yield factor of built-up land | USDA National Agricultural Statistics Service, [Quick Stats and California annual statistical reviews](https://www.nass.usda.gov/datasets) | US government data, public domain in the United States |
+| Green weight of California’s alfalfa | Monfreda, Ramankutty and Foley, [Farming the planet: 2. Geographic distribution of crop areas, yields, physiological types, and net primary production in the year 2000 (Global Biogeochemical Cycles, 2008)](https://doi.org/10.1029/2007GB002947) | No license stated on the copy at UC Davis. One yield worked out from the maps is used |
 
 ## `footprint.csv`
 
@@ -121,7 +123,7 @@ California’s Ecological Footprint and biocapacity by land type in the four yea
 | Diesel made from soybean and canola oil used in California | California Air Resources Board, [Low Carbon Fuel Standard quarterly summaries](https://ww2.arb.ca.gov/resources/documents/low-carbon-fuel-standard-reporting-tool-quarterly-summaries) | State of California data. No open license stated; see the publisher's conditions of use |
 | Soybean and canola oil used for fuel in the US | US Energy Information Administration, [Monthly Biofuels Capacity and Feedstocks Update](https://www.eia.gov/biofuels/update/) | US government data, public domain in the United States |
 | Population | US Census Bureau, [Population estimates (FRED series CAPOP), with 1990 to 1999 as revised after the 2000 census](https://fred.stlouisfed.org/series/CAPOP) | US government data, public domain in the United States |
-| Harvests and livestock, for the separate estimate. Harvests, for biocapacity | USDA National Agricultural Statistics Service, [Quick Stats and California annual statistical reviews](https://www.nass.usda.gov/datasets) | US government data, public domain in the United States |
+| Harvests and livestock, for the separate estimate. Crop harvests and areas, for the yield factor of built-up land. Harvests, for biocapacity | USDA National Agricultural Statistics Service, [Quick Stats and California annual statistical reviews](https://www.nass.usda.gov/datasets) | US government data, public domain in the United States |
 | Harvests and livestock in 2022, for the separate estimate | California Department of Food and Agriculture, [California Agricultural Statistics Review 2022-2023](https://www.cdfa.ca.gov/Statistics/PDFs/2022-2023_california_agricultural_statistics_review.pdf) | State of California data. No open license stated; see the publisher's conditions of use |
 | Freight of crops and livestock | US Census Bureau and US Bureau of Transportation Statistics, [Commodity Flow Survey](https://www2.census.gov/programs-surveys/cfs/tables/) | US government data, public domain in the United States |
 | Rail freight of crops | Surface Transportation Board, [Public Use Waybill Sample](https://www.stb.gov/reports-data/waybill) | US government data, public domain in the United States |
