@@ -1,67 +1,67 @@
 year,status,cropland_gha_per_person,forest_products_gha_per_person,built_up_land_gha_per_person,fishing_grounds_gha_per_person,grazing_land_gha_per_person,total_gha_per_person,low,high,cropland_status,forest_products_status,built_up_land_status,fishing_grounds_status,grazing_land_status,total_with_measured_forest_growth_gha_per_person,biocapacity_million_gha
-1961,Estimate,0.5766,1.3417,0.0804,0.0883,0.201,2.288,1.7388,2.5745,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7501,37.745
-1962,Estimate,0.6015,1.297,0.0802,0.0852,0.1939,2.2578,1.7259,2.5369,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7378,38.545
-1963,Estimate,0.5802,1.2519,0.0818,0.0822,0.1871,2.1832,1.6866,2.4527,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6986,38.573
-1964,Estimate,0.5831,1.2181,0.0831,0.0799,0.1819,2.1462,1.6789,2.4093,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6915,38.955
-1965,Estimate,0.5809,1.1896,0.0859,0.078,0.1775,2.1118,1.671,2.3695,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6842,39.248
-1966,Estimate,0.5691,1.1747,0.088,0.0767,0.1745,2.0829,1.6635,2.3372,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6769,39.28
-1967,Estimate,0.539,1.1549,0.0899,0.0753,0.1715,2.0306,1.6343,2.2796,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6474,38.939
-1968,Estimate,0.5597,1.1403,0.0893,0.0743,0.1691,2.0327,1.6557,2.2799,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.67,39.422
-1969,Estimate,0.5305,1.1185,0.0915,0.0729,0.1661,1.9795,1.6251,2.2212,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6393,39.018
-1970,Estimate,0.5333,1.1044,0.0916,0.072,0.1639,1.9652,1.6295,2.2043,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6444,39.246
-1971,Estimate,0.5309,1.086,0.0934,0.0704,0.1604,1.9411,1.6251,2.1766,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6407,39.493
-1972,Estimate,0.5098,1.0749,0.0938,0.0696,0.1584,1.9064,1.6083,2.1387,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.624,39.245
-1973,Estimate,0.5498,1.0595,0.0978,0.0687,0.1564,1.9322,1.6501,2.1637,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6684,40.322
-1974,Estimate,0.5759,1.046,0.0992,0.0675,0.1537,1.9424,1.6757,2.1728,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6964,41.127
-1975,Estimate,0.6114,1.0295,0.1028,0.0663,0.151,1.9609,1.7091,2.1904,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7331,42.234
-1976,Estimate,0.597,1.0091,0.1049,0.0651,0.1481,1.9242,1.6898,2.1491,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7148,42.208
-1977,Estimate,0.5592,0.9905,0.1111,0.0639,0.1456,1.8703,1.6538,2.0898,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6784,41.805
-1978,Estimate,0.5175,0.9668,0.1123,0.0627,0.1426,1.8019,1.6038,2.0147,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.628,41.149
-1979,Estimate,0.606,0.9483,0.1178,0.0616,0.1403,1.8741,1.6843,2.089,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7166,43.586
-1980,Calculated from yearly records,0.6377,0.9199,0.1219,0.0604,0.1375,1.8775,1.7142,2.0772,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7374,44.685
-1981,Calculated from yearly records,0.6452,0.9016,0.119,0.0593,0.1349,1.8599,1.7097,2.0563,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7351,45.17
-1982,Calculated from yearly records,0.5869,0.8828,0.1199,0.0577,0.1314,1.7787,1.6434,1.9696,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.6687,44.147
-1983,Calculated from yearly records,0.4495,0.8634,0.1245,0.0563,0.1281,1.6218,1.5039,1.8054,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5262,41.13
-1984,Calculated from yearly records,0.5438,0.8453,0.1228,0.055,0.1248,1.6917,1.5808,1.8742,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.6097,43.721
-1985,Calculated from yearly records,0.5322,0.8247,0.1199,0.0535,0.1213,1.6516,1.5515,1.8297,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.583,43.669
-1986,Calculated from yearly records,0.4532,0.8015,0.1197,0.052,0.1177,1.5441,1.4573,1.7155,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.4885,41.849
-1987,Calculated from yearly records,0.486,0.7831,0.1178,0.0507,0.1146,1.5521,1.4713,1.7208,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.5086,43.113
-1988,Calculated from yearly records,0.4653,0.7654,0.1165,0.0494,0.1107,1.5073,1.4341,1.6719,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.4754,42.904
-1989,Calculated from yearly records,0.4688,0.7463,0.1158,0.048,0.1069,1.4858,1.4172,1.6468,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.465,43.413
-1990,Calculated from yearly records,0.4578,0.7271,0.1193,0.0466,0.1029,1.4537,1.3886,1.6107,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.4434,43.551
-1991,Calculated from yearly records,0.4061,0.7144,0.1226,0.0458,0.1005,1.3894,1.3287,1.5427,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.3892,42.336
-1992,Calculated from yearly records,0.4357,0.7129,0.1274,0.0455,0.0991,1.4205,1.3574,1.5745,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.4672,44.0
-1993,Calculated from yearly records,0.436,0.7065,0.126,0.045,0.0978,1.4113,1.3486,1.564,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5041,44.139
-1994,Calculated from yearly records,0.459,0.703,0.1298,0.0446,0.097,1.4333,1.3686,1.5862,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5719,45.128
-1995,Calculated from yearly records,0.4004,0.6988,0.1315,0.0443,0.0961,1.3711,1.3104,1.5217,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5023,43.461
-1996,Calculated from yearly records,0.4342,0.6916,0.1379,0.0438,0.095,1.4025,1.3388,1.5529,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5258,44.905
-1997,Calculated from yearly records,0.4584,0.6811,0.1384,0.0431,0.0935,1.4146,1.3494,1.5638,Calculated from yearly records,Same supply every year,Calculated,Same supply every year,Calculated from a survey for the year,1.5297,45.954
-1998,Calculated from yearly records,0.3695,0.6709,0.1389,0.0425,0.0916,1.3135,1.2544,1.4583,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.4206,43.328
-1999,Calculated from yearly records,0.4135,0.6592,0.137,0.0419,0.0898,1.3414,1.28,1.4851,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.4405,44.936
-2000,Calculated from yearly records,0.4235,0.6488,0.1318,0.0414,0.088,1.3335,1.2724,1.4752,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.425,45.324
-2001,Calculated from yearly records,0.3847,0.6393,0.1292,0.0408,0.0863,1.2803,1.2225,1.4189,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.3645,44.144
-2002,Calculated from yearly records,0.412,0.6352,0.1291,0.0404,0.0849,1.3017,1.2422,1.4403,Calculated from yearly records,Same supply every year,Calculated,Same supply every year,Calculated from a survey for the year,1.3794,45.392
-2003,Calculated from yearly records,0.3876,0.6269,0.1277,0.0397,0.0835,1.2655,1.2081,1.4017,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.3363,44.611
-2004,Calculated from yearly records,0.4007,0.6178,0.1238,0.0393,0.0826,1.2642,1.2067,1.3989,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.3283,44.975
-2005,Calculated from yearly records,0.374,0.6126,0.1229,0.0389,0.0817,1.2301,1.1746,1.363,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.2879,44.073
-2006,Calculated from yearly records,0.3578,0.6101,0.1199,0.0387,0.0811,1.2075,1.1536,1.3393,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.2594,43.497
-2007,Calculated from yearly records,0.3952,0.6059,0.1156,0.0384,0.0804,1.2355,1.1797,1.3673,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.2813,44.786
-2008,Calculated from yearly records,0.4086,0.5985,0.111,0.0381,0.0798,1.2359,1.1799,1.3665,Calculated from yearly records,Same supply every year,Calculated,Same supply every year,Estimate,1.2756,45.241
-2009,Calculated from yearly records,0.3893,0.5914,0.1118,0.0378,0.079,1.2093,1.1546,1.338,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.243,44.697
-2010,Calculated from yearly records,0.4079,0.5854,0.1114,0.0373,0.078,1.2201,1.1643,1.3482,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.248,45.533
-2011,Calculated from yearly records,0.4322,0.5787,0.1121,0.037,0.0773,1.2372,1.1797,1.365,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.2594,46.565
-2012,Calculated from yearly records,0.4206,0.5696,0.1129,0.0365,0.0763,1.2159,1.1593,1.3416,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.2324,46.138
-2013,Calculated from yearly records,0.4094,0.5644,0.114,0.0363,0.0755,1.1996,1.1437,1.324,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.2106,45.888
-2014,Calculated from yearly records,0.3682,0.5587,0.1188,0.0361,0.0749,1.1566,1.1031,1.279,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.1624,44.63
-2015,Calculated from yearly records,0.354,0.5528,0.1214,0.0359,0.0743,1.1384,1.0856,1.2595,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.1389,44.289
-2016,Calculated from yearly records,0.3912,0.5489,0.1227,0.0359,0.0739,1.1726,1.1101,1.2942,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.1438,45.907
-2017,Calculated from yearly records,0.3678,0.5457,0.1212,0.0358,0.0737,1.1442,1.0227,1.2643,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.0351,45.009
-2018,Calculated from yearly records,0.3822,0.5434,0.1215,0.0359,0.0737,1.1567,1.0179,1.277,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 2017,1.0291,45.618
-2019,Calculated from yearly records,0.3822,0.5434,0.1202,0.0359,0.0739,1.1556,0.9912,1.2757,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 2017,1.0005,45.574
-2020,Calculated from yearly records,0.3965,0.5421,0.12,0.0359,0.0737,1.1683,0.9764,1.2886,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 2017,0.9845,46.179
-2021,Calculated from yearly records,0.3832,0.5474,0.1207,0.0362,0.0744,1.162,0.8918,1.2829,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 2017,0.8974,45.49
-2022,Calculated from yearly records,0.3406,0.5478,0.1228,0.0362,0.0745,1.122,0.8032,1.2418,Calculated from yearly records,Same supply every year,Calculated,Same supply every year,Held at 2017,0.8075,43.89
-2023,Calculated from yearly records,0.3762,0.5472,0.1228,0.0362,0.0744,1.1569,0.789,1.2778,Calculated from yearly records,Same supply every year,Held at 2022,Same supply every year,Held at 2017,0.7931,45.303
-2024,Calculated from yearly records,0.3661,0.545,0.1228,0.036,0.0741,1.144,0.6663,1.2641,Calculated from yearly records,Same supply every year,Held at 2022,Same supply every year,Held at 2017,0.6693,44.987
-2025,Calculated from yearly records,0.3875,0.545,0.1228,0.0361,0.0741,1.1655,0.6875,1.2863,Calculated from yearly records,Same supply every year,Held at 2022,Same supply every year,Held at 2017,0.6907,45.826
-2026,Partly projected,0.3726,0.5468,0.1228,0.0362,0.0744,1.1528,0.6734,1.2734,Partly projected,Same supply every year,Held at 2022,Same supply every year,Held at 2017,0.6765,45.178
+1961,Estimate,0.6382,1.3417,0.0804,0.112,0.201,2.3733,1.8222,2.6635,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.8353,39.152
+1962,Estimate,0.6535,1.297,0.0802,0.1081,0.1939,2.3327,1.799,2.6151,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.8127,39.824
+1963,Estimate,0.6375,1.2519,0.0818,0.1043,0.1871,2.2626,1.7603,2.5357,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7741,39.976
+1964,Estimate,0.6505,1.2181,0.0831,0.1014,0.1819,2.2351,1.758,2.5024,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7727,40.569
+1965,Estimate,0.6468,1.1896,0.0859,0.0989,0.1775,2.1987,1.7447,2.4605,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7599,40.862
+1966,Estimate,0.6368,1.1747,0.088,0.0973,0.1745,2.1713,1.7352,2.4297,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7506,40.946
+1967,Estimate,0.6012,1.1549,0.0899,0.0956,0.1715,2.1131,1.697,2.3658,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7118,40.52
+1968,Estimate,0.6281,1.1403,0.0893,0.0943,0.1691,2.1211,1.7208,2.3725,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7371,41.136
+1969,Estimate,0.5914,1.1185,0.0915,0.0926,0.1661,2.06,1.6797,2.3054,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6953,40.604
+1970,Estimate,0.5956,1.1044,0.0916,0.0913,0.1639,2.0468,1.6821,2.2897,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6985,40.876
+1971,Estimate,0.5911,1.086,0.0934,0.0894,0.1604,2.0203,1.6726,2.2596,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6894,41.105
+1972,Estimate,0.5687,1.0749,0.0938,0.0883,0.1584,1.984,1.6514,2.2199,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6681,40.842
+1973,Estimate,0.6022,1.0595,0.0978,0.0872,0.1564,2.0031,1.6842,2.2381,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.703,41.802
+1974,Estimate,0.6342,1.046,0.0992,0.0857,0.1537,2.0188,1.7126,2.2532,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7337,42.746
+1975,Estimate,0.6642,1.0295,0.1028,0.0841,0.151,2.0316,1.7384,2.2649,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.762,43.756
+1976,Calculated from yearly records,0.6486,1.0091,0.1049,0.0825,0.1481,1.9933,1.7061,2.2101,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7195,43.725
+1977,Calculated from yearly records,0.6155,0.9905,0.1111,0.0811,0.1456,1.9437,1.6841,2.1562,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6981,43.447
+1978,Calculated from yearly records,0.5568,0.9668,0.1123,0.0795,0.1426,1.858,1.6268,2.0644,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 1982,1.6408,42.43
+1979,Estimate,0.6464,0.9483,0.1178,0.0782,0.1403,1.9311,1.7218,2.1367,Estimate,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7402,44.911
+1980,Calculated from yearly records,0.683,0.9199,0.1219,0.0766,0.1375,1.939,1.753,2.1407,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7753,46.15
+1981,Calculated from yearly records,0.6911,0.9016,0.119,0.0752,0.1349,1.9217,1.7567,2.1201,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 1982,1.7824,46.67
+1982,Calculated from yearly records,0.6301,0.8828,0.1199,0.0732,0.1314,1.8374,1.6949,2.0302,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.7216,45.605
+1983,Calculated from yearly records,0.4868,0.8634,0.1245,0.0715,0.1281,1.6743,1.5562,1.8592,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5812,42.459
+1984,Calculated from yearly records,0.5871,0.8453,0.1228,0.0698,0.1248,1.7498,1.6434,1.9342,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.6784,45.223
+1985,Calculated from yearly records,0.5751,0.8247,0.1199,0.0679,0.1213,1.7088,1.6167,1.8887,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.6584,45.182
+1986,Calculated from yearly records,0.4978,0.8015,0.1197,0.066,0.1177,1.6027,1.5257,1.7758,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5724,43.437
+1987,Calculated from yearly records,0.5301,0.7831,0.1178,0.0643,0.1146,1.6099,1.5338,1.7803,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.5862,44.718
+1988,Calculated from yearly records,0.5085,0.7654,0.1165,0.0626,0.1107,1.5638,1.4918,1.7301,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5464,44.514
+1989,Calculated from yearly records,0.5085,0.7463,0.1158,0.0609,0.1069,1.5385,1.4683,1.701,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5271,44.951
+1990,Calculated from yearly records,0.4975,0.7271,0.1193,0.0591,0.1029,1.5059,1.4376,1.6645,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5002,45.116
+1991,Calculated from yearly records,0.4453,0.7144,0.1226,0.0581,0.1005,1.4409,1.3766,1.5956,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.4407,43.904
+1992,Calculated from yearly records,0.4705,0.7129,0.1274,0.0578,0.0991,1.4675,1.4011,1.6229,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.5142,45.456
+1993,Calculated from yearly records,0.4699,0.7065,0.126,0.0571,0.0978,1.4573,1.3913,1.6114,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5501,45.578
+1994,Calculated from yearly records,0.4943,0.703,0.1298,0.0566,0.097,1.4807,1.4126,1.635,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.6192,46.618
+1995,Calculated from yearly records,0.4347,0.6988,0.1315,0.0562,0.0961,1.4173,1.3533,1.5691,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.5484,44.923
+1996,Calculated from yearly records,0.4686,0.6916,0.1379,0.0555,0.095,1.4487,1.3818,1.6005,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.572,46.385
+1997,Calculated from yearly records,0.4937,0.6811,0.1384,0.0547,0.0935,1.4615,1.393,1.6122,Calculated from yearly records,Same supply every year,Calculated,Same supply every year,Calculated from a survey for the year,1.5766,47.479
+1998,Calculated from yearly records,0.4048,0.6709,0.1389,0.054,0.0916,1.3602,1.298,1.5062,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.4673,44.868
+1999,Calculated from yearly records,0.4498,0.6592,0.137,0.0532,0.0898,1.389,1.3244,1.5341,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.4881,46.53
+2000,Calculated from yearly records,0.4588,0.6488,0.1318,0.0525,0.088,1.38,1.3156,1.5231,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.4714,46.902
+2001,Calculated from yearly records,0.4191,0.6393,0.1292,0.0518,0.0863,1.3257,1.2648,1.4657,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.4099,45.711
+2002,Calculated from yearly records,0.4506,0.6352,0.1291,0.0513,0.0849,1.3511,1.2882,1.4912,Calculated from yearly records,Same supply every year,Calculated,Same supply every year,Calculated from a survey for the year,1.4288,47.116
+2003,Calculated from yearly records,0.424,0.6269,0.1277,0.0504,0.0835,1.3125,1.2519,1.4501,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.3833,46.269
+2004,Calculated from yearly records,0.4353,0.6178,0.1238,0.0499,0.0826,1.3094,1.2487,1.4455,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.3734,46.582
+2005,Calculated from yearly records,0.4075,0.6126,0.1229,0.0494,0.0817,1.2742,1.2156,1.4083,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.332,45.651
+2006,Calculated from yearly records,0.3926,0.6101,0.1199,0.0491,0.0811,1.2528,1.1958,1.3858,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.3046,45.126
+2007,Calculated from yearly records,0.4281,0.6059,0.1156,0.0487,0.0804,1.2787,1.2199,1.4118,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.3246,46.354
+2008,Calculated from yearly records,0.4416,0.5985,0.111,0.0483,0.0798,1.2792,1.22,1.4112,Calculated from yearly records,Same supply every year,Calculated,Same supply every year,Estimate,1.3189,46.826
+2009,Calculated from yearly records,0.4211,0.5914,0.1118,0.0479,0.079,1.2512,1.1936,1.3812,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.2849,46.246
+2010,Calculated from yearly records,0.4363,0.5854,0.1114,0.0474,0.078,1.2585,1.2,1.3879,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.2864,46.968
+2011,Calculated from yearly records,0.4592,0.5787,0.1121,0.047,0.0773,1.2742,1.214,1.4032,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.2964,47.958
+2012,Calculated from yearly records,0.4472,0.5696,0.1129,0.0464,0.0763,1.2523,1.1931,1.3793,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.2688,47.519
+2013,Calculated from yearly records,0.4348,0.5644,0.114,0.046,0.0755,1.2347,1.1763,1.3603,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.2457,47.231
+2014,Calculated from yearly records,0.3928,0.5587,0.1188,0.0458,0.0749,1.1909,1.1351,1.3144,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.1967,45.955
+2015,Calculated from yearly records,0.3773,0.5528,0.1214,0.0456,0.0743,1.1714,1.1163,1.2934,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.1719,45.571
+2016,Calculated from yearly records,0.4125,0.5489,0.1227,0.0455,0.0739,1.2036,1.1392,1.3262,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Estimate,1.1748,47.12
+2017,Calculated from yearly records,0.3879,0.5457,0.1212,0.0455,0.0737,1.1739,1.0515,1.2949,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Calculated from a survey for the year,1.0648,46.177
+2018,Calculated from yearly records,0.4002,0.5434,0.1215,0.0455,0.0737,1.1843,1.0447,1.3054,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 2017,1.0567,46.707
+2019,Calculated from yearly records,0.3995,0.5434,0.1202,0.0456,0.0739,1.1825,1.0175,1.3035,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 2017,1.0274,46.637
+2020,Calculated from yearly records,0.4109,0.5421,0.12,0.0455,0.0737,1.1922,0.9998,1.3134,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 2017,1.0085,47.126
+2021,Calculated from yearly records,0.3989,0.5474,0.1207,0.0459,0.0744,1.1874,0.9168,1.3091,Calculated from yearly records,Same supply every year,Estimate,Same supply every year,Held at 2017,0.9227,46.483
+2022,Calculated from yearly records,0.3552,0.5478,0.1228,0.046,0.0745,1.1463,0.8273,1.2669,Calculated from yearly records,Same supply every year,Calculated,Same supply every year,Held at 2017,0.8318,44.843
+2023,Calculated from yearly records,0.3894,0.5472,0.1228,0.0459,0.0744,1.1798,0.8117,1.3014,Calculated from yearly records,Same supply every year,Held at 2022,Same supply every year,Held at 2017,0.816,46.201
+2024,Calculated from yearly records,0.3795,0.545,0.1228,0.0457,0.0741,1.1671,0.6892,1.2879,Calculated from yearly records,Same supply every year,Held at 2022,Same supply every year,Held at 2017,0.6924,45.893
+2025,Calculated from yearly records,0.4007,0.545,0.1228,0.0457,0.0741,1.1883,0.7102,1.3099,Calculated from yearly records,Same supply every year,Held at 2022,Same supply every year,Held at 2017,0.7136,46.725
+2026,Partly projected,0.386,0.5468,0.1228,0.0459,0.0744,1.1759,0.6963,1.2973,Partly projected,Same supply every year,Held at 2022,Same supply every year,Held at 2017,0.6996,46.084

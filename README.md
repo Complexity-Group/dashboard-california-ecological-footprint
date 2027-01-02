@@ -19,6 +19,31 @@ Every tab compares California with the United States average, 1961 to 2025.
 
 The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.9 to 9.5) as a five-year average, and has fallen by about 30% since. The peak rests on a rough reconstruction of most years before 1993, and on a calculation for 1977 that could be about 0.8 too high or too low. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
 
+## What changed in version 2.14.0
+
+Biocapacity for 1977 is calculated from that year's own records, and two inputs are corrected in every year. The Footprint is the same.
+
+| Biocapacity, global hectares per person | 1961 | 1965 | 1970 | 1977 | 1980 | 1993 | 2022 |
+|---|---|---|---|---|---|---|---|
+| Now | 2.37 | 2.20 | 2.05 | 1.94 | 1.94 | 1.46 | 1.15 |
+| Before | 2.29 | 2.11 | 1.97 | 1.87 | 1.88 | 1.41 | 1.12 |
+
+The range for 1977 is 1.68 to 2.16. Two corrections raise every year, by 0.02 to 0.09:
+
+- **alfalfa** is counted at green weight. California's records give dry hay, and the world yield it was compared with is for green weight. That gave California's alfalfa about half the world's yield, although the state's hay yields are about twice the US average. [Crop maps](https://geodata.ucdavis.edu/geodata/crops/monfreda/) built on the same FAO data (Monfreda, Ramankutty and Foley, 2008) give California 47.4 tonnes per hectare around 2000, 3.05 times its hay yield. The correction adds 0.05 in 1977 and 0.01 in 2022. The same maps show that the US figures behind the world yield are also at green weight
+- **the ocean** has a yield for California, 1.41 times the world average. Before, it had the US average, 1.06. It comes from satellite measurements off California in 1996 to 2006 ([Barlow, Kahru and Mitchell, 2008](https://ccelter.ucsd.edu/wp-content/uploads/bibliodocs/082ccelter.pdf)). It adds 0.02 in 1977 and 0.01 in 2022
+
+The rest of this work is on 1977 and the harvests before 1984:
+
+- **crops**: about a third of cropland biocapacity in 1977 rested on California's share of US harvests. Now almost none does. California's harvests of 31 crops or groups of crops in 1976 to 1978 are copied from *Agricultural Statistics* 1979, and nine of them are recorded for every year from 1964 to 1978. Grapes, peaches, pears and tomatoes are added for more years from other editions. In 1961 to 1975, 5% to 24% of cropland still rests on California's share of US harvests, now set from closer years
+- **safflower** was the largest crop without a record. A University of California report gives its harvest for 1957 to 1987. In 1977 it was 126,000 tonnes, where the estimate was 127,000. In 1964 to 1969 it was about a quarter more than the estimate
+- **forest** is unchanged, because growth is held the same in every year. The Forest Service's survey for 1976 measured 791 million cubic feet of net growth a year on commercial timberland, against the 1,086 used. A [second report](https://research.fs.usda.gov/treesearch/26355), for 1975, gives 802 million. Both are now in the measured series, and biocapacity with measured growth is 1.70 in 1977
+- **grazing land** stays at the 1982 land survey. The 1977 survey is published only in round millions of acres and its method was later changed. A second land use series gives an area in 1978 that is 1.4% above 1982
+- **world yields**: with the world crop yields of 1977 instead of those of 2008, cropland in 1977 is 1% lower. In 1961 and 1970 it is 8% lower, and in 2022 4% higher. The yields of 2008 are kept
+- **the drought** is not counted, because the accounts hold grazing yields the same in every year. In the 1976-77 season, two research stations recorded 40% to 60% of their usual range forage (University of California, [ANR publication 8018](https://ucanr.edu/sites/default/files/2020-12/341043.pdf)). Counting it would lower 1977 by about 0.07
+- **hay other than alfalfa** is still left out, because no world yield on a known basis was found. It would add at least 0.01
+- not found: a productivity for grazing land across the state, or for cities and inland water, in 1977, and harvests of sunflower, squash and pistachios that year, which are under 1% of cropland
+
 ## What changed in version 2.13.0
 
 The year 1977 is now calculated, and the other years before 1993 are tied to it as well as to 1993. The figures from 1993 on are the same.
@@ -215,8 +240,8 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 - **The fall since 1997 is firm in direction, but 18% is probably the high end.** Recorded emissions and imported electricity account for 1.27 of the 1.32 fall. With the missing services, the fall could be 16% to 17%, or 7% to 14% if they have grown since 1997.
 - US averages for government and investment are 48% of the 2008 forest products figure and 12% of cropland, the starting values for every year.
 - 2025 is partly projected and 2026 is a projection.
-- **Biocapacity could be lower in recent years.** Like the national accounts, it holds forest growth the same in every year. Forest inventories show that growth less natural deaths fell from about 1,087 million cubic feet a year in 2015 to 140 million in 2024. With measured growth, biocapacity would be 0.81 in 2022 and 0.67 in 2024.
-- Cropland biocapacity before 1980 rests for about 30% on California's share of US harvests, set from years with both figures. 2026 is partly a projection.
+- **Biocapacity could be lower in recent years.** Like the national accounts, it holds forest growth the same in every year. Forest inventories show that growth less natural deaths fell from about 1,087 million cubic feet a year in 2015 to 140 million in 2024. With measured growth, biocapacity would be 0.83 in 2022 and 0.69 in 2024.
+- Cropland biocapacity in 1961 to 1975 and in 1979 rests for 6% to 27% on California's share of US harvests, set from years with both figures. 2026 is partly a projection.
 - Not verified: how productive California's ocean shelf is (the US value is used, as in the 2013 study), and grazing land (the 2013 study's rate is used). The area of grazing land is not measured before 1982 or after 2017, so it is held at the nearest survey.
 - Forests are assumed to absorb 0.73 tonnes of carbon per hectare a year. The published range, 0.37 either way, would move the 2022 total anywhere from 4.7 to 9.9. It moves every year in the same direction.
 - The US averages are official results from the 2026 Edition of the national accounts. The California figures use a different method, so gaps by land type are approximate. The US accounts use each year's own ocean uptake; on that basis the 2022 gap would be 19%, not 20%.
@@ -227,7 +252,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.12.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.14.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one decade, use the citation at the foot of that tab.
 
