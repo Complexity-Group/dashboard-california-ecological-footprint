@@ -1,6 +1,6 @@
 # Sources and credits for the files in this folder
 
-Compiled by Complexity Group for [California's Ecological Footprint, 1961 to 2026](https://www.complexitygroup.org/dashboard-california-ecological-footprint/), version 2.16.0.
+Compiled by Complexity Group for [California's Ecological Footprint, 1961 to 2026](https://www.complexitygroup.org/dashboard-california-ecological-footprint/), version 2.16.1.
 
 The tables are under the GNU General Public License v3.0, like the dashboard. The source data remain under their own terms.
 
