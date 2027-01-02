@@ -172,6 +172,9 @@ sub{font-size:.72em;line-height:0}.bd p,.bd li{color:var(--ink2)}.bd p b,.bd li 
 .intro .cols{columns:2;column-gap:56px;margin-top:24px}
 .intro .cols>p{color:var(--ink2);font-size:1.08rem;max-width:none}.intro .cols>p:first-child{margin-top:0}
 @media(max-width:860px){.intro .cols{columns:1}}
+/* Four lines or fewer: first column only */
+.intro .cols.one{columns:1}.intro .cols.one>p{max-width:calc(50% - 28px)}
+@media(max-width:860px){.intro .cols.one>p{max-width:none}}
 </style>
 </head>
 <body>
@@ -517,6 +520,12 @@ addEventListener('hashchange',()=>go(location.hash.slice(1)));
 rows($('#act2008'),ACT,[['2008','old']],2,'global hectares per person');
 $('#study2008').innerHTML=table(['Land type','Footprint, 2013 study','Footprint, best estimate','Biocapacity, 2013 study','Biocapacity, corrected'],[...LAND,'Total'].map(l=>[l,f(STUDY[l][0],2),f(D[2008].land[l][0],2),...(l==='Carbon'?['–','–']:[f(STUDY[l][1],2),f(D[2008].land[l][2],2)])]));
 draw();usTab();go(location.hash.slice(1),true);if(PLACE[location.hash.slice(1)])document.fonts.ready.then(()=>$(location.hash).scrollIntoView());
+</script>
+<script>
+// Introduction text: four lines or fewer stay in the first column; longer text runs in two.
+function fitIntro(c){c.classList.add('one');let n=0;for(const p of c.children)n+=Math.round(p.offsetHeight/parseFloat(getComputedStyle(p).lineHeight));c.classList.toggle('one',n<=4)}
+const introSizes=new ResizeObserver(es=>requestAnimationFrame(()=>es.forEach(e=>fitIntro(e.target))));
+document.querySelectorAll('.intro .cols').forEach(c=>introSizes.observe(c));
 </script>
 <!-- Counts visits. The file is in the main site’s repository. -->
 <script src="/analytics.js" async></script>
