@@ -275,7 +275,7 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 - Forests are assumed to absorb 0.73 tonnes of carbon per hectare a year. The published range, 0.37 either way, would move the 2022 total anywhere from 4.7 to 9.9. It moves every year in the same direction.
 - The US averages are official results from the 2026 Edition of the national accounts. The California figures use a different method, so gaps by land type are approximate. The US accounts use each year's own ocean uptake; on that basis the 2022 gap would be 19%, not 20%.
 
-## Acknowledgments
+## Acknowledgements
 
 Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
