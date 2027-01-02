@@ -21,6 +21,10 @@ The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.9 to 9
 
 ## What changed in version 2.16.2
 
+On phones, the US and California biocapacity labels in the trend chart no longer overlap, and the "Change" column heading fits its column. No figure changed.
+
+## What changed in version 2.16.1
+
 The estimates are the same. The list of sources at the foot of the page shows the main sources, and a "Read more" button opens the rest.
 
 ## What changed in version 2.16.0
