@@ -64,8 +64,19 @@ def main():
     bad += report("Customs values", pairs, 0.0)
     power = {int(r["year"]): r for r in table("california_electricity_imports.csv")}
     pairs = [((r[0], c), r[1 + i], float(power[r[0]][c])) for r in w["Imported electricity"].iter_rows(min_row=4, values_only=True)
-             if isinstance(r[0], int) for i, c in enumerate(("direct_coal_imports_gwh", "other_imports_gwh"))]
+             if isinstance(r[0], int) and r[0] >= 1985 and r[2] and r[2] > 1000 for i, c in enumerate(("direct_coal_imports_gwh", "other_imports_gwh"))]
     bad += report("Imported electricity, 1985 to 1990", pairs, 0.0)
+    west = {int(r["year"]): list(r.values()) for r in table("western_power_1970-1995.csv")}
+    pairs = [((r[0], i), r[i], float(west[r[0]][i])) for r in w["Imported electricity"].iter_rows(min_row=18, values_only=True)
+             if isinstance(r[0], int) and r[0] in west for i in range(1, 9)]
+    bad += report("Power from the western states", pairs, 0.0)
+    homes = {int(r["year"]): list(r.values()) for r in table("california_home_building.csv")}
+    wood = {int(r["year"]): [float(x or 0) for x in r.values()] for r in table("us_wood_use.csv")}
+    sheet = [r for r in w["Wood use"].iter_rows(min_row=5, max_row=44, values_only=True)]
+    pairs = [((r[0], i), r[i] or 0, float(homes[r[0]][i] or 0)) for r in sheet for i in range(1, 6)]
+    pairs += [((r[0], i), r[i] or 0, v) for r in sheet for x in [wood[r[0]]]
+              for i, v in ((8, x[1] + x[2]), (9, x[4]), (10, x[5] + x[6]), (11, x[7] + x[8]))]
+    bad += report("Home building and wood", pairs, 0.0)
     us = {int(r["year"]): r for r in table("us_accounts_2026.csv")}
     lands = ("crop", "grazing", "forest", "fishing", "built")
     pairs = [((y, l), r[5 + i], float(us[y][f"efc_{l}_gha"]) / float(us[y]["pop_1000_persons"]) / 1000)
@@ -98,6 +109,21 @@ def main():
                                   for i, c in enumerate(cols)], 0.0)
     bad += report("1993 total, both workbooks", [("total", w["Estimates"]["M37"].value, n["Results"]["B18"].value),
                                                  ("range", w["Early range"]["B16"].value, n["Results"]["B27"].value)], 0.00001)
+    n = book("California_Footprint_1977.xlsx")
+    cols = cols[:4]
+    bad += report("1977 survey, 1977 workbook", [((r[0], c), r[2 + i], float(made[str(r[1])][c])) for r in n["Factory goods"].iter_rows(min_row=5, max_row=24, values_only=True)
+                                                 for i, c in enumerate(cols)], 0.0)
+    cols = ("energy_1977_trillion_btu", "energy_1998_trillion_btu", "output_index_1977", "output_index_1998")
+    energy = {r["code"]: r for r in table("manufacturing_energy_1977_1998.csv")}
+    bad += report("Energy used by factories", [((r[0], c), r[2 + i], float(energy[str(r[1])][c])) for r in n["Energy to make goods"].iter_rows(min_row=5, max_row=12, values_only=True)
+                                               for i, c in enumerate(cols)], 0.0)
+    shippers = {int(r["year"]): list(r.values()) for r in table("freight_survey_factories_2012-2022.csv")}
+    bad += report("Factories and other shippers", [((r[0], i), r[i], float(shippers[r[0]][i])) for r in n["Other shippers"].iter_rows(min_row=5, max_row=7, values_only=True)
+                                                   for i in range(1, 5)], 0.0)
+    trade = [r for r in table("state_trade_1977.csv") if r["state"] != "California"]
+    bad += report("Trade by value, 1977", [(c, n["Checks"][a].value, sum(float(r[c]) for r in trade)) for a, c in (("B8", "to_california_million_dollars"), ("C8", "from_california_million_dollars"))], 0.001)
+    bad += report("1977 total, both workbooks", [("total", w["Estimates"]["M21"].value, n["Results"]["B16"].value),
+                                                 ("error", w["Base 1977"]["B6"].value, n["Results"]["B31"].value)], 0.00001)
     s = book("California_Biocapacity_1961-2026.xlsx")["Harvests"]
     crops = {c.value: c.column for c in s[4][1:] if c.value}
     got = {(r["crop"], int(r["year"])): float(r["tonnes"]) for r in table("california_crop_production.csv")}

@@ -16,8 +16,8 @@ import re
 import openpyxl
 
 CALCULATED = (1997, 2002, 2008, 2022)
-# 1993 has its own calculation, with the mix of goods, food, wood and land adjusted from 1997
-EARLY = {1993: "Calculated, partly adjusted from 1997"}
+# 1977 and 1993 have their own calculations, with food, wood and land adjusted from 1997
+EARLY = {1977: "Calculated, partly adjusted from 1993 and 1997", 1993: "Calculated, partly adjusted from 1997"}
 
 
 def book(name):
