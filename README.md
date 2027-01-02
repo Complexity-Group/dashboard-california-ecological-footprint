@@ -19,6 +19,15 @@ Every tab compares California with the United States average, 1961 to 2025.
 
 The Footprint per person likely peaked in the late 1970s, at about 8.7 (7.9 to 9.5) as a five-year average, and has fallen by about 30% since. The peak rests on a rough reconstruction of most years before 1993, and on a calculation for 1977 that could be about 0.8 too high or too low. The firmer finding is the fall of 18% from 1997 to 2022. There is no clear change since, at 5.9 a year through 2026. In 2022, California was 20% below the US average of 7.49.
 
+## What changed in version 2.15.1
+
+Some figures in the notes now match the data behind them. No result changes.
+
+- the fall from 1997 to 2022 is 1.33 global hectares per person, not 1.32
+- carrying 2002 back to 1997 missed by 0.47, not 0.48, on the 1961–2026 tab and on the tabs for the 1960s, 1970s and 1980s
+- the share of cropland biocapacity in 1961 to 1975 and in 1979 that rests on California's share of US harvests is 5% to 24% in the list of limits below, as on the page. It was 6% to 27%
+- the 1980s tab and the list of limits also give this share for 1980 to 1983, 9% to 13%
+
 ## What changed in version 2.15.0
 
 Built-up land uses corrected crop yields, in every year. It is counted as if it were average California cropland, so it depends on how California's crop yields compare with the world's. The same correction applies to its biocapacity. No finding changes: the fall from 1997 to 2022 is still 18%, and California was still 20% below the US average in 2022.
@@ -257,11 +266,11 @@ Version 1.0.0 gave 8.23 for 2002, 7.45 for 2008 and 5.91 for 2022. Its figures s
 - No freight tables exist for 2003 to 2006, 2009 to 2011 or 2013 to 2016. Trade in those years is filled in from nearby years. In tests, this missed by 0.1 on average.
 - The freight source changed how it counts foreign goods after 2017. 2018 to 2021 are linked to an average of 2017 and 2022.
 - **Carbon is probably too low, because services traded with other states are not counted.** A US Environmental Protection Agency model gives 19.0 tonnes of CO2 per person for 2022, against 11.9 here. About 5.5 tonnes of that looks like an overstatement in the model: electricity from other states (2.9), emissions inside California (1.4) and goods from abroad (1.2). The other 1.6 may be missing here, and the model's earlier version leaves 2.4 for 2019. Recent Footprints could be 0.3 to 0.8 too low, though the separate estimate, which covers services through household spending, does not show this. For services alone, a rough estimate is about 0.3 per person, which would narrow the 2022 gap with the US from 20% to about 16%. They are left out because the only data found are for 2012 to 2022, from one model. The parts are in `source-files/extracts/epa_state_model_breakdown.csv`.
-- **The fall since 1997 is firm in direction, but 18% is probably the high end.** Recorded emissions and imported electricity account for 1.27 of the 1.32 fall. With the missing services, the fall could be 16% to 17%, or 7% to 14% if they have grown since 1997.
+- **The fall since 1997 is firm in direction, but 18% is probably the high end.** Recorded emissions and imported electricity account for 1.27 of the 1.33 fall. With the missing services, the fall could be 16% to 17%, or 7% to 14% if they have grown since 1997.
 - US averages for government and investment are 48% of the 2008 forest products figure and 12% of cropland, the starting values for every year.
 - 2025 is partly projected and 2026 is a projection.
 - **Biocapacity could be lower in recent years.** Like the national accounts, it holds forest growth the same in every year. Forest inventories show that growth less natural deaths fell from about 1,087 million cubic feet a year in 2015 to 140 million in 2024. With measured growth, biocapacity would be 0.83 in 2022 and 0.69 in 2024.
-- Cropland biocapacity in 1961 to 1975 and in 1979 rests for 6% to 27% on California's share of US harvests, set from years with both figures. 2026 is partly a projection.
+- Cropland biocapacity in 1961 to 1975 and in 1979 rests for 5% to 24% on California's share of US harvests, and in 1980 to 1983 for 9% to 13%, set from years with both figures. 2026 is partly a projection.
 - Not verified: how productive California's ocean shelf is (the US value is used, as in the 2013 study), and grazing land (the 2013 study's rate is used). The area of grazing land is not measured before 1982 or after 2017, so it is held at the nearest survey.
 - Forests are assumed to absorb 0.73 tonnes of carbon per hectare a year. The published range, 0.37 either way, would move the 2022 total anywhere from 4.7 to 9.9. It moves every year in the same direction.
 - The US averages are official results from the 2026 Edition of the national accounts. The California figures use a different method, so gaps by land type are approximate. The US accounts use each year's own ocean uptake; on that basis the 2022 gap would be 19%, not 20%.
@@ -272,7 +281,7 @@ Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## Citation
 
-> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.15.0) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
+> Complexity Group. (2027). *California's Ecological Footprint, 1961 to 2026* (Version 2.15.1) [Data dashboard]. https://www.complexitygroup.org/dashboard-california-ecological-footprint/
 
 To cite one decade, use the citation at the foot of that tab.
 
