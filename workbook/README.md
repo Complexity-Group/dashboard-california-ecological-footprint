@@ -16,6 +16,7 @@ In each year's workbook, start with these sheets:
 | Sheet | What it shows |
 |---|---|
 | `best_estimate` | **The Footprint on the dashboard**, how it is built, the separate estimate and the range. Columns marked "Biocapacity, earlier method" are replaced by the biocapacity workbook |
+| `Crop yields` | California's crop yields compared with the world's, with each harvest and area. They set built-up land |
 | `data_update` | The newer data behind the best estimate |
 | `Ocean uptake` | The share of CO2 absorbed by the ocean |
 | `summary` | The Footprint and biocapacity by the 2013 method, which the dashboard does not use |

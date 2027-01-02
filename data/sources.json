@@ -93,6 +93,7 @@
   ["faf", "Food, wood and paper traded", 1997, 2022, "sep"],
   ["noaa", "Fish landed and traded", 1997, 2022, "sep"],
   ["bber", "Timber harvest, 2002", 2002, 2002, "sep"],
+  ["nass", "Crop harvests and areas, for the yield factor of built-up land", 1961, 2026, "land"],
   ["nass", "Harvests, for biocapacity", 1961, 2026, "bio"],
   ["cac", "Harvests of safflower, sunflower, sorghum, squash and pumpkins in years from 1980 without a state figure", 1961, 2008, "bio"],
   ["agcensus", "Level of the harvests in the county reports", 1961, 2008, "bio"],
@@ -105,7 +106,7 @@
   ["usfs", "Forest area and growth", 1961, 2026, "bio"],
   ["tiles", "Depth of the ocean shelf", 1961, 2026, "bio"],
   ["barlow", "Plant growth in the ocean off California", 1961, 2026, "bio"],
-  ["monfreda", "Green weight of California’s alfalfa", 1961, 2026, "bio"],
+  ["monfreda", "Green weight of California’s alfalfa", 1961, 2026, "land bio"],
   ["water", "Area of inland water", 1961, 2026, "bio"]
  ],
  "downloads": {
