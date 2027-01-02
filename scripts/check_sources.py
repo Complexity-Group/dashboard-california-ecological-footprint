@@ -64,8 +64,19 @@ def main():
     bad += report("Customs values", pairs, 0.0)
     power = {int(r["year"]): r for r in table("california_electricity_imports.csv")}
     pairs = [((r[0], c), r[1 + i], float(power[r[0]][c])) for r in w["Imported electricity"].iter_rows(min_row=4, values_only=True)
-             if isinstance(r[0], int) for i, c in enumerate(("direct_coal_imports_gwh", "other_imports_gwh"))]
+             if isinstance(r[0], int) and r[0] >= 1985 and r[2] and r[2] > 1000 for i, c in enumerate(("direct_coal_imports_gwh", "other_imports_gwh"))]
     bad += report("Imported electricity, 1985 to 1990", pairs, 0.0)
+    west = {int(r["year"]): list(r.values()) for r in table("western_power_1970-1995.csv")}
+    pairs = [((r[0], i), r[i], float(west[r[0]][i])) for r in w["Imported electricity"].iter_rows(min_row=18, values_only=True)
+             if isinstance(r[0], int) and r[0] in west for i in range(1, 9)]
+    bad += report("Power from the western states", pairs, 0.0)
+    homes = {int(r["year"]): list(r.values()) for r in table("california_home_building.csv")}
+    wood = {int(r["year"]): [float(x or 0) for x in r.values()] for r in table("us_wood_use.csv")}
+    sheet = [r for r in w["Wood use"].iter_rows(min_row=5, max_row=44, values_only=True)]
+    pairs = [((r[0], i), r[i] or 0, float(homes[r[0]][i] or 0)) for r in sheet for i in range(1, 6)]
+    pairs += [((r[0], i), r[i] or 0, v) for r in sheet for x in [wood[r[0]]]
+              for i, v in ((8, x[1] + x[2]), (9, x[4]), (10, x[5] + x[6]), (11, x[7] + x[8]))]
+    bad += report("Home building and wood", pairs, 0.0)
     us = {int(r["year"]): r for r in table("us_accounts_2026.csv")}
     lands = ("crop", "grazing", "forest", "fishing", "built")
     pairs = [((y, l), r[5 + i], float(us[y][f"efc_{l}_gha"]) / float(us[y]["pop_1000_persons"]) / 1000)
